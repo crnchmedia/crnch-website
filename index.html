@@ -241,6 +241,7 @@ a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
 .wnav{position:relative;z-index:2}
 
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#cal-inline:has(iframe) .calload{display:none}
 .reelbox{aspect-ratio:9/16;background:#000;overflow:hidden}.reelbox video{width:100%;height:100%;object-fit:cover;display:block}
 </style>
 </head>
@@ -349,7 +350,7 @@ a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
 <h3 style="margin: 4px 0 18px; font-size: 24px; font-weight: 600; line-height: 1.15">Discovery call</h3>
 <div style="display: flex; flex-wrap: wrap; gap: 10px 18px; font-size: 14px; color: var(--t1)"><div style="display: flex; gap: 12px; align-items: center"><span class="itile" style="width: 30px; height: 30px; border-radius: 9px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7C93F0" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>30 minutes</div><div style="display: flex; gap: 12px; align-items: center"><span class="itile" style="width: 30px; height: 30px; border-radius: 9px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7C93F0" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg></span>Video call, link sent on booking</div><div style="display: flex; gap: 12px; align-items: center"><span class="itile" style="width: 30px; height: 30px; border-radius: 9px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7C93F0" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9S9.5 5.5 12 3z"/></svg></span>Europe/London</div></div>
 </div>
-<div id="cal-inline" data-dc-keep style="grid-column: span 2; min-height: 600px; overflow: auto"><div style="padding: 40px; color: var(--t3); font-size: 15px">Loading available times… If nothing appears, book at <a href="https://cal.com/crnchmedia/discovery-call" style="color: #7C93F0">cal.com/crnchmedia/discovery-call</a>.</div></div>
+<div id="cal-inline" data-dc-keep style="grid-column: span 2; min-height: 600px; overflow: auto"><div class="calload" style="padding: 40px; color: var(--t3); font-size: 15px">Loading available times… If nothing appears, book at <a href="https://cal.com/crnchmedia/discovery-call" style="color: #7C93F0">cal.com/crnchmedia/discovery-call</a>.</div></div>
 <div class="prep" style="grid-column: 1 / -1; border-top: 1px solid var(--line); padding: 20px 28px">
 <div style="font-size: 15px; font-weight: 600; margin-bottom: 10px">Get the most from <span class="bglow">your call</span></div>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><sc-for list="{{prepTabs}}" as="p" hint-placeholder-count="2"><button type="button" class="{{p.cls}}" onClick="{{p.pick}}" aria-expanded="{{p.on}}"><span class="ptxt">{{p.t}}</span><span class="picon" aria-hidden="true">{{p.icon}}</span></button></sc-for></div>
