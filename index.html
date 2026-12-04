@@ -297,6 +297,7 @@ a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
 <article class="gc" style="overflow: hidden">
 <sc-if value="{{w.hasVideo}}" hint-placeholder-val="{{ false }}"><div class="reelbox"><video src="{{w.video}}" poster="{{w.poster}}" autoplay muted loop playsinline preload="metadata" aria-label="{{w.name}} video"></video></div></sc-if>
 <sc-if value="{{w.noVideo}}" hint-placeholder-val="{{ true }}"><div style="aspect-ratio: 4 / 5; background: radial-gradient(circle at 70% 80%, var(--glow), var(--fill) 65%); display: flex; align-items: center; justify-content: center; font-size: 11px; letter-spacing: .2em; color: var(--ph)">[ REEL ]</div></sc-if>
+<sc-if value="{{w.isEnd}}" hint-placeholder-val="{{ false }}"><a href="https://instagram.com/crnchmedia" target="_blank" rel="noopener" class="reelbox" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-decoration: none; color: var(--fg); background: radial-gradient(circle at 50% 60%, var(--glow), var(--fill) 70%)"><span style="font-size: 64px; font-weight: 300; line-height: 1">+</span><span style="font-size: 22px; font-weight: 300; text-align: center; line-height: 1.2">thousands<br><b style="font-weight: 600">more</b></span></a></sc-if>
 <div style="padding: 18px"><div style="font-size: 17px; font-weight: 500">{{w.name}}</div><div style="margin-top: 6px; font-size: 13px; color: var(--t3)">{{w.tag}}</div></div>
 </article>
 </sc-for>
@@ -564,7 +565,7 @@ const DC = (() => {
 class Component extends DCLogic {
   hsGo(id, i) { const el = document.getElementById(id); if (!el) return; const c = el.children[i]; if (c) el.scrollTo({ left: c.offsetLeft - parseFloat(getComputedStyle(el).paddingLeft || 0), behavior: 'smooth' }); }
   wPer() { return ((typeof window !== 'undefined' && window.innerWidth) || 1280) > 900 ? 4 : 1; }
-  wPages() { return Math.ceil(16 / this.wPer()); }
+  wPages() { return Math.ceil(6 / this.wPer()); }
   wStep(el) { const c = el.children[0]; if (!c) return 1; const gap = parseFloat(getComputedStyle(el).columnGap || 16) || 16; return (c.offsetWidth + gap) * this.wPer(); }
   wGo(i) { const el = document.getElementById('work-row'); if (!el) return; el.scrollTo({ left: i * this.wStep(el), behavior: 'smooth' }); this.setState({ wk: i }); }
   hsIdx(el) { const c = el.children; if (!c.length) return 0; const w = c[0].offsetWidth + 16; return Math.max(0, Math.min(c.length - 1, Math.round(el.scrollLeft / w))); }
@@ -789,19 +790,8 @@ class Component extends DCLogic {
         { name: 'Love Luxury', tag: '1 Million Followers', video: 'assets/video/love-luxury.mp4', poster: 'assets/video/love-luxury.jpg' },
         { name: 'Affluent Archives', tag: 'Black Friday Sale Ad Creative', video: 'assets/video/affluent-archives.mp4', poster: 'assets/video/affluent-archives.jpg' },
         { name: 'Jacob & Co.', tag: 'Sher-e-Punjab concept · Shot in London, set in India', video: 'assets/video/jacob-co.mp4', poster: 'assets/video/jacob-co.jpg' },
-        { name: 'Watch Trader', tag: 'Video content strategy', video: '' },
-        { name: 'VVS Kids', tag: 'Short-form video', video: '' },
-        { name: 'Secret Garden', tag: 'Short-form video', video: '' },
-        { name: 'Yiannimize', tag: 'Short-form video', video: '' },
-        { name: 'MTV UK', tag: 'Short-form video', video: '' },
-        { name: 'Island Records', tag: 'Short-form video', video: '' },
-        { name: 'Watchbox', tag: 'Short-form video', video: '' },
-        { name: 'Selfridges', tag: 'Short-form video', video: '' },
-        { name: 'Topaz Detailing', tag: 'Short-form video', video: '' },
-        { name: 'Deluxe Jewellers', tag: 'Short-form video', video: '' },
-        { name: 'Chris Eubank Sr.', tag: 'Short-form video', video: '' },
-        { name: 'Riyad Mahrez', tag: 'Short-form video', video: '' }
-      ].map(w => ({ ...w, hasVideo: !!w.video, noVideo: !w.video })),
+        { name: 'Plus thousands more', tag: 'See more on Instagram @crnchmedia', video: '', isEnd: true }
+      ].map(w => ({ ...w, hasVideo: !!w.video, noVideo: !w.video && !w.isEnd, isEnd: !!w.isEnd })),
       services: [
         { ic: 'assets/099169f01ceceaececce6768685a8bc1.svg', n: '01', t: 'Content Production', i1: 'Real synergy behind and in front of the lens, ', hi: 'built to convert', i2: '.', pills: ['Synergy', 'Short-form', 'Photography', 'Hero films'], items: [
           { ic: 'assets/17c7713fecb0928bbbefbc7d0eca68ea.svg', a: 'Creative synergy', b: 'Ideas and chemistry behind and in front of the lens.' },
