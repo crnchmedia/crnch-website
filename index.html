@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRNCH Media | Content built for luxury brands</title>
+<meta name="description" content="London creative agency for luxury brands. Content production, visual branding and AI innovation, built to convert.">
+<meta property="og:title" content="CRNCH Media | Content built for luxury brands">
+<meta property="og:description" content="Content production, visual branding and AI innovation for luxury businesses. London.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://crnchmedia.com/">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://crnchmedia.com/">
+<style>
+
+@font-face{font-family:Outfit;font-weight:300;src:url(assets/fonts/outfit-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-weight:400;src:url(assets/fonts/outfit-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-weight:500;src:url(assets/fonts/outfit-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-weight:600;src:url(assets/fonts/outfit-latin-600-normal.woff2) format("woff2")}
+html,body{margin:0;background:#0A0A0A;overflow-x:hidden;max-width:100%}
+a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
+@keyframes crnch-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes crnch-flow{0%{background-position:0 0,0% 50%}100%{background-position:0 0,300% 50%}}
+@keyframes crnch-drift{0%{background-position:20% 80%}50%{background-position:80% 60%}100%{background-position:20% 80%}}
+@keyframes crnch-shine{0%{background-position:0% 50%}100%{background-position:300% 50%}}
+@keyframes crnch-pulse{0%,100%{box-shadow:0 0 16px rgba(43,79,216,.4)}50%{box-shadow:0 0 34px rgba(43,79,216,.75)}}
+.ge,.gc{border:1.5px solid transparent;background:linear-gradient(var(--fill),var(--fill)) padding-box,linear-gradient(90deg,#2B4FD8,#7C93F0,#1A2A6E,#2B4FD8,#9DB0FF,#2B4FD8) border-box;background-size:100% 100%,300% 100%;animation:crnch-flow 6s linear infinite}
+.gc{border-width:2px;border-radius:16px}
+.shine{background:linear-gradient(90deg,var(--fg),#7C93F0,#2B4FD8,#9DB0FF,var(--fg));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:crnch-shine 5s linear infinite}
+.hn{position:absolute;top:40px;right:32px;font-size:220px;font-weight:600;line-height:1;color:transparent;-webkit-text-stroke:1px var(--hn);pointer-events:none}
+.tip{position:absolute;bottom:calc(100% + 14px);left:50%;transform:translate(-50%,8px);width:320px;padding:22px 24px;border-radius:18px;text-align:left;white-space:normal;color:var(--fg);background:var(--tip);border:1.5px solid #2B4FD8;box-shadow:0 0 28px rgba(43,79,216,.6);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:6}
+.tip b{display:block;font-size:20px;font-weight:600;margin-bottom:6px;color:var(--acc2);text-shadow:0 0 12px rgba(43,79,216,.8)}
+.tip span{display:block;font-size:15px;line-height:1.5;color:var(--t1)}
+.tip i{display:block;font-style:normal;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--acc)}
+.tip em{display:block;font-style:normal;margin-top:6px;font-size:15px;line-height:1.5;font-weight:500;color:var(--fg)}
+.ring{width:132px;height:132px;border-radius:50%;padding:3px;box-sizing:border-box;background:linear-gradient(90deg,#2B4FD8,#7C93F0,#1A2A6E,#2B4FD8,#9DB0FF,#2B4FD8);background-size:300% 100%;animation:crnch-shine 6s linear infinite}
+.drift{animation:none}
+.glass{border-radius:22px;border:1.5px solid transparent;background:linear-gradient(180deg,var(--g1),var(--g2)) padding-box,linear-gradient(90deg,#2B4FD8,#7C93F0,#1A2A6E,#2B4FD8,#9DB0FF,#2B4FD8) border-box;background-size:100% 100%,300% 100%;animation:crnch-flow 8s linear infinite;box-shadow:0 0 50px rgba(43,79,216,.28),inset 0 1px 0 rgba(255,255,255,.06)}
+@media (max-width:1100px){.track{overflow:hidden;padding:16px 32px 56px;margin:0 -32px -40px;touch-action:pan-y}.trackin{display:flex;gap:16px;transform:translateX(calc(var(--i) * -1 * (min(400px, 88vw) + 16px)));transition:transform .45s cubic-bezier(.2,.8,.2,1)}.slide{flex:0 0 min(400px,88vw)}.mob{display:block}}
+.slide{box-sizing:border-box;display:flex;flex-direction:column;transition:transform .4s ease}
+.navb{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.bglow{color:var(--acc2);font-weight:600;text-shadow:0 0 14px rgba(43,79,216,.9),0 0 30px rgba(43,79,216,.5)}
+.pill{display:inline-block;padding:7px 14px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--acc2);background:var(--fill2);border:1px solid #2B4FD8;box-shadow:0 0 12px rgba(43,79,216,.45)}
+.itile{flex:none;width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;box-sizing:border-box;border:1.5px solid transparent;background:linear-gradient(var(--fill2),var(--fill2)) padding-box,linear-gradient(90deg,#2B4FD8,#7C93F0,#1A2A6E,#2B4FD8,#9DB0FF,#2B4FD8) border-box;background-size:100% 100%,300% 100%;animation:crnch-flow 6s linear infinite;box-shadow:0 0 12px rgba(43,79,216,.45)}
+.itile.big{width:68px;height:68px;border-radius:18px;box-shadow:0 0 22px rgba(43,79,216,.6)}
+.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.75;animation:crnch-orb 22s ease-in-out infinite}
+.orb2{animation-duration:28s;animation-direction:reverse}.orb3{animation-duration:34s}
+@keyframes crnch-orb{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(120px,-80px) scale(1.12)}66%{transform:translate(-90px,90px) scale(.92)}}
+.glassy section,.glassy footer,.glassy header{position:relative;z-index:1;background:transparent !important;animation:none !important}
+.glassy header{background:var(--gfill) !important;backdrop-filter:blur(28px) saturate(180%);-webkit-backdrop-filter:blur(28px) saturate(180%);border-bottom:1px solid var(--gedge) !important;z-index:5}
+.glassy .glass,.glassy .ge,.glassy .gc,.glassy .itile,.glassy .pill,.glassy .tip,.glassy .ring>div{background:radial-gradient(120% 80% at 15% 0%,var(--gspec),transparent 55%),var(--gfill) !important;backdrop-filter:blur(26px) saturate(190%);-webkit-backdrop-filter:blur(26px) saturate(190%);border:1px solid var(--gedge) !important;box-shadow:inset 0 1px 0 var(--ghi),inset 0 -1px 0 var(--glo),0 12px 40px var(--gsh) !important;animation:none !important}
+.glassy .ring{background:var(--gedge);animation:none}
+.glassy .tip{z-index:6}
+@keyframes crnch-nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(8px)}}
+.itile img{filter:var(--icof)}
+@keyframes crnch-sway{0%,100%{rotate:0deg}30%{rotate:1.3deg}70%{rotate:-1.1deg}}
+.stream.sw1{animation-duration:4.6s;animation-delay:-1s}.stream.sw2{animation-duration:5.8s;animation-delay:-2.4s}.stream.sw3{animation-duration:5.2s;animation-delay:-3.1s}.stream.sw4{animation-duration:6.4s;animation-delay:-.6s}.stream.sw5{animation-duration:4.9s;animation-delay:-4s}
+.glassy .tip{background:var(--tipg) !important;backdrop-filter:blur(30px) saturate(180%)}
+.cal{border-radius:26px}
+.calnav{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--fg);font-size:20px;line-height:1;cursor:pointer;font-family:inherit}
+.dd{height:40px;border-radius:12px;border:1px solid transparent;background:transparent;color:var(--t3);font-family:inherit;font-size:15px;font-weight:500;cursor:default}
+.dd.av{background:var(--fill2);color:var(--fg);border-color:var(--line);cursor:pointer;font-weight:600}
+.dd.av:hover{border-color:#2B4FD8;box-shadow:0 0 14px rgba(43,79,216,.45)}
+.dd.sel{background:#2B4FD8;color:#FFFFFF;border-color:#7C93F0;box-shadow:0 0 22px rgba(43,79,216,.75)}
+.dd.today{text-decoration:underline;text-underline-offset:5px}
+.ts{width:100%;padding:10px 8px;border-radius:12px;border:1px solid var(--line);background:var(--fill2);color:var(--fg);font-family:inherit;font-size:15px;font-weight:600;cursor:pointer;text-align:center}
+.ts:hover{border-color:#2B4FD8;box-shadow:0 0 14px rgba(43,79,216,.4)}
+.ts.on{background:#2B4FD8;color:#FFFFFF;border-color:#7C93F0;box-shadow:0 0 18px rgba(43,79,216,.7)}
+.glassy .cal,.cal{border:2px solid transparent !important;background:linear-gradient(var(--calbg),var(--calbg)) padding-box,linear-gradient(90deg,#2B4FD8,#7C93F0,#1A2A6E,#2B4FD8,#9DB0FF,#2B4FD8) border-box !important;background-size:100% 100%,300% 100% !important;animation:crnch-flow 6s linear infinite !important;backdrop-filter:none !important}
+.cal .itile,.prep .itile{background:linear-gradient(var(--calbg2),var(--calbg2)) padding-box,linear-gradient(90deg,#2B4FD8,#7C93F0,#1A2A6E,#2B4FD8,#9DB0FF,#2B4FD8) border-box !important;background-size:100% 100%,300% 100% !important}
+.cal .dd.av,.cal .ts{background:var(--calbg2)}
+@keyframes crnch-egg{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:none}}
+.burger{display:none}
+.mobmenu{display:none}
+@media (max-width:900px){.navlinks{display:none !important}.burger{display:flex}.navcta{padding:9px 16px !important;font-size:13px !important}.mobmenu{display:flex;flex-direction:column;padding:8px 24px 18px;border-top:1px solid var(--line)}.mobmenu a{padding:14px 0;font-size:17px;font-weight:500;border-bottom:1px solid var(--line)}}
+.mobstreams{display:block;max-width:1100px;margin:30px auto 50px}
+.mtile{display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 6px;border-radius:16px;border:1px solid var(--line);background:var(--fill);color:var(--fg);font-family:inherit;cursor:pointer}
+.mtile.on{border-color:#2B4FD8;box-shadow:0 0 18px rgba(43,79,216,.55)}
+@media (max-width:900px){.deskstreams{display:none}.mobstreams{display:block}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.glassy .ge.cta{border:1.5px solid transparent !important;background:linear-gradient(var(--calbg),var(--calbg)) padding-box,linear-gradient(90deg,#2B4FD8,#7C93F0,#1A2A6E,#2B4FD8,#9DB0FF,#2B4FD8) border-box !important;background-size:100% 100%,300% 100% !important;animation:crnch-flow 6s linear infinite !important;box-shadow:0 0 22px rgba(43,79,216,.45) !important}
+@media (max-width:900px){.orb,.drift,.stream,.marquee .ring,.eggbtn{animation:none !important}.glassy .glass,.glassy .ge,.glassy .gc,.glassy .tile,.glassy .itile,.glassy .pill,.glassy header{backdrop-filter:blur(10px) !important;-webkit-backdrop-filter:blur(10px) !important}.orb{filter:blur(60px);opacity:.55}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}}
+.herofade{position:absolute;left:0;right:0;bottom:0;height:560px;z-index:0;pointer-events:none;background:linear-gradient(to bottom,rgba(10,10,10,0) 0%,rgba(10,10,10,.1) 8%,rgba(10,10,10,.3) 16%,rgba(10,10,10,.6) 24%,rgba(10,10,10,.88) 32%,#0A0A0A 40%,#0A0A0A 72%,rgba(10,10,10,.88) 80%,rgba(10,10,10,.55) 87%,rgba(10,10,10,.22) 94%,rgba(10,10,10,0) 100%)}
+.glassy section#systems{z-index:3}
+@keyframes crnch-sheet{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+.sheetx{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--fg);font-size:22px;line-height:1;cursor:pointer;font-family:inherit}
+.mobstreams .mtile{padding:12px 4px;min-height:96px;justify-content:center}
+@media (max-width:900px){.deskhint{display:none}}
+.glassy .ring,.ring{width:88px !important;height:88px !important;padding:3px !important;border-radius:50%;box-sizing:border-box;background:conic-gradient(from 210deg,#FEDA75,#FA7E1E,#D62976,#962FBF,#4F5BD5,#962FBF,#D62976,#FA7E1E,#FEDA75) !important;animation:none !important;box-shadow:none !important}
+.glassy .ring>div,.ring>div{border:3px solid #0A0A0A !important;box-sizing:border-box;background:radial-gradient(circle at 35% 30%,#1E2A5E,#0E0F14 70%) !important;backdrop-filter:none !important;box-shadow:none !important}
+.glassy .pill{color:#FFFFFF !important}
+.brandrow{display:flex;gap:4px;overflow-x:auto;justify-content:flex-start;padding:6px 24px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;overscroll-behavior-x:contain}
+@media (max-width:900px){.brandrow{gap:0;padding:4px 16px 8px}.brandrow>*{width:84px !important;gap:6px !important}.brandrow .ring{width:64px !important;height:64px !important;padding:2.5px !important}.brandrow .ring>div{font-size:15px !important;border-width:2.5px !important}.brandrow>* > div:nth-child(2){font-size:11px !important;white-space:normal !important;line-height:1.25}.brandrow>* > div:nth-child(3){font-size:10px !important}}
+.brandrow::-webkit-scrollbar{display:none}
+.brandrow>*{flex:none;scroll-snap-align:center}
+.glassy .mtile,.mtile{border:1.5px solid transparent !important;background:linear-gradient(rgba(10,12,24,.82),rgba(10,12,24,.82)) padding-box,linear-gradient(90deg,#2B4FD8,#7C93F0,#1A2A6E,#2B4FD8,#9DB0FF,#2B4FD8) border-box !important;background-size:100% 100%,300% 100% !important;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.mtile .itile{border:0 !important;background:transparent !important;box-shadow:none !important}
+.ptab{display:flex;align-items:center;justify-content:center;gap:6px;padding:9px 10px;white-space:nowrap;font-size:13px !important;border-radius:999px;border:1px solid var(--line);background:var(--calbg2);color:var(--fg);font-family:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.ptab.on{border-color:#2B4FD8;box-shadow:0 0 14px rgba(43,79,216,.5)}
+.prepbody{margin-top:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));column-gap:28px;animation:crnch-egg .3s ease-out}
+.popcard{grid-column:1 / -1;position:relative;padding:20px 18px 18px;border-radius:18px;text-align:left;background:linear-gradient(rgba(12,14,28,.96),rgba(12,14,28,.96)) padding-box,linear-gradient(90deg,#2B4FD8,#7C93F0,#1A2A6E,#2B4FD8,#9DB0FF,#2B4FD8) border-box;border:1.5px solid transparent;box-shadow:0 0 26px rgba(43,79,216,.45);transform-origin:var(--caret) 0;animation:crnch-pop .32s cubic-bezier(.2,.9,.3,1.2)}
+.popcard::before{content:"";position:absolute;top:-8px;left:calc(var(--caret) - 8px);width:14px;height:14px;background:rgba(12,14,28,.96);border-left:1.5px solid #7C93F0;border-top:1.5px solid #7C93F0;transform:rotate(45deg)}
+@keyframes crnch-pop{from{opacity:0;transform:scale(.6) translateY(-10px)}to{opacity:1;transform:none}}
+.mtile.on{transform:scale(1.05)}
+@media (min-width:901px){.mtile{padding:20px 10px;min-height:120px}.mtile .itile{width:54px !important;height:54px !important}.mtile .itile img{width:26px !important;height:26px !important}.mtile>span:last-child{font-size:14px !important}.popcard{padding:26px 28px 24px}}
+.mtile{transition:transform .2s ease,box-shadow .2s ease}
+.mtile:hover{transform:translateY(-3px);box-shadow:0 0 18px rgba(43,79,216,.45)}
+.contactcard{padding:clamp(24px,4vw,44px);border-radius:26px;border:1.5px solid transparent;background:linear-gradient(var(--calbg),var(--calbg)) padding-box,linear-gradient(90deg,#2B4FD8,#7C93F0,#1A2A6E,#2B4FD8,#9DB0FF,#2B4FD8) border-box;background-size:100% 100%,300% 100%;animation:crnch-flow 8s linear infinite;box-shadow:0 0 30px rgba(43,79,216,.3)}
+.cline{display:flex;align-items:center;gap:12px;font-size:15px;color:var(--fg)}
+.fl{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--t2)}
+.fi{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--calbg2);color:var(--fg);font-family:inherit;font-size:15px;font-weight:400;resize:vertical}
+.fi:focus{outline:none;border-color:#2B4FD8;box-shadow:0 0 0 3px rgba(43,79,216,.25)}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:32px}
+@media (max-width:900px){.fgrid{grid-template-columns:1fr 1fr}.fgrid>div:first-child{grid-column:1 / -1}}
+.fh{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#FFFFFF;margin-bottom:14px}
+.fl2{display:flex;flex-direction:column;gap:10px;font-size:14px;color:var(--t2)}
+.fl2 a{color:var(--t2)}.fl2 a:hover{color:#FFFFFF}
+.soon{display:inline-block;margin-left:6px;padding:2px 8px;border-radius:999px;font-size:10px;font-weight:600;letter-spacing:.08em;color:#FFFFFF;border:1px solid rgba(124,147,240,.5)}
+.fsoc{display:flex;gap:10px}
+.fsoc a{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#C9D3FF;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04)}
+.fsoc a:hover{color:#FFFFFF;border-color:#2B4FD8;box-shadow:0 0 14px rgba(43,79,216,.55)}
+.partner{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;border:1px solid rgba(255,255,255,.1);background:rgba(10,12,24,.7);color:var(--fg);transition:border-color .2s ease,box-shadow .2s ease}
+.partner:hover{border-color:#2B4FD8;box-shadow:0 0 16px rgba(43,79,216,.4)}
+.wanav{padding:9px 16px !important;font-size:14px !important;gap:8px !important;animation:crnch-flow 6s linear infinite}
+.wa{position:relative;display:inline-flex;white-space:nowrap;align-items:center;gap:10px;padding:13px 20px;border-radius:999px;font-size:15px;font-weight:600;color:#FFFFFF !important;border:1.5px solid transparent;background:linear-gradient(#0B1A12,#0B1A12) padding-box,linear-gradient(90deg,#25D366,#7CF0A8,#128C7E,#25D366,#A8F5C6,#25D366) border-box;background-size:100% 100%,300% 100%;animation:crnch-flow 6s linear infinite;box-shadow:0 0 22px rgba(37,211,102,.45),0 8px 24px rgba(0,0,0,.5)}
+.wa svg{color:#25D366}
+.wa:hover{box-shadow:0 0 32px rgba(37,211,102,.7),0 8px 24px rgba(0,0,0,.5)}
+@media (max-width:900px){.wanav{width:40px;height:40px;padding:0 !important;justify-content:center}.wa{padding:12px 16px;font-size:14px}.wabar{padding:36px 14px 14px}.wax{right:14px;bottom:17px}[dir=rtl] .wax{left:14px}.wa .walong{display:none}}
+.ver{position:relative;border-radius:999px;border:1px solid var(--line);background:var(--calbg2);height:52px;overflow:hidden}
+.ver.ok{border-color:#2B4FD8;background:rgba(43,79,216,.18);box-shadow:0 0 16px rgba(43,79,216,.4)}
+.vlabel{display:block;position:relative;height:100%}
+.vlabel>span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:var(--t2);pointer-events:none}
+.vrange{-webkit-appearance:none;appearance:none;position:absolute;inset:0;width:100%;height:100%;margin:0;background:transparent;cursor:grab}
+.vrange::-webkit-slider-thumb{-webkit-appearance:none;width:52px;height:52px;border-radius:50%;background:radial-gradient(circle,#2B4FD8 0 38%,#0E1020 40%);border:2px solid #7C93F0;box-shadow:0 0 14px rgba(43,79,216,.7)}
+.vrange::-moz-range-thumb{width:48px;height:48px;border-radius:50%;background:radial-gradient(circle,#2B4FD8 0 38%,#0E1020 40%);border:2px solid #7C93F0}
+.vdone{height:100%;display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;font-weight:600;color:#FFFFFF}
+.chip{padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);color:var(--t1);font-family:inherit;font-size:13px;font-weight:600;cursor:pointer;transition:all .2s ease}
+.chip.on{color:#FFFFFF;border-color:#2B4FD8;background:rgba(43,79,216,.25);box-shadow:0 0 14px rgba(43,79,216,.45)}
+.mtile{position:relative;align-items:flex-start !important;text-align:start;justify-content:flex-start !important;gap:6px !important;padding:16px 14px 14px !important;min-height:0 !important;overflow:hidden}
+.mtile::after{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,rgba(43,79,216,.35),rgba(43,79,216,0) 70%);pointer-events:none;transition:opacity .3s ease;opacity:.6}
+.mtile:hover::after,.mtile.on::after{opacity:1}
+.mtile.on{box-shadow:0 0 24px rgba(43,79,216,.6) !important}
+.tico{width:44px;height:44px;border-radius:13px;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,rgba(43,79,216,.45),rgba(26,42,110,.2));border:1px solid rgba(124,147,240,.4);box-shadow:inset 0 1px 0 rgba(255,255,255,.15),0 0 14px rgba(43,79,216,.35);margin-bottom:4px}
+.tico img{width:22px;height:22px;filter:brightness(1.3)}
+.tico.big{width:54px;height:54px;border-radius:15px;margin:0}.tico.big img{width:26px;height:26px}
+.tname{font-size:15px;font-weight:600;line-height:1.25;color:#FFFFFF}
+.tshort{font-size:12.5px;color:var(--t2);line-height:1.35}
+.popgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:18px 32px;margin-top:16px}
+.whyb{margin-top:14px;padding:14px 16px;border-radius:14px;background:rgba(43,79,216,.12);border:1px solid rgba(124,147,240,.25)}
+@media (max-width:900px){.mtile{padding:14px 10px 12px !important}.tname{font-size:13px}.tshort{display:none}.tcat{display:none}.tico{width:40px;height:40px}}
+.mtile{animation:crnch-flow 7s linear infinite !important}
+.mtile:nth-child(2n){animation-duration:5.5s !important;animation-direction:reverse !important}
+.mtile:nth-child(3n){animation-duration:8.5s !important}
+.mtile:nth-child(4n+1){animation-delay:-2s !important}
+.mtile:nth-child(5n+2){animation-delay:-4.5s !important}
+.mtile:nth-child(7n){animation-duration:6.2s !important;animation-delay:-1.3s !important}
+@media (prefers-reduced-motion:reduce){.mtile{animation:none !important}}
+.aichip{display:inline-flex;align-items:center;gap:7px;padding:5px 6px 5px 14px;border-radius:999px;background:#FFFFFF;color:#2B4FD8;font-size:13px;font-weight:700;box-shadow:0 0 16px rgba(43,79,216,.45);cursor:default}
+.qact{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.qbtn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);font-size:14px;font-weight:600;color:var(--fg)}
+.qbtn:hover{border-color:#2B4FD8;box-shadow:0 0 14px rgba(43,79,216,.45)}
+.qbtn.wa2:hover{border-color:#25D366;box-shadow:0 0 14px rgba(37,211,102,.45)}
+.nextsteps{margin-top:24px;padding:18px 18px 8px;border-radius:16px;background:rgba(43,79,216,.08);border:1px solid rgba(124,147,240,.2)}
+.nstep{display:flex;gap:12px;align-items:flex-start;padding-bottom:12px;font-size:14px;line-height:1.5;color:var(--t1)}
+.nstep b{color:#FFFFFF;font-weight:600}
+.nstep>span{flex:none;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#FFFFFF;background:#2B4FD8}
+.langsel{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);color:#C9D3FF}
+.langsel select{background:transparent;border:0;color:#FFFFFF;font-family:inherit;font-size:13px;font-weight:600;cursor:pointer;outline:none}
+.langsel select option{background:#0E1020;color:#FFFFFF}
+.hs{display:flex;gap:16px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-padding-inline:32px;padding:30px 32px 64px;margin:-16px -32px -36px;position:relative;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;cursor:grab}
+.hs::-webkit-scrollbar{display:none}
+.glassy .hs .glass,.hs .glass,.hs .gc{box-shadow:inset 0 1px 0 var(--ghi),0 10px 26px rgba(0,0,0,.35) !important}
+.hs>*{flex:none;scroll-snap-align:start}
+.hs-svc>*{width:min(400px,86vw)}
+.hs-work>*{width:min(280px,72vw)}
+.hs.drag{cursor:grabbing;scroll-snap-type:none}
+.hs.drag *{user-select:none;pointer-events:none}
+.dots{display:flex;gap:8px;justify-content:center}
+.dot{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.28);cursor:pointer;transition:background .2s ease,transform .2s ease}
+.dot.on{background:#FFFFFF;transform:scale(1.15)}
+@keyframes crnch-flow3{0%{background-position:0 0,0 0,0% 50%}100%{background-position:0 0,0 0,300% 50%}}
+.glassy .slide{border:1.5px solid transparent !important;background:radial-gradient(120% 80% at 15% 0%,rgba(124,147,240,.09),transparent 55%) padding-box,linear-gradient(#0B0D16,#0B0D16) padding-box,linear-gradient(90deg,#2B4FD8,#7C93F0,#1A2A6E,#2B4FD8,#9DB0FF,#2B4FD8) border-box !important;background-size:100% 100%,100% 100%,300% 100% !important;animation:crnch-flow3 7s linear infinite !important}
+.glassy .slide:nth-child(2){animation-duration:5.5s !important;animation-direction:reverse !important}
+.glassy .slide:nth-child(3){animation-duration:8.5s !important;animation-delay:-3s !important}
+.glassy .slide:nth-child(4){animation-duration:6.2s !important;animation-direction:reverse !important;animation-delay:-1.5s !important}
+@media (prefers-reduced-motion:reduce){.glassy .slide{animation:none !important}}
+.glassy .hs-work .gc{border:1.5px solid transparent !important;background:linear-gradient(#0B0D16,#0B0D16) padding-box,linear-gradient(90deg,#2B4FD8,#7C93F0,#1A2A6E,#2B4FD8,#9DB0FF,#2B4FD8) border-box !important;background-size:100% 100%,300% 100% !important;animation:crnch-flow 7s linear infinite !important}
+.glassy .hs-work .gc:nth-child(2){animation-duration:5.5s !important;animation-direction:reverse !important}
+.glassy .hs-work .gc:nth-child(3){animation-duration:8.5s !important;animation-delay:-3s !important}
+.glassy .hs-work .gc:nth-child(4){animation-duration:6.2s !important;animation-direction:reverse !important;animation-delay:-1.5s !important}
+@media (prefers-reduced-motion:reduce){.glassy .hs-work .gc{animation:none !important}}
+.aicard:nth-child(2n){animation-duration:5.5s;animation-direction:reverse}.aicard:nth-child(3n){animation-duration:9s;animation-delay:-3s}
+.aitop{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}.aitop .tico{margin:0}
+.aiul{list-style:none;margin:0;padding:0}.aiul li{position:relative;padding:5px 0 5px 18px;font-size:13.5px;color:#FFFFFF}
+@media (max-width:1100px){.aigrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:900px){.aigrid{grid-template-columns:1fr 1fr;gap:10px}.aicard{padding:16px 14px}.aih{font-size:16px}.aip{font-size:13px}.aiul li{font-size:12.5px}.aicard:last-child{grid-column:1/-1}}
+@media (max-width:520px){.aigrid{grid-template-columns:1fr}}
+.aiitem{display:flex;align-items:center;gap:12px;padding:6px 16px;border-left:1px solid rgba(124,147,240,.22)}.aiitem:first-child{border-left:0}
+.aiitem .tico{margin:0;flex:none}.aibar .aih{font-size:16px;margin:0 0 2px}.aibar .aip{margin:0;font-size:13px;color:var(--t2)}
+@media (max-width:1100px){.aibar{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:14px}.aiitem:nth-child(4){border-left:0}}
+@media (max-width:900px){.aibar{grid-template-columns:1fr 1fr;padding:16px 6px}.aiitem{padding:8px 10px;border-left:0}.aiitem:last-child{grid-column:1/-1;justify-content:center}.aibar .aih{font-size:14px}.aibar .aip{font-size:12px}}
+.slop{display:inline-block;margin:0 auto 14px;padding:6px 14px;border-radius:999px;background:#FFFFFF;color:#1A2A6E;font-size:14px;font-weight:600;letter-spacing:.01em;transform:rotate(-2deg)}
+.aibar2{display:flex;align-items:center;gap:22px;padding:16px 18px 16px 24px;border-radius:999px;border:1.5px solid transparent;background:linear-gradient(rgba(10,12,24,.88),rgba(10,12,24,.88)) padding-box,linear-gradient(90deg,#2B4FD8,#7C93F0,#1A2A6E,#2B4FD8,#9DB0FF,#2B4FD8) border-box;background-size:100% 100%,300% 100%;animation:crnch-flow 7s linear infinite;box-shadow:0 0 26px rgba(43,79,216,.28)}
+.ailead{flex:none}.ailine{font-size:18px;font-weight:400;white-space:nowrap}.aisub{margin-top:4px;font-size:12.5px;color:var(--t2);display:flex;align-items:center;gap:8px;white-space:nowrap}
+.aibar2 .slop{margin:0;padding:3px 9px;font-size:11.5px;transform:none}
+.aichips{flex:1;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;min-width:0}
+.aichip{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;border:1px solid rgba(124,147,240,.35);background:rgba(43,79,216,.14);font-size:13px;font-weight:500;white-space:nowrap}
+.aichip img{width:15px;height:15px;filter:brightness(1.3)}
+.aibtn{flex:none;display:inline-flex;border-radius:999px;padding:11px 20px;font-size:14px;font-weight:600;white-space:nowrap}
+@media (max-width:1180px){.aisub{display:none}}
+@media (max-width:900px){.aibar2{flex-direction:column;border-radius:24px;gap:12px;padding:16px}.ailead{text-align:center}.ailine{font-size:16px;white-space:normal}.aisub{display:flex;justify-content:center;flex-wrap:wrap;white-space:normal;text-align:center}.aichips{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;width:100%;scrollbar-width:none;padding-bottom:2px}.aichips::-webkit-scrollbar{display:none}.aichip{font-size:12px;padding:6px 10px}}
+.mobstreams{margin-bottom:24px !important}
+.lng-ar{font-family:Outfit,"Noto Kufi Arabic","Geeza Pro",Tahoma,sans-serif !important}
+.lng-zh{font-family:Outfit,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif !important}
+[dir=rtl] .hs,[dir=rtl] #brand-row{direction:ltr}[dir=rtl] .hs>*{direction:rtl}
+[dir=rtl] .mtile{text-align:right}
+.slop{transform:none !important}
+.ptab{justify-content:flex-start !important;white-space:normal !important;text-align:start;min-width:0;padding:8px 8px 8px 12px !important;line-height:1.2}
+.ptxt{flex:1;min-width:0}
+.picon{flex:none;width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#2B4FD8;color:#FFFFFF;font-size:16px;font-weight:600;line-height:1;box-shadow:0 0 10px rgba(43,79,216,.55)}
+.ptab.on .picon{background:#FFFFFF;color:#1A2A6E}
+.ptab{width:100% !important;box-sizing:border-box !important;overflow:hidden;justify-content:space-between !important;gap:8px !important;padding:10px 10px 10px 14px !important}
+.ptab img{display:none !important}
+.ptxt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.picon{width:18px !important;height:18px !important;font-size:13px !important;box-shadow:none !important}
+.kw{font-weight:600;text-shadow:0 0 22px rgba(43,79,216,.65)}
+
+.warr{width:46px;height:46px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--fg);background:var(--gfill);border:1px solid var(--gedge)}
+.warr:hover{border-color:#7C93F0;box-shadow:0 0 18px rgba(43,79,216,.45)}
+@media (min-width:901px){
+.brandrow{gap:64px !important;padding:12px 56px 16px !important}
+.bitem{width:132px !important}
+.brandrow .ring,.glassy .brandrow .ring{width:108px !important;height:108px !important}
+.brandrow .bname{font-size:14px;margin-top:4px}
+.hs-work{gap:20px;scroll-padding-inline:32px}
+.hs-work>*{width:calc((100% - 60px) / 4) !important;scroll-snap-align:start}
+}
+@media (max-width:900px){.warr{display:none}}
+.wnav{position:relative;z-index:2}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body style="margin:0;background:#0A0A0A">
+<div id="app"></div>
+<template id="dc-tpl">
+<div class="{{rootCls}}" style="position: relative; overflow-x: clip; max-width: 100vw; font-family: Outfit, Helvetica, sans-serif; color: var(--fg); background: var(--bg); min-height: 100vh; {{themeVars}}">
+<sc-if value="{{isGlass}}" hint-placeholder-val="{{ true }}"><div aria-hidden="true" style="position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none"><span class="orb" style="width: 620px; height: 620px; left: -120px; top: 8%; background: {{orbA}}"></span><span class="orb orb2" style="width: 520px; height: 520px; right: -140px; top: 30%; background: {{orbB}}"></span><span class="orb orb3" style="width: 460px; height: 460px; left: 30%; bottom: -160px; background: {{orbC}}"></span></div></sc-if>
+
+<div style="background: #2B4FD8; color: #FFFFFF; text-align: center; font-size: clamp(12px, 3.2vw, 13px); letter-spacing: .02em; padding: 9px 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Booking 2027 retainers now. <a href="#book" style="font-weight: 600; text-decoration: underline; color: #FFFFFF">Book a call →</a></div>
+
+<header style="position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line)">
+<nav style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: nowrap">
+<a href="#top" aria-label="CRNCH Media home" style="flex: none"><img src="assets/crnch-logo.svg" alt="CRNCH" style="height: 22px; display: block; filter: var(--logof)"></a>
+<div class="navlinks" style="display: flex; gap: 32px; font-size: 14px"><a href="#services">Services</a><a href="#work">Work</a><a href="#systems">Systems</a><a href="#ai">AI</a><a href="#faq">FAQ</a></div>
+<div style="display: flex; align-items: center; gap: 10px; flex: none"><a class="wa wanav" href="https://wa.me/447783155535" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.6z"/><path d="M9 8.6c.2-.5.5-.5.8-.5h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.6 1 1.4 1.8 2.4 2.4.2.1.4.1.5 0l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5 0 .9-.7 1.7-1.6 1.8-1 .1-2.6-.3-4.3-1.9-1.6-1.5-2.4-3.2-2.4-4.2 0-.7.3-1.3.4-1.8z" fill="currentColor" stroke="none"/></svg><span class="walong">WhatsApp</span></a><a href="#book" class="ge navcta cta" style="border-radius: 999px; padding: 10px 20px; font-size: 14px; white-space: nowrap">Book a call</a><button type="button" class="ge navb burger" onClick="{{menuToggle}}" aria-expanded="{{menuOpen}}" aria-label="Menu" style="width: 42px; height: 42px; color: var(--fg)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="{{burgerPath}}"/></svg></button></div>
+</nav>
+<sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}"><div class="mobmenu" onClick="{{menuClose}}"><a href="#services">Services</a><a href="#work">Work</a><a href="#systems">Systems</a><a href="#ai">AI</a><a href="#book">Book a call</a><a href="#faq">FAQ</a></div></sc-if>
+</header>
+
+<section id="top" style="position: relative; overflow: hidden; background: radial-gradient(ellipse 45% 50% at 50% 50%,  var(--glow) 0%, var(--bg) 70%); background-size: 180% 180%" class="drift">
+<div class="herofade" aria-hidden="true"></div>
+
+
+
+<div style="max-width: 1240px; margin: 0 auto; position: relative; z-index: 1; padding: 110px 32px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px">
+<div style="font-size: 12px; font-weight: 500; letter-spacing: .24em; color: var(--acc)">YOUR CREATIVE PARTNER</div>
+<h1 style="margin: 0; font-weight: 300; font-size: clamp(52px, 9vw, 132px); line-height: .98; letter-spacing: -.02em">Content built for<br><span class="shine" style="font-weight: 600" aria-hidden="true">{{word}}</span><span class="sr">luxury brands.</span></h1>
+<p style="margin: 0; max-width: 620px; font-size: 19px; line-height: 1.55; font-weight: 300; color: var(--t1)">Content production, visual branding and AI innovation for luxury businesses. Built to build desirability, and to convert.</p>
+<div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin-top: 8px">
+<a href="#book" class="ge cta" style="border-radius: 999px; padding: 16px 30px; font-size: 16px">Book a <b style="font-weight: 600">discovery call</b></a>
+</div>
+</div>
+<div style="position: relative; z-index: 1; padding: 10px 0 70px; overflow: hidden">
+<div style="text-align: center; font-size: 20px; font-weight: 300; color: var(--t2); margin-bottom: 44px">Some of the brands and names we work with</div>
+<div class="brandrow" id="brand-row" onTouchStart="{{brandHold}}" onPointerDown="{{brandHold}}" onWheel="{{brandHold}}">
+<sc-for list="{{clients2}}" as="c" hint-placeholder-count="10">
+<div class="bitem" style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+<div class="ring"><div style="width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle at 35% 30%, var(--glow), var(--fill) 70%); display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600; color: var(--fg); letter-spacing: .02em; position: relative; overflow: hidden">{{c.init}}<sc-if value="{{c.hasImg}}" hint-placeholder-val="{{ false }}"><img src="{{c.img}}" alt="{{c.name}}" loading="eager" decoding="sync" draggable="false" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; image-rendering: auto"></sc-if></div></div>
+<div class="bname"><sc-for list="{{c.lines}}" as="ln" hint-placeholder-count="2"><div class="bline" style="display: block; white-space: nowrap">{{ln}}</div></sc-for></div>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="work" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 30px 32px 10px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px; margin-bottom: 44px">
+<div><div style="font-size: 12px; font-weight: 500; letter-spacing: .24em; color: var(--acc); margin-bottom: 14px">SELECTED WORK</div><h2 style="margin: 0; font-size: clamp(38px, 5vw, 64px); font-weight: 300; line-height: 1.04">You've seen our <span class="kw">content.</span></h2></div>
+<p style="margin: 0; max-width: 520px; color: var(--t1); font-weight: 300; line-height: 1.55">Short-form video, photography and campaigns for some of London's leading luxury businesses.</p>
+</div>
+<div id="work-row" class="hs hs-work" onScroll="{{workOnScroll}}">
+<sc-for list="{{work}}" as="w" hint-placeholder-count="4">
+<article class="gc" style="overflow: hidden">
+<sc-if value="{{w.hasVideo}}" hint-placeholder-val="{{ false }}"><div class="reelbox"><video src="{{w.video}}" autoplay muted loop playsinline preload="metadata"></video></div></sc-if>
+<sc-if value="{{w.noVideo}}" hint-placeholder-val="{{ true }}"><div style="aspect-ratio: 4 / 5; background: radial-gradient(circle at 70% 80%, var(--glow), var(--fill) 65%); display: flex; align-items: center; justify-content: center; font-size: 11px; letter-spacing: .2em; color: var(--ph)">[ REEL ]</div></sc-if>
+<div style="padding: 18px"><div style="font-size: 17px; font-weight: 500">{{w.name}}</div><div style="margin-top: 6px; font-size: 13px; color: var(--t3)">{{w.tag}}</div></div>
+</article>
+</sc-for>
+</div>
+<div class="wnav" style="margin-top: 6px; display: flex; align-items: center; justify-content: center; gap: 18px">
+<button type="button" class="warr" onClick="{{workPrev}}" aria-label="Previous videos"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+<div class="dots"><sc-for list="{{workDots}}" as="d" hint-placeholder-count="4"><button type="button" onClick="{{d.go}}" aria-label="{{d.label}}" class="{{d.cls}}"></button></sc-for></div>
+<button type="button" class="warr" onClick="{{workNext}}" aria-label="Next videos"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+</div>
+</section>
+
+<section id="services" class="drift" style="position: relative; overflow: hidden; background: radial-gradient(ellipse 30% 55% at 35% 40%,  var(--glow) 0%, var(--bg) 70%); background-size: 180% 180%">
+<sc-for list="{{stars}}" as="st" hint-placeholder-count="12"><span aria-hidden="true" style="position: absolute; left: {{st.x}}; top: {{st.y}}; width: {{st.s}}; height: {{st.s}}; border-radius: 50%; background: var(--star); opacity: .55"></span></sc-for>
+<div style="position: relative; max-width: 1560px; margin: 0 auto; padding: 30px 32px 30px; display: flex; flex-direction: column; align-items: center; text-align: center">
+<h2 style="margin: 0 0 14px; font-size: clamp(36px, 5.6vw, 84px); font-weight: 500; line-height: 1.02; letter-spacing: -.02em">Four services. <span class="shine" style="font-weight: 600">One partner.</span></h2>
+<p style="margin: 0 0 28px; max-width: 680px; font-size: 20px; font-weight: 400; line-height: 1.5; color: var(--t1)">Everything a luxury business needs to be <span class="bglow">seen, wanted and chosen</span>, produced and managed by us every month.</p>
+<a href="#book" class="ge cta" style="border-radius: 999px; padding: 16px 30px; font-size: 16px">Book a <b style="font-weight: 600">discovery call</b></a>
+<div class="hwrap" style="align-self: stretch; margin-top: 36px; text-align: left">
+<div id="svc-track" class="hs hs-svc" onScroll="{{svcOnScroll}}">
+<sc-for list="{{services}}" as="s" hint-placeholder-count="4">
+<div class="glass slide" style="padding: 26px 24px 18px">
+<div style="display: flex; align-items: center; gap: 20px"><span class="itile big"><img src="{{s.ic}}" alt="" style="width: 30px; height: 30px"></span><div><h3 style="margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -.01em; line-height: 1.1">{{s.t}}</h3></div></div>
+<p style="margin: 12px 0 0; font-size: 18px; line-height: 1.5; color: var(--t1); font-weight: 400">{{s.i1}}<span class="bglow">{{s.hi}}</span>{{s.i2}}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px"><sc-for list="{{s.pills}}" as="p" hint-placeholder-count="5"><span class="pill">{{p}}</span></sc-for></div>
+<div style="height: 1px; background: var(--line); margin: 16px 0 2px"></div>
+<div style="display: grid; grid-template-columns: repeat(1, minmax(0, 1fr))">
+<sc-for list="{{s.items}}" as="it" hint-placeholder-count="6">
+<div style="display: flex; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line)">
+<span class="itile"><img src="{{it.ic}}" alt="" style="width: 20px; height: 20px"></span>
+<div><div style="font-size: 18px; font-weight: 600; line-height: 1.35; color: var(--fg)">{{it.a}}</div><div style="margin-top: 4px; font-size: 15px; color: var(--t2); line-height: 1.5">{{it.b}}</div></div>
+</div>
+</sc-for>
+</div>
+</div>
+</sc-for>
+</div>
+</div>
+<div style="margin-top: 14px"><div class="dots"><sc-for list="{{svcDots}}" as="d" hint-placeholder-count="4"><button type="button" onClick="{{d.go}}" aria-label="{{d.label}}" class="{{d.cls}}"></button></sc-for></div></div>
+</div>
+</section>
+
+<section id="book" class="drift" style="position: relative; overflow: hidden; background: radial-gradient(ellipse 40% 50% at 50% 55%, var(--glow) 0%, var(--bg) 70%); background-size: 180% 180%">
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 30px 32px 30px; display: flex; flex-direction: column; align-items: center; text-align: center">
+<h2 style="margin: 0 0 14px; font-size: clamp(36px, 5.6vw, 84px); font-weight: 500; line-height: 1.02; letter-spacing: -.02em">Let's talk about <span class="shine" style="font-weight: 600">your brand.</span></h2>
+<p style="margin: 0 0 30px; max-width: 640px; font-size: 20px; line-height: 1.5; color: var(--t1)">Pick a time that suits you. Use the calendar below to book in your <span class="bglow">free 30-minute discovery call</span>.</p>
+<div class="glass cal" style="width: 100%; max-width: 1080px; text-align: left; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); overflow: hidden">
+<div style="padding: 22px 24px; border-right: 1px solid var(--line)">
+<div style="font-size: 13px; color: var(--t3)">CRNCH Media</div>
+<h3 style="margin: 4px 0 18px; font-size: 24px; font-weight: 600; line-height: 1.15">Discovery call</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 10px 18px; font-size: 14px; color: var(--t1)"><div style="display: flex; gap: 12px; align-items: center"><span class="itile" style="width: 30px; height: 30px; border-radius: 9px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7C93F0" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>30 minutes</div><div style="display: flex; gap: 12px; align-items: center"><span class="itile" style="width: 30px; height: 30px; border-radius: 9px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7C93F0" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg></span>Video call, link sent on booking</div><div style="display: flex; gap: 12px; align-items: center"><span class="itile" style="width: 30px; height: 30px; border-radius: 9px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7C93F0" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9S9.5 5.5 12 3z"/></svg></span>Europe/London</div></div>
+</div>
+<div style="padding: 24px 24px; border-right: 1px solid var(--line); grid-column: span 2">
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px"><div style="font-size: 18px; font-weight: 600">{{calMonth}} <span style="color: var(--t3); font-weight: 400">{{calYear}}</span></div><div style="display: flex; gap: 8px"><button type="button" class="calnav" onClick="{{calPrev}}" disabled="{{calNoPrev}}" aria-label="Previous month">‹</button><button type="button" class="calnav" onClick="{{calNext}}" disabled="{{calNoNext}}" aria-label="Next month">›</button></div></div>
+<div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; text-align: center">
+<sc-for list="{{dows}}" as="d" hint-placeholder-count="7"><div style="font-size: 12px; font-weight: 600; letter-spacing: .14em; color: var(--t3); padding-bottom: 8px">{{d}}</div></sc-for>
+<sc-for list="{{days}}" as="d" hint-placeholder-count="32"><button type="button" class="{{d.cls}}" onClick="{{d.pick}}" disabled="{{d.off}}" aria-label="{{d.label}}">{{d.n}}</button></sc-for>
+</div>
+</div>
+<div style="padding: 24px 22px; display: flex; flex-direction: column">
+<div style="font-size: 18px; font-weight: 600; margin-bottom: 18px">{{dayTitle}}</div>
+<sc-if value="{{booked}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 14px; align-items: flex-start"><span class="itile big"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7C93F0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg></span><div style="font-size: 22px; font-weight: 600">Request ready.</div><div style="font-size: 15px; line-height: 1.6; color: var(--t2)">{{bookedText}} Send the email that just opened and we'll confirm with a video link.</div></div>
+</sc-if>
+<sc-if value="{{choosing}}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{slots}}" as="t" hint-placeholder-count="7"><button type="button" class="{{t.cls}}" onClick="{{t.pick}}">{{t.t}}</button></sc-for>
+</div>
+<sc-if value="{{canConfirm}}" hint-placeholder-val="{{ false }}"><button type="button" class="ge cta" onClick="{{confirm}}" style="margin-top: 16px; border-radius: 999px; padding: 15px 20px; font-family: inherit; font-size: 15px; font-weight: 600; color: var(--fg); cursor: pointer">Request {{pickedTime}}</button></sc-if>
+</sc-if>
+<sc-if value="{{noDay}}" hint-placeholder-val="{{ true }}"><div style="font-size: 15px; line-height: 1.6; color: var(--t3)">Choose a highlighted date to see available times.</div></sc-if>
+</div>
+<div class="prep" style="grid-column: 1 / -1; border-top: 1px solid var(--line); padding: 20px 28px">
+<div style="font-size: 15px; font-weight: 600; margin-bottom: 10px">Get the most from <span class="bglow">your call</span></div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><sc-for list="{{prepTabs}}" as="p" hint-placeholder-count="2"><button type="button" class="{{p.cls}}" onClick="{{p.pick}}" aria-expanded="{{p.on}}"><span class="ptxt">{{p.t}}</span><span class="picon" aria-hidden="true">{{p.icon}}</span></button></sc-for></div>
+<sc-if value="{{prepShow}}" hint-placeholder-val="{{ false }}"><div class="prepbody"><sc-for list="{{prepSel.items}}" as="it" hint-placeholder-count="5"><div style="display: flex; gap: 10px; padding: 8px 0"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7C93F0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 12.5l5 5L20 6"/></svg><div style="font-size: 14px; line-height: 1.5"><b style="font-weight: 600">{{it.a}}.</b> <span style="color: var(--t2)">{{it.b}}</span></div></div></sc-for></div></sc-if>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="systems" style="position: relative; overflow: hidden; background: radial-gradient(ellipse 45% 45% at 50% 50%,  var(--glow) 0%, var(--bg) 70%); background-size: 180% 180%" class="drift">
+<div style="max-width: 1240px; margin: 0 auto; padding: 40px 32px 20px; text-align: center">
+<h2 style="margin: 0 auto 18px; font-size: clamp(38px, 5vw, 64px); font-weight: 300; line-height: 1.04; max-width: 760px">Every service, <span class="kw">one system.</span></h2>
+<p style="margin: 0 auto 56px; max-width: 620px; color: var(--t1); font-weight: 300; line-height: 1.6; font-size: 17px">Bespoke systems built around how your business works. More content, faster turnaround, and enquiries answered around the clock.</p>
+<div class="mobstreams">
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 14px"><sc-for list="{{catChips}}" as="c" hint-placeholder-count="5"><button type="button" class="{{c.cls}}" onClick="{{c.pick}}" aria-pressed="{{c.on}}">{{c.t}}</button></sc-for></div>
+<div style="margin-bottom: 20px; font-size: 14px; color: var(--t2)">Select any service to see what's included</div>
+<div style="display: grid; grid-template-columns: repeat({{streamCols}}, minmax(0, 1fr)); gap: 12px">
+<sc-for list="{{streamCells}}" as="x" hint-placeholder-count="15">
+<sc-if value="{{x.isTile}}" hint-placeholder-val="{{ true }}"><button type="button" class="{{x.cls}}" onClick="{{x.pick}}" aria-expanded="{{x.on}}"><span class="tico"><img src="{{x.ic}}" alt=""></span><span class="tname">{{x.n}}</span><span class="tshort">{{x.short}}</span></button></sc-if>
+<sc-if value="{{x.isDetail}}" hint-placeholder-val="{{ false }}"><div class="popcard" style="--caret: {{x.caret}}"><button type="button" class="sheetx" onClick="{{streamClose}}" aria-label="Close">×</button>
+<div style="display: flex; align-items: center; gap: 14px; padding-right: 40px"><span class="tico big"><img src="{{x.ic}}" alt=""></span><div><div style="font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--acc)">{{x.cat}}</div><div style="font-size: 22px; font-weight: 600">{{x.n}}</div></div></div>
+<div class="popgrid">
+<div><div style="font-size: 16px; line-height: 1.55; color: var(--t1)">{{x.d}}</div><div class="whyb"><div style="font-size: 11px; font-weight: 600; letter-spacing: .2em; color: var(--acc)">WHY IT MATTERS</div><div style="margin-top: 6px; font-size: 15px; font-weight: 500; line-height: 1.5">{{x.w}}</div></div></div>
+<div><div style="font-size: 11px; font-weight: 600; letter-spacing: .2em; color: var(--acc); margin-bottom: 8px">WHAT'S INCLUDED</div><sc-for list="{{x.inc}}" as="i" hint-placeholder-count="3"><div style="display: flex; gap: 10px; padding: 7px 0; font-size: 15px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7C93F0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M4 12.5l5 5L20 6"/></svg>{{i}}</div></sc-for>
+<div style="margin-top: 10px; font-size: 14px; color: var(--t2)"><b style="color: #FFFFFF; font-weight: 600">Best for:</b> {{x.best}}</div>
+<a href="#book" class="ge cta" style="display: inline-flex; margin-top: 16px; border-radius: 999px; padding: 11px 20px; font-size: 14px; font-weight: 600"><span>Talk to us about&nbsp;{{x.n}}</span></a></div>
+</div>
+</div></sc-if>
+</sc-for>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="ai">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 32px 36px">
+<div class="aibar2">
+<div class="ailead"><div class="ailine"><span class="shine" style="font-weight: 600">Human-led.</span> Supported by AI. Always on brand.</div><div class="aisub">Real creatives first, with the latest AI as our thinking partner. Not your typical AI slop.</div></div>
+<a href="#book" class="ge cta aibtn"><span>Book a call</span></a>
+</div>
+</div>
+</section>
+
+<section id="faq">
+<div style="max-width: 1240px; margin: 0 auto; padding: 20px 32px 60px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 40px; align-items: start">
+<div style="max-width: 380px">
+<h2 style="margin: 0 0 12px; font-size: 32px; font-weight: 600; line-height: 1.15">Frequently asked questions</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--t2)">Can't find what you need? <a href="#book" style="color: var(--acc); font-weight: 600">Book a call</a> or email <a href="mailto:adam@crnchmedia.com" style="color: var(--acc); font-weight: 600">adam@crnchmedia.com</a>.</p>
+</div>
+<div style="border-bottom: 1px solid var(--line)">
+<sc-for list="{{faqs}}" as="f" hint-placeholder-count="5">
+<div style="border-top: 1px solid var(--line)">
+<button type="button" onClick="{{f.toggle}}" aria-expanded="{{f.open}}" style="width: 100%; background: none; border: 0; color: var(--fg); font-family: inherit; font-size: 16px; font-weight: 500; text-align: left; padding: 16px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; cursor: pointer"><span>{{f.q}}</span><span style="color: var(--acc); font-size: 20px; line-height: 1">{{f.icon}}</span></button>
+<sc-if value="{{f.open}}" hint-placeholder-val="{{ false }}"><p style="margin: 0 0 16px; color: var(--t2); line-height: 1.6; font-size: 15px; max-width: 640px">{{f.a}}</p></sc-if>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div style="max-width: 1100px; margin: 0 auto; padding: 30px 32px 70px">
+<div class="contactcard">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 36px">
+<div>
+<h2 style="margin: 0 0 10px; font-size: clamp(30px, 3.6vw, 44px); font-weight: 500; line-height: 1.08; letter-spacing: -.01em">Get in <span class="shine" style="font-weight: 600">touch.</span></h2>
+<p style="margin: 0 0 24px; font-size: 16px; line-height: 1.6; color: var(--t2)">Tell us about your brand and what you need, and we'll get back to you.</p>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<a class="cline" href="mailto:adam@crnchmedia.com"><span class="itile" style="width: 38px; height: 38px; border-radius: 11px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#9DB0FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>adam@crnchmedia.com</a>
+<a class="cline" href="https://instagram.com/crnchmedia"><span class="itile" style="width: 38px; height: 38px; border-radius: 11px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#9DB0FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="#9DB0FF"/></svg></span>@crnchmedia</a>
+<div class="cline"><span class="itile" style="width: 38px; height: 38px; border-radius: 11px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#9DB0FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>London</div>
+</div>
+<div class="qact"><a href="https://wa.me/447783155535" target="_blank" rel="noopener" class="qbtn wa2"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#25D366" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.6z"/></svg>Chat on WhatsApp</a><a href="#book" class="qbtn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9DB0FF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Book a call</a></div>
+<div class="nextsteps"><div style="font-size: 11px; font-weight: 600; letter-spacing: .2em; color: var(--acc); margin-bottom: 10px">WHAT HAPPENS NEXT</div>
+<div class="nstep"><span>1</span><div><b>We reply</b> with a few questions about your brand.</div></div>
+<div class="nstep"><span>2</span><div><b>Discovery call</b> to talk through your goals.</div></div>
+<div class="nstep"><span>3</span><div><b>Tailored proposal</b> built around what you need.</div></div>
+</div>
+</div>
+<div>
+<sc-if value="{{sent}}" hint-placeholder-val="{{ false }}"><div style="height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 10px"><div style="font-size: 24px; font-weight: 600">Almost there.</div><div style="font-size: 15px; line-height: 1.6; color: var(--t2)">Your email app should now be open with your message ready. Just press send. If nothing opened, email adam@crnchmedia.com.</div></div></sc-if>
+<sc-if value="{{notSent}}" hint-placeholder-val="{{ true }}">
+<form onSubmit="{{sendMsg}}" style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 12px">
+<label class="fl">Name<input class="fi" type="text" name="name" autocomplete="name" required></label>
+<label class="fl">Email<input class="fi" type="email" name="email" autocomplete="email" required></label>
+</div>
+<label class="fl">Brand or company<input class="fi" type="text" name="company" autocomplete="organization"></label>
+<label class="fl">How can we help?<textarea class="fi" name="message" rows="4" required></textarea></label>
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0">
+<div class="{{verCls}}">
+<sc-if value="{{notVerified}}" hint-placeholder-val="{{ true }}"><label class="vlabel"><span>Slide to confirm you're human</span><input class="vrange" type="range" min="0" max="100" value="{{verVal}}" onInput="{{verSlide}}" onPointerUp="{{verRelease}}" onMouseUp="{{verRelease}}" onTouchEnd="{{verRelease}}" onTouchCancel="{{verRelease}}" aria-label="Slide all the way to confirm you're human"></label></sc-if>
+<sc-if value="{{verified}}" hint-placeholder-val="{{ false }}"><div class="vdone"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg>Verified, you're human</div></sc-if>
+</div>
+<button type="submit" class="ge cta" disabled="{{notVerified}}" style="align-self: flex-start; border-radius: 999px; padding: 14px 28px; font-family: inherit; font-size: 15px; font-weight: 600; color: var(--fg); cursor: pointer; opacity: {{sendOp}}">Send message</button>
+</form>
+</sc-if>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="foot">
+<div style="max-width: 1240px; margin: 0 auto; padding: 50px 32px 28px">
+<div class="fgrid">
+<div style="max-width: 300px">
+<img src="assets/crnch-logo.svg" alt="CRNCH" style="height: 22px; filter: var(--logof)">
+<p style="margin: 16px 0 18px; font-size: 14px; line-height: 1.6; color: var(--t2)">Content built to convert. A creative partner for luxury brands.</p>
+<div class="fsoc"><a href="https://instagram.com/crnchmedia" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a></div>
+</div>
+<div><div class="fh">Explore</div><nav class="fl2" aria-label="Footer"><a href="#top">Home</a><a href="#work">Our content</a><a href="#services">Services</a><a href="#book">Book a call</a><a href="#systems">Systems</a><a href="#ai">AI</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav></div>
+<div><div class="fh">Company</div><div class="fl2"><a href="privacy.html">Privacy policy</a><a href="privacy.html#cookies">Cookie policy</a></div></div>
+<div><div class="fh">Contact</div><div class="fl2"><a href="mailto:adam@crnchmedia.com">adam@crnchmedia.com</a><span style="line-height: 1.6">Registered office:<br>20 Wenlock Road, London N1 7GU</span></div></div>
+</div>
+<div style="margin-top: 36px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.08); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 12px; color: var(--t3)"><span>© 2026 Crunch Media Group, a trading name of SB55 Group Ltd · Company No. 15983971</span><span style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap"><label class="langsel"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9S9.5 5.5 12 3z"/></svg><span class="sr">Language</span><select onChange="{{langPick}}" value="{{lang}}" aria-label="Language"><option value="en">English</option><option value="es">Español</option><option value="zh">中文</option><option value="ar">العربية</option><option value="fr">Français</option></select></label><sc-if value="{{langSoon}}" hint-placeholder-val="{{ false }}"><span style="color: var(--acc)">{{langMsg}}</span></sc-if><a href="#top" style="color: var(--t3)">Back to top ↑</a></span></div>
+</div>
+</footer>
+</div>
+</template>
+<noscript><p style="color:#fff;font-family:sans-serif;padding:40px">CRNCH Media: content built for luxury brands. Email adam@crnchmedia.com or WhatsApp +44 7783 155535.</p></noscript>
+<script src="js/morphdom-umd.min.js"></script>
+<script>
+/* Tiny renderer for the CRNCH site template: {{holes}}, sc-if, sc-for, on* events. */
+class DCLogic { constructor() { this.props = {}; this.state = {}; }
+  setState(p) { this.state = Object.assign({}, this.state || {}, typeof p === 'function' ? p(this.state || {}) : p); DC.schedule(); }
+  forceUpdate() { DC.schedule(); } }
+const DC = (() => {
+  let comp, host, tpl, handlers = {}, hid = 0, queued = false, mounted = false;
+  const EV = ['click','input','change','submit','scroll','wheel','touchstart','touchend','touchcancel','pointerdown','pointerup','mouseup'];
+  const HOLE = /\{\{\s*([^}]*?)\s*\}\}/g;
+  function look(path, scope) {
+    if (path === 'true') return true; if (path === 'false') return false; if (path === 'null') return null;
+    if (/^-?\d+(\.\d+)?$/.test(path)) return +path;
+    if (/^'.*'$/.test(path)) return path.slice(1, -1);
+    const parts = path.split('.'); let v;
+    for (let i = scope.length - 1; i >= 0; i--) { if (scope[i] && parts[0] in scope[i]) { v = scope[i][parts[0]]; break; } }
+    for (let j = 1; j < parts.length && v != null; j++) v = v[parts[j]];
+    return v;
+  }
+  function whole(s) { const m = s.match(/^\s*\{\{\s*([^}]*?)\s*\}\}\s*$/); return m ? m[1] : null; }
+  function interp(s, scope) { return s.replace(HOLE, (_, p) => { const v = look(p, scope); return v == null ? '' : String(v); }); }
+  function render(node, scope, parent) {
+    if (node.nodeType === 3) { if (node.data.indexOf('{{') < 0) parent.appendChild(document.createTextNode(node.data)); else parent.appendChild(document.createTextNode(interp(node.data, scope))); return; }
+    if (node.nodeType !== 1) return;
+    const tag = node.localName;
+    if (tag === 'sc-if') { const v = look(whole(node.getAttribute('value')) || 'false', scope); if (v) kids(node, scope, parent); return; }
+    if (tag === 'sc-for') { const list = look(whole(node.getAttribute('list')), scope) || []; const as = node.getAttribute('as') || 'item';
+      list.forEach((it, i) => { const sc = {}; sc[as] = it; sc.$index = i; kids(node, scope.concat([sc]), parent); }); return; }
+    const el = node.namespaceURI === 'http://www.w3.org/1999/xhtml' ? document.createElement(tag) : document.createElementNS(node.namespaceURI, node.tagName);
+    for (const a of Array.from(node.attributes)) {
+      const n = a.name, val = a.value; if (n.indexOf('hint-') === 0) continue;
+      if (n.length > 2 && n.indexOf('on') === 0) { const p = whole(val); const fn = p && look(p, scope); if (typeof fn === 'function') { const id = 'h' + (hid++); handlers[id] = fn; el.setAttribute('data-on-' + n.slice(2), id); } continue; }
+      const p = whole(val);
+      if (p !== null) { const v = look(p, scope);
+        if (n === 'value' && (tag === 'input' || tag === 'select' || tag === 'textarea')) { el.setAttribute('data-dc-val', v == null ? '' : String(v)); if (tag === 'input') el.setAttribute('value', v == null ? '' : String(v)); continue; }
+        if (n.indexOf('aria-') === 0) { if (v != null) el.setAttribute(n, String(v)); continue; }
+        if (v === false || v == null) continue; el.setAttribute(n, v === true ? '' : String(v)); continue; }
+      el.setAttribute(n, val.indexOf('{{') < 0 ? val : interp(val, scope));
+    }
+    kids(tag === 'template' ? node.content : node, scope, el); parent.appendChild(el);
+  }
+  function kids(node, scope, parent) { for (const c of Array.from(node.childNodes)) render(c, scope, parent); }
+  function paint() {
+    queued = false; handlers = {}; hid = 0;
+    const vals = comp.renderVals(); const wrap = document.createElement('div');
+    kids(tpl.content, [vals], wrap);
+    if (!mounted) { while (wrap.firstChild) host.appendChild(wrap.firstChild); }
+    else morphdom(host, wrap, { childrenOnly: true, onBeforeElUpdated(from, to) {
+      if ((from.tagName === 'INPUT' || from.tagName === 'TEXTAREA') && !to.hasAttribute('data-dc-val') && from.type !== 'range') { to.value = from.value; }
+      return true; } });
+    host.querySelectorAll('[data-dc-val]').forEach(e => { const v = e.getAttribute('data-dc-val'); if (e.value !== v) e.value = v; });
+    if (comp.curLang && comp.curLang !== 'en' && comp.applyLang) comp.applyLang();
+    if (!mounted) { mounted = true; if (comp.componentDidMount) comp.componentDidMount(); }
+  }
+  function dispatch(e) {
+    let el = e.target; const key = 'data-on-' + e.type;
+    while (el && el !== host.parentNode) { if (el.getAttribute && el.hasAttribute(key)) { const fn = handlers[el.getAttribute(key)];
+        if (fn) { const ev = { nativeEvent: e, type: e.type, target: e.target, currentTarget: el, preventDefault: () => e.preventDefault(), stopPropagation: () => e.stopPropagation() }; fn(ev); }
+        if (e.type === 'scroll') return; }
+      el = el.parentNode; }
+  }
+  return {
+    schedule() { if (!queued && mounted) { queued = true; requestAnimationFrame(paint); } },
+    mount(C, h, t) { comp = new C(); host = h; tpl = t;
+      EV.forEach(t => document.addEventListener(t, dispatch, { capture: t === 'scroll', passive: !(t === 'submit' || t === 'click') }));
+      paint(); }
+  };
+})();
+
+class Component extends DCLogic {
+  hsGo(id, i) { const el = document.getElementById(id); if (!el) return; const c = el.children[i]; if (c) el.scrollTo({ left: c.offsetLeft - parseFloat(getComputedStyle(el).paddingLeft || 0), behavior: 'smooth' }); }
+  wPer() { return ((typeof window !== 'undefined' && window.innerWidth) || 1280) > 900 ? 4 : 1; }
+  wPages() { return Math.ceil(16 / this.wPer()); }
+  wStep(el) { const c = el.children[0]; if (!c) return 1; const gap = parseFloat(getComputedStyle(el).columnGap || 16) || 16; return (c.offsetWidth + gap) * this.wPer(); }
+  wGo(i) { const el = document.getElementById('work-row'); if (!el) return; el.scrollTo({ left: i * this.wStep(el), behavior: 'smooth' }); this.setState({ wk: i }); }
+  hsIdx(el) { const c = el.children; if (!c.length) return 0; const w = c[0].offsetWidth + 16; return Math.max(0, Math.min(c.length - 1, Math.round(el.scrollLeft / w))); }
+  hsDrag(id) { const el = document.getElementById(id); if (!el || el.dataset.drag) return; el.dataset.drag = '1'; let down = false, sx = 0, sl = 0, moved = false;
+    el.addEventListener('mousedown', e => { down = true; moved = false; sx = e.pageX; sl = el.scrollLeft; });
+    window.addEventListener('mousemove', e => { if (!down) return; const dx = e.pageX - sx; if (Math.abs(dx) > 4) { moved = true; el.classList.add('drag'); } el.scrollLeft = sl - dx; });
+    window.addEventListener('mouseup', () => { if (!down) return; down = false; el.classList.remove('drag'); if (moved) this.hsGo(id, this.hsIdx(el)); }); }
+  i18n() { return this._i18n || (this._i18n = {", available":[", disponible",", disponible","，可预约","، متاح"],", produced and managed by us every month.":[", producido y gestionado por nosotros cada mes.",", produit et géré par nos soins chaque mois.","，每月由我们制作和管理。","، ننتجه وندير كل شيء شهريًا."],", unavailable":[", no disponible",", indisponible","，不可预约","، غير متاح"],"24/7 enquiries":["Consultas 24/7","Demandes 24/7","全天候咨询","استفسارات على مدار الساعة"],"30 minutes":["30 minutos","30 minutes","30 分钟","30 دقيقة"],"A ballpark helps us suggest the right option first time.":["Una cifra aproximada nos ayuda a sugerirte la opción adecuada a la primera.","Une estimation nous aide à proposer la bonne option dès le départ.","大致预算能帮助我们一次推荐合适的方案。","الميزانية التقريبية تساعدنا على اقتراح الخيار المناسب من أول مرة."],"A calendar invite and video link are on their way.":["Recibirás una invitación de calendario y el enlace de la videollamada.","Une invitation et le lien vidéo sont en route.","日历邀请和视频链接已发送。","دعوة التقويم ورابط الفيديو في طريقهما إليك."],"A rough budget":["Un presupuesto aproximado","Un budget approximatif","大致预算","ميزانية تقريبية"],"AI audit":["Auditoría de IA","Audit IA","AI 评估","تدقيق الذكاء الاصطناعي"],"AI audit and roadmap for your business":["Auditoría de IA y hoja de ruta para tu negocio","Audit IA et feuille de route pour votre entreprise","为您的业务提供 AI 评估和路线图","تدقيق وخارطة طريق للذكاء الاصطناعي لأعمالك"],"AI concierge":["Conserje IA","Concierge IA","AI 礼宾","كونسيرج ذكي"],"AI content":["Contenido con IA","Contenu IA","AI 内容","محتوى بالذكاء الاصطناعي"],"AI tools":["Herramientas de IA","Outils IA","AI 工具","أدوات الذكاء الاصطناعي"],"Ad creative in every format":["Creatividades publicitarias en todos los formatos","Créations publicitaires dans tous les formats","各种格式的广告创意","إعلانات إبداعية بكل الصيغ"],"All":["Todo","Tout","全部","الكل"],"Always on brand.":["Siempre fiel a tu marca.","Toujours fidèle à la marque.","始终贴合品牌。","دائمًا بروح العلامة."],"Auto listings":["Publicaciones automáticas","Annonces automatiques","自动上架","إدراج تلقائي"],"Automated stock listings":["Publicación automática del stock","Mise en ligne automatique du stock","库存自动上架","إدراج تلقائي للمخزون"],"Automation":["Automatización","Automatisation","自动化","الأتمتة"],"Back to top ↑":["Volver arriba ↑","Retour en haut ↑","返回顶部 ↑","العودة للأعلى ↑"],"Bespoke systems built around how your business works. More content, faster turnaround, and enquiries answered around the clock.":["Sistemas a medida según cómo funciona tu negocio. Más contenido, entregas más rápidas y consultas atendidas a cualquier hora.","Des systèmes sur mesure, pensés pour votre façon de travailler. Plus de contenu, des délais plus courts et des demandes traitées jour et nuit.","围绕您的业务方式量身打造的系统。更多内容、更快交付，咨询全天候回复。","أنظمة مصممة حسب طريقة عمل نشاطك. محتوى أكثر، تسليم أسرع، واستفسارات يتم الرد عليها على مدار الساعة."],"Best for:":["Ideal para:","Idéal pour :","适合：","مثالي لـ:"],"Book a":["Reserva una","Réservez un","预约","احجز"],"Book a call":["Reservar llamada","Réserver un appel","预约通话","احجز مكالمة"],"Book a call →":["Reservar llamada →","Réserver un appel →","预约通话 →","احجز مكالمة ←"],"Booking 2027 retainers now.":["Reservando contratos para 2027.","Réservations ouvertes pour 2027.","2027 年合约现已开放预约。","نستقبل حجوزات 2027 الآن."],"Brand":["Marca","Marque","品牌","العلامة"],"Brand guidelines and tone of voice":["Guía de marca y tono de voz","Charte de marque et ton de voix","品牌指南和语调","دليل العلامة ونبرة الصوت"],"Brand or company":["Marca o empresa","Marque ou entreprise","品牌或公司","العلامة أو الشركة"],"Branding":["Branding","Image de marque","品牌形象","الهوية البصرية"],"Brands that want a clear creative vision":["Marcas que buscan una visión creativa clara","Marques qui veulent une vision créative claire","希望拥有清晰创意方向的品牌","علامات تريد رؤية إبداعية واضحة"],"Brands using AI well create more, reply faster and stay ahead of competitors still doing it by hand.":["Las marcas que usan bien la IA crean más, responden antes y van por delante de quienes lo siguen haciendo a mano.","Les marques qui utilisent bien l’IA créent plus, répondent plus vite et devancent ceux qui font encore tout à la main.","善用 AI 的品牌产出更多、回复更快，领先于仍靠手工的竞争者。","العلامات التي تستخدم الذكاء الاصطناعي جيدًا تنتج أكثر وترد أسرع وتتفوق على من لا يزال يعمل يدويًا."],"Brands whose site is holding them back":["Marcas cuya web les frena","Marques freinées par leur site","网站拖后腿的品牌","علامات يعيقها موقعها"],"Brands you admire":["Marcas que admiras","Marques que vous admirez","您欣赏的品牌","علامات تعجبك"],"Briefs and files scattered across inboxes.":["Briefings y archivos dispersos en varios correos.","Briefs et fichiers éparpillés dans plusieurs boîtes mail.","简报和文件散落在各个邮箱。","ملفات وتعليمات متفرقة بين صناديق البريد."],"Busy teams who want it handled":["Equipos ocupados que quieren delegarlo","Équipes occupées qui veulent déléguer","希望全权交托的忙碌团队","فرق مشغولة تريد من يتولى الأمر"],"Buyers judge a piece by its photos before they ever see it in person.":["Los compradores juzgan una pieza por sus fotos antes de verla en persona.","Les acheteurs jugent une pièce sur ses photos avant de la voir en vrai.","买家在亲眼见到商品前，就已通过照片做出判断。","يحكم المشترون على القطعة من صورها قبل رؤيتها."],"CRNCH Media home":["Inicio de CRNCH Media","Accueil CRNCH Media","CRNCH Media 首页","الصفحة الرئيسية لـ CRNCH Media"],"Campaigns people buy into.":["Campañas que enamoran.","Des campagnes qui séduisent.","让人心动的广告活动。","حملات يقتنع بها الناس."],"Can't find what you need?":["¿No encuentras lo que buscas?","Vous ne trouvez pas votre réponse ?","没找到您需要的？","لم تجد ما تبحث عنه؟"],"Captions, hashtags and timings":["Textos, hashtags y horarios","Légendes, hashtags et horaires","文案、标签和发布时间","التعليقات والوسوم والتوقيت"],"Careers":["Empleo","Carrières","招聘","الوظائف"],"Carousels":["Carruseles","Carrousels","轮播图","الكاروسيل"],"Carousels and graphics":["Carruseles y gráficos","Carrousels et visuels","轮播图和图形","الكاروسيل والتصاميم"],"Carousels get saved and shared, putting you in front of new buyers.":["Los carruseles se guardan y se comparten, y te ponen delante de nuevos compradores.","Les carrousels sont enregistrés et partagés, et vous font découvrir par de nouveaux acheteurs.","轮播图会被收藏和分享，让新买家看到您。","الكاروسيل يُحفظ ويُشارك ويضعك أمام مشترين جدد."],"Chat on WhatsApp":["Chatear por WhatsApp","Discuter sur WhatsApp","WhatsApp 聊天","تواصل عبر واتساب"],"Choose a highlighted date to see available times.":["Elige una fecha destacada para ver los horarios.","Choisissez une date en surbrillance pour voir les créneaux.","选择高亮日期查看可选时间。","اختر تاريخًا مميزًا لرؤية الأوقات المتاحة."],"Cinematic campaign films that make people buy into the brand.":["Películas de campaña cinematográficas que hacen creer en la marca.","Des films de campagne cinématographiques qui font adhérer à la marque.","电影级广告片，让人认同品牌。","أفلام حملات سينمائية تجعل الناس يؤمنون بالعلامة."],"Cinematic campaigns":["Campañas cinematográficas","Campagnes cinématographiques","电影级广告","حملات سينمائية"],"Clear direction means every shoot day turns into content that sells.":["Una dirección clara convierte cada día de rodaje en contenido que vende.","Une direction claire transforme chaque tournage en contenu qui vend.","清晰的方向让每个拍摄日都产出能卖货的内容。","التوجيه الواضح يحول كل يوم تصوير إلى محتوى يبيع."],"Close":["Cerrar","Fermer","关闭","إغلاق"],"Colour, type and layout system":["Sistema de color, tipografía y maquetación","Système de couleurs, typographie et mise en page","色彩、字体和版式系统","نظام الألوان والخطوط والتخطيط"],"Company":["Empresa","Entreprise","公司","الشركة"],"Concept, script and storyboard":["Concepto, guion y storyboard","Concept, script et storyboard","创意、脚本和分镜","الفكرة والسيناريو واللوحة القصصية"],"Confirm":["Confirmar","Confirmer","确认","تأكيد"],"Confirmed":["Confirmado","Confirmé","已确认","تم التأكيد"],"Consistency is what keeps you front of mind when someone is ready to buy.":["La constancia te mantiene presente cuando alguien está listo para comprar.","La régularité vous garde en tête quand un client est prêt à acheter.","持续输出让您在顾客准备购买时被想起。","الاستمرارية تبقيك في الذهن عندما يكون العميل جاهزًا للشراء."],"Contact":["Contacto","Contact","联系","تواصل"],"Content":["Contenido","Contenu","内容","المحتوى"],"Content Production":["Producción de contenido","Production de contenu","内容制作","إنتاج المحتوى"],"Content Systems and Innovation":["Sistemas de contenido e innovación","Systèmes de contenu et innovation","内容系统与创新","أنظمة المحتوى والابتكار"],"Content built for":["Contenido creado para","Du contenu conçu pour","内容专为","محتوى مصمم لـ"],"Content built to convert. A creative partner for luxury brands.":["Contenido creado para convertir. Un socio creativo para marcas de lujo.","Du contenu conçu pour convertir. Un partenaire créatif pour les marques de luxe.","为转化而生的内容。奢侈品牌的创意伙伴。","محتوى مصمم ليحقق المبيعات. شريك إبداعي للعلامات الفاخرة."],"Content only.":["Solo contenido.","Contenu uniquement.","只有内容。","محتوى فقط."],"Content production, visual branding and AI innovation for luxury businesses. Built to build desirability, and to convert.":["Producción de contenido, branding visual e innovación con IA para negocios de lujo. Pensado para crear deseo y para convertir.","Production de contenu, identité visuelle et innovation IA pour les maisons de luxe. Pensé pour créer le désir et convertir.","为奢侈品企业提供内容制作、视觉品牌和 AI 创新。打造吸引力，实现转化。","إنتاج المحتوى والهوية البصرية وابتكار الذكاء الاصطناعي للأعمال الفاخرة. مصمم لصناعة الرغبة وتحقيق المبيعات."],"Content scheduling":["Programación de contenido","Planification du contenu","内容排期","جدولة المحتوى"],"Content that never dries up.":["Contenido que nunca se agota.","Du contenu qui ne tarit jamais.","内容源源不断。","محتوى لا ينضب."],"Content, branding and systems that fit how you work.":["Contenido, branding y sistemas que se adaptan a tu forma de trabajar.","Contenu, identité et systèmes adaptés à votre façon de travailler.","贴合您工作方式的内容、品牌和系统。","محتوى وهوية وأنظمة تناسب طريقة عملك."],"Cookie policy":["Política de cookies","Politique de cookies","Cookie 政策","سياسة ملفات تعريف الارتباط"],"Creative direction":["Dirección creativa","Direction créative","创意指导","الإدارة الإبداعية"],"Cutting-edge, refined AI that never cheapens your image.":["IA puntera y refinada que nunca abarata tu imagen.","Une IA de pointe et raffinée qui ne dévalorise jamais votre image.","前沿、精致的 AI，绝不拉低您的形象。","ذكاء اصطناعي متطور وراقٍ لا يقلل من قيمة صورتك."],"Dealers with high-value stock":["Distribuidores con stock de alto valor","Marchands au stock de grande valeur","拥有高价值库存的经销商","تجار بمخزون عالي القيمة"],"December":["Diciembre","Décembre","十二月","ديسمبر"],"Decks, price lists and email.":["Presentaciones, listas de precios y email.","Présentations, listes de prix et emails.","演示文稿、价目表和邮件。","عروض وقوائم أسعار وبريد إلكتروني."],"Design and build":["Diseño y desarrollo","Conception et développement","设计与开发","التصميم والبناء"],"Designed to stop the scroll.":["Diseñado para frenar el scroll.","Conçu pour arrêter le scroll.","让人停止滑动的设计。","مصمم ليوقف التمرير."],"Digital Sales Rep":["Comercial digital","Commercial digital","数字销售代表","مندوب مبيعات رقمي"],"Discovery call":["Llamada de descubrimiento","Appel découverte","初步沟通电话","مكالمة تعارف"],"Do I need to know anything about AI?":["¿Necesito saber algo de IA?","Dois-je m’y connaître en IA ?","我需要懂 AI 吗？","هل أحتاج لمعرفة شيء عن الذكاء الاصطناعي؟"],"Do you build websites?":["¿Hacéis páginas web?","Créez-vous des sites web ?","你们做网站吗？","هل تصممون مواقع إلكترونية؟"],"E-commerce":["E-commerce","E-commerce","电商","التجارة الإلكترونية"],"E-commerce and booking":["E-commerce y reservas","E-commerce et réservations","电商和预约","التجارة الإلكترونية والحجوزات"],"Edit, grade, sound and cutdowns":["Edición, color, sonido y versiones cortas","Montage, étalonnage, son et formats courts","剪辑、调色、音效和短版本","المونتاج والتلوين والصوت والمقاطع القصيرة"],"Edited and retouched to sell.":["Editadas y retocadas para vender.","Retouchées pour vendre.","精修后更好卖。","معدّلة ومنقحة لتبيع."],"Educational and sales carousels":["Carruseles educativos y de venta","Carrousels pédagogiques et commerciaux","教育类和销售类轮播图","كاروسيل تعليمي وبيعي"],"Email":["Email","Email","邮箱","البريد الإلكتروني"],"Enquiries still slip through after hours.":["Las consultas se escapan fuera de horario.","Des demandes passent à la trappe hors horaires.","下班后咨询仍会流失。","الاستفسارات تضيع بعد ساعات العمل."],"Enquiry concierge":["Conserje de consultas","Concierge des demandes","咨询礼宾","كونسيرج الاستفسارات"],"Every brand that wants to be seen":["Toda marca que quiere ser vista","Toute marque qui veut être vue","每个希望被看见的品牌","كل علامة تريد أن تُرى"],"Every post planned, captioned and published on time.":["Cada publicación planificada, redactada y publicada a tiempo.","Chaque post planifié, rédigé et publié à temps.","每条内容按时规划、撰写和发布。","كل منشور مخطط ومكتوب ومنشور في وقته."],"Every service,":["Cada servicio,","Chaque service,","每项服务，","كل خدمة،"],"Everything a luxury business needs to be":["Todo lo que un negocio de lujo necesita para ser","Tout ce dont une maison de luxe a besoin pour être","奢侈品企业所需的一切，让您被","كل ما يحتاجه العمل الفاخر ليكون"],"Everything looks like you.":["Todo se parece a ti.","Tout vous ressemble.","一切都像您。","كل شيء يشبهك."],"Explore":["Explorar","Explorer","浏览","استكشف"],"Found first, nearby.":["Encontrado primero, cerca.","Trouvé en premier, à proximité.","附近搜索，率先出现。","الأول في نتائج البحث القريبة."],"Four services.":["Cuatro servicios.","Quatre services.","四项服务。","أربع خدمات."],"Frequently asked questions":["Preguntas frecuentes","Questions fréquentes","常见问题","الأسئلة الشائعة"],"Full shoot day with cinematic kit":["Día de rodaje completo con equipo cinematográfico","Journée de tournage complète avec matériel cinéma","整天拍摄，配备电影级设备","يوم تصوير كامل بمعدات سينمائية"],"Gaps in your feed while you wait.":["Huecos en tu feed mientras esperas.","Des trous dans votre fil pendant l’attente.","等待期间内容断档。","فجوات في محتواك أثناء الانتظار."],"Generalist content.":["Contenido genérico.","Du contenu généraliste.","泛泛的内容。","محتوى عام."],"Get found online":["Que te encuentren online","Être trouvé en ligne","让客户在网上找到您","اجعلهم يجدونك على الإنترنت"],"Get in":["Ponte en","Prenez","联系","تواصل"],"Get the most from":["Saca el máximo partido a","Tirez le meilleur de","充分利用","استفد أقصى استفادة من"],"Growing reach and saves":["Más alcance y guardados","Plus de portée et d’enregistrements","提升曝光和收藏","زيادة الوصول والحفظ"],"Growth":["Crecimiento","Croissance","增长","النمو"],"Growth and reporting":["Crecimiento e informes","Croissance et reporting","增长与报告","النمو والتقارير"],"Hand-off to your team when ready":["Traspaso a tu equipo cuando esté listo","Transmission à votre équipe au bon moment","时机成熟时转交给您的团队","تسليم العميل لفريقك عند الجاهزية"],"Hero films":["Películas principales","Films phares","品牌大片","أفلام رئيسية"],"Home":["Inicio","Accueil","首页","الرئيسية"],"Hooks, captions and edits":["Ganchos, textos y edición","Accroches, légendes et montage","开头钩子、文案和剪辑","الافتتاحيات والتعليقات والمونتاج"],"How can we help?":["¿Cómo podemos ayudarte?","Comment pouvons-nous vous aider ?","我们能帮您什么？","كيف يمكننا مساعدتك؟"],"How fast is turnaround?":["¿Cuál es el plazo de entrega?","Quels sont les délais ?","交付需要多久？","ما مدة التسليم؟"],"How we could work together":["Cómo podríamos trabajar juntos","Comment nous pourrions travailler ensemble","我们可以如何合作","كيف يمكننا العمل معًا"],"Human-led. AI-powered.":["Dirigido por personas. Impulsado por IA.","Guidé par l’humain. Propulsé par l’IA.","由人主导，AI 驱动。","بقيادة بشرية. بقوة الذكاء الاصطناعي."],"Ideas for your brand":["Ideas para tu marca","Idées pour votre marque","为您品牌准备的创意","أفكار لعلامتك"],"Identity":["Identidad","Identité","标识","الهوية"],"Identity and guidelines":["Identidad y guías","Identité et charte","标识与指南","الهوية والدليل"],"In your brand, mobile-first.":["Con tu marca, pensado para móvil.","À votre image, pensé mobile.","贴合品牌，移动优先。","بروح علامتك ومصمم للجوال أولًا."],"Instagram, TikTok and website, so we can look together.":["Instagram, TikTok y web, para revisarlos juntos.","Instagram, TikTok et site web, pour les regarder ensemble.","Instagram、TikTok 和网站，我们一起看看。","إنستغرام وتيك توك والموقع لنراجعها معًا."],"Instagram, TikTok, Shorts and LinkedIn.":["Instagram, TikTok, Shorts y LinkedIn.","Instagram, TikTok, Shorts et LinkedIn.","Instagram、TikTok、Shorts 和 LinkedIn。","إنستغرام وتيك توك وشورتس ولينكدإن."],"Is there a minimum term?":["¿Hay permanencia mínima?","Y a-t-il une durée minimum ?","有最短合约期吗？","هل هناك حد أدنى للمدة؟"],"Know what converts":["Saber qué convierte","Savoir ce qui convertit","了解什么能转化","اعرف ما يحقق المبيعات"],"Language":["Idioma","Langue","语言","اللغة"],"Latest AI, set up":["La IA más reciente, configurada","La dernière IA, installée","最新 AI，一键到位","أحدث ذكاء اصطناعي، جاهز"],"Launches, new stock, events or busy seasons coming up.":["Lanzamientos, nuevo stock, eventos o temporadas fuertes.","Lancements, nouveau stock, événements ou saisons chargées à venir.","即将到来的新品发布、新库存、活动或旺季。","إطلاقات أو مخزون جديد أو فعاليات أو مواسم مزدحمة قادمة."],"Launches, rebrands and seasonal campaigns":["Lanzamientos, rebrandings y campañas de temporada","Lancements, refontes et campagnes saisonnières","新品发布、品牌焕新和季节性活动","إطلاقات وتجديد علامات وحملات موسمية"],"Let's talk about":["Hablemos de","Parlons de","聊聊","لنتحدث عن"],"Lifestyle and in-hand imagery":["Imágenes lifestyle y en mano","Visuels lifestyle et portés","生活方式和手持图片","صور أسلوب حياة وصور باليد"],"Logo refinement and brand marks":["Refinado de logotipo y marcas","Affinage du logo et des marques","标志优化和品牌标识","تحسين الشعار والعلامات"],"Logo, colour and type that make everything look like you.":["Logotipo, color y tipografía que hacen que todo se parezca a ti.","Logo, couleurs et typographie qui vous ressemblent partout.","标志、色彩和字体，让一切都像您。","شعار وألوان وخطوط تجعل كل شيء يشبهك."],"London":["Londres","Londres","伦敦","لندن"],"Look like you":["Parecerte a ti","À votre image","做自己的样子","بهويتك أنت"],"Luxury brands ready to use AI without looking generic":["Marcas de lujo listas para usar IA sin parecer genéricas","Marques de luxe prêtes à utiliser l’IA sans paraître génériques","准备使用 AI 又不想显得千篇一律的奢侈品牌","علامات فاخرة مستعدة لاستخدام الذكاء الاصطناعي دون أن تبدو عادية"],"Luxury buyers pay for confidence. A consistent brand gives it to them.":["Los compradores de lujo pagan por confianza. Una marca coherente se la da.","Les clients du luxe paient pour la confiance. Une marque cohérente la leur donne.","奢侈品买家为信任买单，统一的品牌带来信任。","مشترو الفخامة يدفعون مقابل الثقة. والعلامة المتناسقة تمنحهم إياها."],"Menu":["Menú","Menu","菜单","القائمة"],"Message sent.":["Mensaje enviado.","Message envoyé.","消息已发送。","تم إرسال الرسالة."],"Monthly content calendar":["Calendario mensual de contenido","Calendrier de contenu mensuel","每月内容日历","تقويم محتوى شهري"],"Monthly ideas session":["Sesión mensual de ideas","Séance d’idées mensuelle","每月创意会议","جلسة أفكار شهرية"],"Monthly insight on what converts, feeding the next plan.":["Datos mensuales sobre lo que convierte para el siguiente plan.","Chaque mois, ce qui convertit nourrit le plan suivant.","每月洞察转化效果，指导下一步计划。","رؤى شهرية حول ما يحقق المبيعات لتغذية الخطة التالية."],"Monthly performance report":["Informe mensual de rendimiento","Rapport de performance mensuel","每月效果报告","تقرير أداء شهري"],"More enquiries, more sales, a sharper brand, or all three.":["Más consultas, más ventas, una marca más afilada, o las tres cosas.","Plus de demandes, plus de ventes, une marque plus affûtée, ou les trois.","更多咨询、更多销售、更鲜明的品牌，或三者兼得。","استفسارات أكثر، مبيعات أكثر، علامة أقوى، أو الثلاثة معًا."],"Most sales are lost to slow replies, not lack of interest.":["La mayoría de ventas se pierden por respuestas lentas, no por falta de interés.","La plupart des ventes se perdent par lenteur de réponse, pas par manque d’intérêt.","大多数订单流失是因为回复慢，而不是缺乏兴趣。","معظم المبيعات تضيع بسبب بطء الرد، لا بسبب قلة الاهتمام."],"Name":["Nombre","Nom","姓名","الاسم"],"New brands and refreshes":["Marcas nuevas y renovaciones","Nouvelles marques et refontes","新品牌和品牌焕新","علامات جديدة وتجديدات"],"New stock, website listings and ads":["Nuevo stock, fichas web y anuncios","Nouveau stock, fiches produit et publicités","新库存、网站商品页和广告","مخزون جديد وقوائم الموقع والإعلانات"],"Next month":["Mes siguiente","Mois suivant","下个月","الشهر التالي"],"Next month plan from the data":["Plan del mes siguiente basado en datos","Plan du mois suivant basé sur les données","根据数据制定下月计划","خطة الشهر التالي من البيانات"],"Next steps":["Próximos pasos","Prochaines étapes","下一步","الخطوات التالية"],"No. Every AI output is art-directed by us and checked against your brand guidelines. AI speeds up the work, people make the creative calls.":["No. Cada resultado de IA lo dirigimos nosotros y se revisa con tu guía de marca. La IA acelera el trabajo; las decisiones creativas las toman personas.","Non. Chaque création IA est dirigée par nos soins et vérifiée selon votre charte. L’IA accélère le travail, les humains prennent les décisions créatives.","不会。每个 AI 产出都由我们进行艺术指导，并对照品牌指南检查。AI 加快工作，创意决策由人来做。","لا. كل ناتج من الذكاء الاصطناعي نوجهه فنيًا ونراجعه وفق دليل علامتك. الذكاء الاصطناعي يسرّع العمل، والبشر يتخذون القرارات الإبداعية."],"Not at all. We audit, set up and run the tools for you, then train your team so they feel confident using them.":["Para nada. Auditamos, configuramos y gestionamos las herramientas por ti, y luego formamos a tu equipo para que las use con confianza.","Pas du tout. Nous auditons, installons et gérons les outils pour vous, puis formons votre équipe pour qu’elle les utilise sereinement.","完全不需要。我们为您评估、搭建并运行这些工具，再培训您的团队自信使用。","إطلاقًا. نحن نقيّم الأدوات ونجهزها ونديرها، ثم ندرب فريقك ليستخدمها بثقة."],"Not your typical AI slop.":["No es la típica IA cutre.","Pas votre IA bas de gamme habituelle.","不是那种粗制滥造的 AI。","ليس ذكاءً اصطناعيًا رديئًا كالمعتاد."],"On-set direction":["Dirección en rodaje","Direction sur le plateau","现场指导","توجيه أثناء التصوير"],"One considered look across":["Una imagen cuidada en","Une image soignée sur","统一精致的形象，贯穿","مظهر واحد متقن عبر"],"One partner.":["Un socio.","Un partenaire.","一个伙伴。","شريك واحد."],"One shoot, a month of content.":["Un rodaje, un mes de contenido.","Un tournage, un mois de contenu.","一次拍摄，一个月的内容。","تصوير واحد، محتوى لشهر كامل."],"One standout film gives every other post something to build on.":["Una película destacada da a cada publicación algo sobre lo que construir.","Un film fort donne une base à chaque post qui suit.","一部出色的影片，让后续每条内容都有依托。","فيلم مميز واحد يمنح كل منشور أساسًا يبني عليه."],"Our content":["Nuestro contenido","Notre contenu","我们的内容","محتوانا"],"Our partners":["Nuestros socios","Nos partenaires","合作伙伴","شركاؤنا"],"Outreach that never goes quiet.":["Un seguimiento que nunca se detiene.","Un suivi qui ne décroche jamais.","从不停歇的跟进。","متابعة لا تتوقف."],"Owners who want results, not guesswork":["Dueños que quieren resultados, no suposiciones","Dirigeants qui veulent des résultats, pas des suppositions","要结果、不要猜测的老板","ملاك يريدون نتائج لا تخمينات"],"Per project":["Por proyecto","Sur devis","按项目","حسب المشروع"],"Performance reporting":["Informes de rendimiento","Reporting de performance","效果报告","تقارير الأداء"],"Photography":["Fotografía","Photographie","摄影","التصوير الفوتوغرافي"],"Pick a date":["Elige una fecha","Choisissez une date","选择日期","اختر تاريخًا"],"Pick a time that suits you. Use the calendar below to book in your":["Elige la hora que mejor te venga. Usa el calendario de abajo para reservar tu","Choisissez le créneau qui vous convient. Utilisez le calendrier ci-dessous pour réserver votre","选择适合您的时间。使用下方日历预约您的","اختر الوقت المناسب لك. استخدم التقويم أدناه لحجز"],"Planned and posted":["Planificado y publicado","Planifié et publié","规划并发布","مخطط ومنشور"],"Posting across every platform":["Publicación en todas las plataformas","Publication sur toutes les plateformes","全平台发布","النشر على جميع المنصات"],"Powered by Cal.com · [ Live booking embed connects here ]":["Con tecnología de Cal.com · [ Aquí se conecta la reserva en directo ]","Propulsé par Cal.com · [ Intégration de réservation ici ]","由 Cal.com 提供支持 · [ 此处接入实时预约 ]","بدعم من Cal.com · [ هنا يتم ربط الحجز المباشر ]"],"Previous month":["Mes anterior","Mois précédent","上个月","الشهر السابق"],"Print":["Impresión","Print","印刷","المطبوعات"],"Print collateral":["Material impreso","Supports imprimés","印刷物料","مطبوعات"],"Privacy policy":["Política de privacidad","Politique de confidentialité","隐私政策","سياسة الخصوصية"],"Produced to UK print spec.":["Producido con especificaciones de impresión del Reino Unido.","Produit selon les normes d’impression britanniques.","按英国印刷标准制作。","منتج وفق مواصفات الطباعة البريطانية."],"Product and lifestyle":["Producto y lifestyle","Produit et lifestyle","产品和生活方式","منتجات وأسلوب حياة"],"Product and lifestyle shots, edited and retouched to sell.":["Fotos de producto y lifestyle, editadas y retocadas para vender.","Photos produit et lifestyle, retouchées pour vendre.","产品和生活方式照片，精修后更好卖。","صور منتجات وأسلوب حياة معدّلة ومنقحة لتبيع."],"Product photography":["Fotografía de producto","Photographie produit","产品摄影","تصوير المنتجات"],"Quoted per project":["Presupuesto por proyecto","Sur devis, par projet","按项目报价","السعر حسب المشروع"],"Reels, TikTok, Shorts":["Reels, TikTok, Shorts","Reels, TikTok, Shorts","Reels、TikTok、Shorts","ريلز، تيك توك، شورتس"],"Reels, TikToks and Shorts that keep your feed alive.":["Reels, TikToks y Shorts que mantienen vivo tu feed.","Des Reels, TikToks et Shorts qui font vivre votre fil.","让内容保持活力的 Reels、TikTok 和 Shorts。","ريلز وتيك توك وشورتس تبقي حسابك نابضًا."],"Registered office:":["Domicilio social:","Siège social :","注册地址：","المكتب المسجل:"],"Reporting":["Informes","Reporting","报告","التقارير"],"Repurposed for every platform":["Adaptado a cada plataforma","Décliné pour chaque plateforme","适配各平台","معاد توظيفه لكل منصة"],"Retainer or project, and what each would include.":["Contrato mensual o proyecto, y qué incluiría cada uno.","Abonnement ou projet, et ce que chacun comprend.","长期合约还是单个项目，以及各自包含的内容。","عقد شهري أو مشروع، وما يشمله كل منهما."],"Retainers run for a minimum of three months and are invoiced in advance on the 1st of each month.":["Los contratos tienen una duración mínima de tres meses y se facturan por adelantado el día 1 de cada mes.","Les abonnements durent au minimum trois mois et sont facturés d’avance le 1er de chaque mois.","合约最短三个月，每月 1 日预付。","العقود لمدة ثلاثة أشهر على الأقل وتُفوتر مقدمًا في الأول من كل شهر."],"Retouching and colour grading":["Retoque y corrección de color","Retouche et étalonnage","修图和调色","التنقيح وتصحيح الألوان"],"SELECTED WORK":["TRABAJOS SELECCIONADOS","RÉALISATIONS","精选作品","أعمال مختارة"],"SEO and local search":["SEO y búsqueda local","SEO et recherche locale","SEO 和本地搜索","تحسين محركات البحث والبحث المحلي"],"Sales assets":["Material de ventas","Supports de vente","销售物料","مواد البيع"],"Scoped to what you need.":["A medida de lo que necesitas.","Adapté à vos besoins.","按需定制。","حسب احتياجك."],"Scroll-stopping design":["Diseño que frena el scroll","Design qui arrête le scroll","吸睛设计","تصميم يوقف التمرير"],"Scroll-stopping social graphics that read as one brand.":["Gráficos para redes que frenan el scroll y hablan como una sola marca.","Des visuels qui arrêtent le scroll et parlent d’une seule voix.","吸睛的社交图形，统一呈现品牌。","تصاميم توقف التمرير وتعكس علامة واحدة."],"Select any service to see what's included":["Selecciona un servicio para ver qué incluye","Sélectionnez un service pour voir son contenu","选择任一服务查看包含内容","اختر أي خدمة لترى ما تتضمنه"],"Sell or book online.":["Vende o reserva online.","Vendez ou réservez en ligne.","在线销售或预约。","بِع أو احجز عبر الإنترنت."],"Send message":["Enviar mensaje","Envoyer le message","发送消息","إرسال الرسالة"],"Services":["Servicios","Services","服务","الخدمات"],"Several suppliers.":["Varios proveedores.","Plusieurs prestataires.","多个供应商。","عدة موردين."],"Shoot days when they fit you in.":["Días de rodaje cuando les viene bien.","Des tournages quand ils ont le temps.","拍摄日看别人的档期。","أيام تصوير حسب جدولهم."],"Shoot planning and shot lists":["Planificación de rodaje y listas de planos","Préparation du tournage et listes de plans","拍摄规划和镜头清单","تخطيط التصوير وقوائم اللقطات"],"Short-form":["Formato corto","Format court","短视频","قصير"],"Short-form video":["Vídeo corto","Vidéo courte","短视频","فيديو قصير"],"Short-form video is where luxury buyers discover new dealers today.":["El vídeo corto es donde los compradores de lujo descubren hoy nuevos distribuidores.","C’est en vidéo courte que les acheteurs de luxe découvrent aujourd’hui de nouveaux marchands.","如今奢侈品买家通过短视频发现新经销商。","الفيديو القصير هو المكان الذي يكتشف فيه مشترو الفخامة التجار الجدد اليوم."],"Short-form video · Print":["Vídeo corto · Impresión","Vidéo courte · Print","短视频 · 印刷","فيديو قصير · مطبوعات"],"Short-form video, photography and campaigns for some of London's leading luxury businesses.":["Vídeo corto, fotografía y campañas para algunos de los principales negocios de lujo de Londres.","Vidéo courte, photographie et campagnes pour certaines des plus grandes maisons de luxe de Londres.","为伦敦多家顶尖奢侈品企业打造短视频、摄影和广告活动。","فيديو قصير وتصوير وحملات لبعض أبرز الأعمال الفاخرة في لندن."],"Show reel":["Showreel","Showreel","作品集锦","عرض الأعمال"],"Show service":["Ver servicio","Voir le service","查看服务","عرض الخدمة"],"Slide all the way to confirm you're human":["Desliza hasta el final para confirmar que eres humano","Glissez jusqu’au bout pour confirmer que vous êtes humain","滑到底以确认您是真人","اسحب حتى النهاية لتأكيد أنك إنسان"],"Slide to confirm you're human":["Desliza para confirmar que eres humano","Glissez pour confirmer que vous êtes humain","滑动以确认您是真人","اسحب لتأكيد أنك إنسان"],"Social graphics":["Gráficos para redes","Visuels réseaux sociaux","社交图形","تصاميم التواصل الاجتماعي"],"Soon":["Pronto","Bientôt","即将推出","قريبًا"],"Standard turnaround for one-off video is 3 to 5 days, with 24-hour express delivery available.":["El plazo estándar para un vídeo puntual es de 3 a 5 días, con entrega exprés en 24 horas disponible.","Le délai standard pour une vidéo ponctuelle est de 3 à 5 jours, avec livraison express en 24 h possible.","单个视频的标准交付期为 3 至 5 天，可提供 24 小时加急。","مدة التسليم المعتادة للفيديو الواحد من 3 إلى 5 أيام، مع إمكانية التسليم السريع خلال 24 ساعة."],"Stock and booking integrations":["Integraciones de stock y reservas","Intégrations stock et réservations","库存和预约系统集成","ربط المخزون والحجوزات"],"Story and highlight graphics":["Gráficos para stories y destacados","Visuels stories et à la une","快拍和精选封面图形","تصاميم القصص والمميزة"],"Studio and on-location product shots":["Fotos de producto en estudio y en exteriores","Photos produit en studio et en extérieur","棚拍和外景产品照","تصوير المنتجات في الاستوديو وفي الموقع"],"Systems":["Sistemas","Systèmes","系统","الأنظمة"],"Tailored proposal":["Propuesta a medida","Proposition sur mesure","定制方案","عرض مخصص"],"Talk to us about":["Háblanos de","Parlons de","和我们聊聊","حدثنا عن"],"Team training as the tools evolve":["Formación del equipo a medida que evolucionan las herramientas","Formation de l’équipe au fil de l’évolution des outils","随工具更新培训团队","تدريب الفريق مع تطور الأدوات"],"Technical, on-page and local SEO":["SEO técnico, on-page y local","SEO technique, on-page et local","技术、站内和本地 SEO","تحسين تقني وداخلي ومحلي لمحركات البحث"],"Tell us about your brand and what you need, and we'll get back to you.":["Cuéntanos sobre tu marca y lo que necesitas, y te responderemos.","Parlez-nous de votre marque et de vos besoins, nous reviendrons vers vous.","告诉我们您的品牌和需求，我们会尽快回复。","أخبرنا عن علامتك وما تحتاجه وسنعود إليك."],"Thanks for getting in touch. We'll be in touch soon.":["Gracias por escribirnos. Te responderemos pronto.","Merci pour votre message. Nous revenons vers vous rapidement.","感谢联系，我们会尽快回复。","شكرًا لتواصلك. سنعود إليك قريبًا."],"The latest AI tools and bespoke systems,":["Las últimas herramientas de IA y sistemas a medida,","Les derniers outils IA et des systèmes sur mesure,","最新 AI 工具和定制系统，","أحدث أدوات الذكاء الاصطناعي وأنظمة مخصصة،"],"The same look they give everyone else.":["La misma imagen que le dan a todo el mundo.","Le même rendu que pour tout le monde.","和别人一样的千篇一律。","نفس المظهر الذي يقدمونه للجميع."],"Timings and what happens after the call.":["Horarios y qué pasa después de la llamada.","Le planning et la suite après l’appel.","时间安排以及通话后的流程。","المواعيد وما يحدث بعد المكالمة."],"Training":["Formación","Formation","培训","التدريب"],"Two or three accounts whose content you'd love to match.":["Dos o tres cuentas cuyo contenido te encantaría igualar.","Deux ou trois comptes dont vous aimeriez égaler le contenu.","两三个您希望达到其内容水准的账号。","حسابان أو ثلاثة تود أن يضاهي محتواك محتواها."],"Upcoming moments":["Próximos momentos clave","Temps forts à venir","即将到来的重要时刻","مناسبات قادمة"],"Verified, you're human":["Verificado, eres humano","Vérifié, vous êtes humain","验证通过，您是真人","تم التحقق، أنت إنسان"],"Video call, link sent on booking":["Videollamada, enlace enviado al reservar","Appel vidéo, lien envoyé à la réservation","视频通话，预约后发送链接","مكالمة فيديو، يُرسل الرابط عند الحجز"],"Video content strategy":["Estrategia de contenido en vídeo","Stratégie de contenu vidéo","视频内容策略","استراتيجية محتوى الفيديو"],"Video content · Edits":["Contenido en vídeo · Edición","Contenu vidéo · Montage","视频内容 · 剪辑","محتوى فيديو · مونتاج"],"Video spots · Photography":["Spots en vídeo · Fotografía","Spots vidéo · Photographie","视频短片 · 摄影","مقاطع فيديو · تصوير"],"Visual Branding":["Branding visual","Identité visuelle","视觉品牌","الهوية البصرية"],"WHAT HAPPENS NEXT":["QUÉ PASA DESPUÉS","LA SUITE","接下来","ماذا يحدث بعد ذلك"],"WHAT'S INCLUDED":["QUÉ INCLUYE","CE QUI EST INCLUS","包含内容","ما يشمله"],"WHY IT MATTERS":["POR QUÉ IMPORTA","POURQUOI C’EST IMPORTANT","为什么重要","لماذا يهم"],"We pick, set up and run the newest AI tools across your content, sales and admin.":["Elegimos, configuramos y gestionamos las herramientas de IA más nuevas en tu contenido, ventas y administración.","Nous choisissons, installons et gérons les outils IA les plus récents pour votre contenu, vos ventes et votre gestion.","我们为您的内容、销售和行政挑选、搭建并运行最新 AI 工具。","نختار أحدث أدوات الذكاء الاصطناعي ونجهزها وندير عملها في المحتوى والمبيعات والإدارة."],"We reply":["Respondemos","Nous répondons","我们回复","نرد عليك"],"Web Development and SEO":["Desarrollo web y SEO","Développement web et SEO","网站开发与 SEO","تطوير المواقع وتحسين محركات البحث"],"Web and SEO":["Web y SEO","Web et SEO","网站与 SEO","المواقع وتحسين البحث"],"Web design":["Diseño web","Design web","网页设计","تصميم المواقع"],"Website design and build":["Diseño y desarrollo web","Conception et développement de site","网站设计与开发","تصميم وبناء المواقع"],"Websites":["Webs","Sites web","网站","المواقع"],"Websites that load fast and get found by the right buyers.":["Webs rápidas que encuentran los compradores adecuados.","Des sites rapides, trouvés par les bons acheteurs.","加载快、被对的买家找到的网站。","مواقع سريعة يجدها المشترون المناسبون."],"What converts, every month.":["Qué convierte, cada mes.","Ce qui convertit, chaque mois.","每月了解什么能转化。","ما يحقق المبيعات، كل شهر."],"What does a retainer include?":["¿Qué incluye un contrato mensual?","Que comprend un abonnement ?","长期合约包含什么？","ماذا يشمل العقد الشهري؟"],"What is Content Systems and Innovation?":["¿Qué son los sistemas de contenido e innovación?","Que sont les systèmes de contenu et l’innovation ?","什么是内容系统与创新？","ما هي أنظمة المحتوى والابتكار؟"],"What to have ready":["Qué tener preparado","Ce qu’il faut préparer","需要准备什么","ما يجب تجهيزه"],"What to post more and less of":["Qué publicar más y menos","Quoi publier plus ou moins","该多发什么、少发什么","ما تنشر أكثر وما تنشر أقل"],"What we'll talk about":["De qué hablaremos","Ce dont nous parlerons","我们会聊什么","ما سنتحدث عنه"],"What you sell, who buys it, and where you want to be in 12 months.":["Qué vendes, quién lo compra y dónde quieres estar en 12 meses.","Ce que vous vendez, qui achète et où vous voulez être dans 12 mois.","您卖什么、谁在买，以及 12 个月后的目标。","ما تبيعه ومن يشتريه وأين تريد أن تكون بعد 12 شهرًا."],"What's working, what isn't, and what's been holding you back.":["Qué funciona, qué no y qué te ha estado frenando.","Ce qui marche, ce qui ne marche pas et ce qui vous freine.","哪些有效、哪些无效、什么一直在拖后腿。","ما ينجح وما لا ينجح وما يعيقك."],"WhatsApp and DM replies 24/7":["Respuestas por WhatsApp y DM 24/7","Réponses WhatsApp et DM 24/7","WhatsApp 和私信全天候回复","ردود واتساب والرسائل على مدار الساعة"],"WhatsApp and DMs answered 24/7.":["WhatsApp y DM respondidos 24/7.","WhatsApp et DM traités 24/7.","WhatsApp 和私信全天候回复。","الرد على واتساب والرسائل على مدار الساعة."],"Where your content is now":["Dónde está tu contenido ahora","Où en est votre contenu","您目前的内容现状","أين يقف محتواك الآن"],"Will AI make my brand look generic?":["¿La IA hará que mi marca parezca genérica?","L’IA va-t-elle rendre ma marque banale ?","AI 会让我的品牌显得千篇一律吗？","هل سيجعل الذكاء الاصطناعي علامتي تبدو عادية؟"],"Work":["Trabajo","Réalisations","作品","أعمالنا"],"YOUR CREATIVE PARTNER":["TU SOCIO CREATIVO","VOTRE PARTENAIRE CRÉATIF","您的创意伙伴","شريكك الإبداعي"],"Yes. Web Development and SEO is quoted per project, based on scope.":["Sí. El desarrollo web y SEO se presupuesta por proyecto, según el alcance.","Oui. Le développement web et le SEO sont chiffrés par projet, selon le périmètre.","是的。网站开发与 SEO 按项目范围报价。","نعم. تطوير المواقع وتحسين البحث يُسعّر حسب المشروع ونطاقه."],"You see exactly what is working, so budget goes where it converts.":["Ves exactamente qué funciona, así el presupuesto va donde convierte.","Vous voyez exactement ce qui marche, et le budget va là où ça convertit.","清楚看到什么有效，预算花在能转化的地方。","ترى بالضبط ما ينجح، فتذهب الميزانية إلى ما يحقق المبيعات."],"You're booked in.":["Reserva confirmada.","C’est réservé.","预约成功。","تم حجزك."],"You've seen our":["Ya has visto nuestro","Vous avez déjà vu notre","您早已看过我们的","لقد رأيت"],"Your business and goals":["Tu negocio y objetivos","Votre activité et vos objectifs","您的业务和目标","نشاطك وأهدافك"],"Your goals":["Tus objetivos","Vos objectifs","您的目标","أهدافك"],"Your links":["Tus enlaces","Vos liens","您的链接","روابطك"],"Your website is where serious buyers check you out before they get in touch.":["Tu web es donde los compradores serios te investigan antes de contactarte.","Votre site est l’endroit où les acheteurs sérieux vous jaugent avant de vous contacter.","认真的买家在联系您之前，都会先看您的网站。","موقعك هو المكان الذي يتفقدك فيه المشترون الجادون قبل التواصل."],"[ REEL ]":["[ REEL ]","[ REEL ]","[ 视频 ]","[ ريل ]"],"[ Registered business address ]":["[ Dirección social registrada ]","[ Adresse du siège social ]","[ 公司注册地址 ]","[ عنوان المقر المسجل ]"],"boutiques.":["boutiques.","boutiques.","精品店。","البوتيكات."],"built around what you need.":["a medida de lo que necesitas.","adapté à vos besoins.","按需定制。","مصمم حسب احتياجك."],"built to convert":["creado para convertir","conçu pour convertir","为转化而生","مصمم ليحقق المبيعات"],"content.":["contenido.","contenu.","内容。","محتوانا."],"discovery call":["llamada de descubrimiento","appel découverte","初步沟通电话","مكالمة تعارف"],"every touchpoint":["cada punto de contacto","chaque point de contact","每个触点","كل نقطة تواصل"],"found by the right buyers":["encontrado por los compradores adecuados","trouvé par les bons acheteurs","被对的买家找到","يجدك المشترون المناسبون"],"free 30-minute discovery call":["llamada de descubrimiento gratuita de 30 minutos","appel découverte gratuit de 30 minutes","30 分钟免费初步沟通电话","مكالمة تعارف مجانية لمدة 30 دقيقة"],"included in every retainer":["incluido en cada contrato","inclus dans chaque abonnement","每个合约均包含","مشمول في كل عقد"],"luxury brands.":["marcas de lujo.","marques de luxe.","奢侈品牌。","العلامات الفاخرة."],"one system.":["un sistema.","un système.","一个系统。","نظام واحد."],"or email":["o escribe a","ou écrivez à","或发邮件至","أو راسلنا على"],"seen, wanted and chosen":["visto, deseado y elegido","vu, désiré et choisi","被看见、被渴望、被选择","مرئيًا ومرغوبًا ومختارًا"],"showrooms.":["showrooms.","showrooms.","展厅。","صالات العرض."],"to talk through your goals.":["para hablar de tus objetivos.","pour parler de vos objectifs.","聊聊您的目标。","للحديث عن أهدافك."],"touch.":["contacto.","contact.","我们。","معنا."],"watch dealers.":["distribuidores de relojes.","marchands de montres.","名表经销商。","تجار الساعات."],"with a few questions about your brand.":["con unas preguntas sobre tu marca.","avec quelques questions sur votre marque.","并附上几个关于您品牌的问题。","مع بعض الأسئلة عن علامتك."],"your brand.":["tu marca.","votre marque.","您的品牌。","علامتك."],"your call":["tu llamada","votre appel","您的通话","مكالمتك"],"© 2026 Crunch Media Group, a trading name of SB55 Group Ltd · Company No. 15983971":["© 2026 Crunch Media Group, nombre comercial de SB55 Group Ltd · N.º de empresa 15983971","© 2026 Crunch Media Group, nom commercial de SB55 Group Ltd · N° d’entreprise 15983971","© 2026 Crunch Media Group，SB55 Group Ltd 旗下品牌 · 公司编号 15983971","© 2026 Crunch Media Group، اسم تجاري لشركة SB55 Group Ltd · رقم الشركة 15983971"],"MON":["LUN","LUN","周一","الإثنين"],"TUE":["MAR","MAR","周二","الثلاثاء"],"WED":["MIÉ","MER","周三","الأربعاء"],"THU":["JUE","JEU","周四","الخميس"],"FRI":["VIE","VEN","周五","الجمعة"],"SAT":["SÁB","SAM","周六","السبت"],"SUN":["DOM","DIM","周日","الأحد"],"Ideas and direction":["Ideas y dirección","Idées et direction","创意与指导","أفكار وتوجيه"],"Fresh monthly ideas and shoot direction that keep every piece on brand.":["Ideas nuevas cada mes y dirección de rodaje para que todo sea fiel a la marca.","De nouvelles idées chaque mois et une direction de tournage fidèle à la marque.","每月新创意和拍摄指导，让每件作品都贴合品牌。","أفكار جديدة كل شهر وتوجيه تصوير يحافظ على روح العلامة."],"Lead tracking and follow-ups":["Seguimiento de leads y recordatorios","Suivi des prospects et relances","潜在客户跟踪和跟进","تتبع العملاء والمتابعة"],"An assistant in your tone of voice that answers, qualifies and follows up every enquiry.":["Un asistente con tu tono de voz que responde, cualifica y hace seguimiento de cada consulta.","Un assistant à votre ton qui répond, qualifie et relance chaque demande.","用您的语调回复、筛选并跟进每一条咨询的助手。","مساعد بنبرة علامتك يرد على كل استفسار ويؤهله ويتابعه."],"CRM follow-ups and reminders":["Seguimientos y recordatorios en el CRM","Relances et rappels CRM","CRM 跟进和提醒","متابعات وتذكيرات CRM"],"Busy shops with lots of stock":["Tiendas con mucho stock","Boutiques avec beaucoup de stock","库存量大的忙碌店铺","متاجر مزدحمة بمخزون كبير"],"Listings, follow-ups and admin handled quietly in the background.":["Publicaciones, seguimientos y administración gestionados en segundo plano.","Annonces, relances et administratif gérés en coulisses.","上架、跟进和行政工作在后台默默完成。","الإدراج والمتابعات والإدارة تُنجز بهدوء في الخلفية."],"Less time on admin means more time with buyers.":["Menos tiempo en administración, más tiempo con compradores.","Moins de temps sur l’administratif, plus de temps avec les acheteurs.","少花时间在行政上，多花时间陪买家。","وقت أقل في الإدارة يعني وقتًا أكثر مع المشترين."],"Less admin":["Menos administración","Moins d’administratif","减少行政工作","إدارة أقل"],"Replies 24/7":["Respuestas 24/7","Réponses 24/7","全天候回复","ردود على مدار الساعة"],"5B+ views":["+5 mil millones de visualizaciones","5 Md+ de vues","50 亿+ 播放","+5 مليارات مشاهدة"],"15+ years":["+15 años","15+ ans","15 年+","+15 عامًا"],"IRL + AI":["Real + IA","Réel + IA","实拍 + AI","واقعي + ذكاء اصطناعي"],"The latest, most advanced AI. Not your typical AI slop.":["La IA más avanzada y reciente. No es la típica IA cutre.","L’IA la plus récente et la plus avancée. Pas votre IA bas de gamme habituelle.","最新、最先进的 AI，不是那种粗制滥造的 AI。","أحدث وأقوى تقنيات الذكاء الاصطناعي. ليس ذكاءً اصطناعيًا رديئًا كالمعتاد."],"Human-led.":["Dirigido por personas.","Guidé par l’humain.","由人主导。","بقيادة بشرية."],"Supported by AI. Always on brand.":["Con el apoyo de la IA. Siempre fiel a tu marca.","Soutenu par l’IA. Toujours fidèle à la marque.","AI 辅助，始终贴合品牌。","بدعم من الذكاء الاصطناعي. دائمًا بروح العلامة."],"Real creatives first, with the latest AI as our thinking partner. Not your typical AI slop.":["Primero, creativos reales, con la IA más reciente como compañera de ideas. No es la típica IA cutre.","D’abord de vrais créatifs, avec l’IA la plus récente comme partenaire de réflexion. Pas votre IA bas de gamme habituelle.","真人创意优先，最新 AI 作为我们的思考伙伴。不是那种粗制滥造的 AI。","المبدعون الحقيقيون أولًا، وأحدث تقنيات الذكاء الاصطناعي شريكنا في التفكير. ليس ذكاءً اصطناعيًا رديئًا كالمعتاد."],"Some of the brands and names we work with":["Algunas de las marcas y nombres con los que trabajamos","Quelques marques et grands noms avec lesquels nous travaillons","部分合作品牌与知名人士","بعض العلامات والأسماء التي نعمل معها"],"Watch on Instagram":["Ver en Instagram","Voir sur Instagram","在 Instagram 观看","شاهد على إنستغرام"],"Regular short-form videos":["Vídeos cortos frecuentes","Vidéos courtes régulières","定期短视频","فيديوهات قصيرة منتظمة"],"Shoots when they suit your business,":["Rodajes cuando mejor le vengan a tu negocio,","Des tournages quand cela convient à votre activité,","在最适合您业务的时间拍摄，","تصوير في الوقت الذي يناسب عملك،"],"Shoots on your schedule":["Rodajes a tu ritmo","Des tournages selon votre agenda","按您的时间安排拍摄","تصوير حسب جدولك"],"Every retainer is built around your business, with shoots scheduled when they suit you best, Content Systems and Innovation, a monthly content plan and a performance report. We tailor the details on your discovery call.":["Cada contrato se adapta a tu negocio, con rodajes cuando mejor te vengan, sistemas de contenido e innovación, un plan mensual de contenido y un informe de rendimiento. Concretamos los detalles en tu llamada de descubrimiento.","Chaque abonnement est conçu autour de votre activité, avec des tournages planifiés quand cela vous convient, les systèmes de contenu et l’innovation, un plan de contenu mensuel et un rapport de performance. Nous affinons les détails lors de votre appel découverte.","每个合约都围绕您的业务定制：在最适合您的时间拍摄、内容系统与创新、每月内容计划和效果报告。具体细节在初步沟通电话中确定。","كل عقد مصمم حول عملك، مع جلسات تصوير في الأوقات التي تناسبك، وأنظمة المحتوى والابتكار، وخطة محتوى شهرية وتقرير أداء. نحدد التفاصيل في مكالمة التعارف."],"Creative ideas and real synergy behind and in front of the lens,":["Ideas creativas y verdadera sinergia detrás y delante de la cámara,","Des idées créatives et une vraie synergie derrière et devant l’objectif,","创意构思，以及镜头前后的真正默契，","أفكار إبداعية وتناغم حقيقي خلف العدسة وأمامها،"],"Synergy behind and in front of the lens.":["Sinergia detrás y delante de la cámara.","Une synergie derrière et devant l’objectif.","镜头前后默契配合。","تناغم خلف العدسة وأمامها."],"Creative ideas and synergy behind and in front of the lens, for the best content possible.":["Ideas creativas y sinergia detrás y delante de la cámara, para lograr el mejor contenido posible.","Des idées créatives et une synergie derrière et devant l’objectif, pour le meilleur contenu possible.","创意构思与镜头前后的默契配合，打造最好的内容。","أفكار إبداعية وتناغم خلف العدسة وأمامها للحصول على أفضل محتوى ممكن."],"On-set direction for talent and crew":["Dirección en rodaje para talento y equipo","Direction sur le plateau pour les talents et l’équipe","现场指导演员和团队","توجيه المواهب والفريق أثناء التصوير"],"Creative ideas":null,"Real synergy behind and in front of the lens,":["Verdadera sinergia detrás y delante de la cámara,","Une vraie synergie derrière et devant l’objectif,","镜头前后的真正默契，","تناغم حقيقي خلف العدسة وأمامها،"],"Synergy":["Sinergia","Synergie","默契","التناغم"],"Creative synergy":["Sinergia creativa","Synergie créative","创意默契","تناغم إبداعي"],"Ideas and chemistry behind and in front of the lens.":["Ideas y química detrás y delante de la cámara.","Des idées et une complicité derrière et devant l’objectif.","镜头前后的创意与化学反应。","أفكار وانسجام خلف العدسة وأمامها."],"BTS, product and lifestyle.":["Backstage, producto y lifestyle.","Coulisses, produit et lifestyle.","幕后、产品和生活方式。","كواليس ومنتجات وأسلوب حياة."],"BTS, product, lifestyle":["Backstage, producto, lifestyle","Coulisses, produit, lifestyle","幕后、产品、生活方式","كواليس، منتجات، أسلوب حياة"],"Behind-the-scenes photography":["Fotografía de backstage","Photographie des coulisses","幕后摄影","تصوير الكواليس"],"Product and lifestyle imagery":["Imágenes de producto y lifestyle","Visuels produit et lifestyle","产品和生活方式图片","صور المنتجات وأسلوب الحياة"],"Telling the story behind your brand":["Contar la historia detrás de tu marca","Raconter l’histoire de votre marque","讲述品牌背后的故事","سرد القصة وراء علامتك"],"BTS, product and lifestyle photography that tells the story behind the brand.":["Fotografía de backstage, producto y lifestyle que cuenta la historia detrás de la marca.","Photographie des coulisses, produit et lifestyle qui raconte l’histoire de la marque.","讲述品牌故事的幕后、产品和生活方式摄影。","تصوير الكواليس والمنتجات وأسلوب الحياة يروي القصة وراء العلامة."],"Synergy on set":["Sinergia en el rodaje","Synergie sur le plateau","现场默契","تناغم في موقع التصوير"],"Virtual sets and content repurposing":["Sets virtuales y reutilización de contenido","Décors virtuels et déclinaison de contenu","虚拟场景和内容再利用","استوديوهات افتراضية وإعادة توظيف المحتوى"],"Bespoke systems built around your business, using the latest AI tools: an AI concierge for enquiries, content repurposing, automated listings and clear reporting.":["Sistemas a medida para tu negocio con las últimas herramientas de IA: un conserje IA para consultas, reutilización de contenido, publicaciones automáticas e informes claros.","Des systèmes sur mesure avec les derniers outils IA : concierge IA pour les demandes, déclinaison de contenu, annonces automatiques et reporting clair.","使用最新 AI 工具为您量身打造的系统：AI 礼宾处理咨询、内容再利用、自动上架以及清晰的报告。","أنظمة مصممة لأعمالك بأحدث أدوات الذكاء الاصطناعي: كونسيرج ذكي للاستفسارات، إعادة توظيف المحتوى، إدراج تلقائي وتقارير واضحة."],"Content repurposing":["Reutilización de contenido","Déclinaison de contenu","内容再利用","إعادة توظيف المحتوى"]}); }
+  trNode(n) {
+    const lang = this.curLang || 'en';
+    if (n.__tr === undefined || n.data !== n.__tr) n.__en = n.data;
+    const en = n.__en; const k = en.replace(/\s+/g, ' ').trim(); if (!k) return;
+    let out = en;
+    if (lang !== 'en') { const row = this.i18n()[k]; const ix = { es: 0, fr: 1, zh: 2, ar: 3 }[lang]; if (row && row[ix]) out = (en.match(/^\s*/)[0]) + row[ix] + (en.match(/\s*$/)[0]);
+      else { const D = this.i18n(); const pre = ['Talk to us about', 'Best for:'].find(x => k.startsWith(x + ' ')); if (pre && D[pre]) { const rest = k.slice(pre.length + 1); out = D[pre][ix] + ' ' + ((D[rest] && D[rest][ix]) || rest); } } }
+    n.__tr = out; if (n.data !== out) n.data = out;
+  }
+  trAttr(el, a) {
+    const key = '__en_' + a; const cur = el.getAttribute(a); if (cur == null) return;
+    if (el[key + 't'] === undefined || cur !== el[key + 't']) el[key] = cur;
+    const lang = this.curLang || 'en'; const row = this.i18n()[el[key].trim()]; const ix = { es: 0, fr: 1, zh: 2, ar: 3 }[lang];
+    const out = lang !== 'en' && row && row[ix] ? row[ix] : el[key]; el[key + 't'] = out; if (cur !== out) el.setAttribute(a, out);
+  }
+  applyLang(lang) {
+    if (lang) this.curLang = lang;
+    const root = document.querySelector('.glassy'); if (!root) return;
+    const l = this.curLang || 'en';
+    root.setAttribute('dir', l === 'ar' ? 'rtl' : 'ltr'); root.setAttribute('lang', l);
+    root.classList.toggle('lng-ar', l === 'ar'); root.classList.toggle('lng-zh', l === 'zh');
+    const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); let n;
+    while ((n = tw.nextNode())) { const p = n.parentNode; if (p && (p.nodeName === 'STYLE' || p.nodeName === 'SCRIPT' || p.nodeName === 'OPTION')) continue; this.trNode(n); }
+    root.querySelectorAll('[placeholder],[aria-label]').forEach(el => { this.trAttr(el, 'placeholder'); this.trAttr(el, 'aria-label'); });
+    if (!this.langObs) {
+      this.langObs = new MutationObserver(() => { if ((this.curLang || 'en') === 'en' || this.langQ) return; this.langQ = requestAnimationFrame(() => { this.langQ = 0; this.applyLang(); }); });
+      this.langObs.observe(root, { childList: true, subtree: true, characterData: true });
+    }
+  }
+  componentDidMount() {
+    ['svc-track', 'work-row'].forEach(id => { const el = document.getElementById(id); if (el) el.scrollLeft = 0; this.hsDrag(id); });
+    setTimeout(() => ['svc-track', 'work-row'].forEach(id => { const el = document.getElementById(id); if (el) el.scrollLeft = 0; }), 400);
+    this.brandPause = 0; let acc = 0, last = performance.now(), started = false;
+    const loop = (t) => {
+      const el = document.getElementById('brand-row');
+      const dt = Math.min(64, t - last); last = t;
+      if (el) {
+        const third = el.scrollWidth / 3;
+        if (!started && third > 0) { el.scrollLeft = third; started = true; }
+        if (Date.now() > this.brandPause) { acc += dt * 0.03; const step = Math.floor(acc); if (step) { el.scrollLeft += step; acc -= step; } }
+        if (el.scrollLeft >= third * 2) el.scrollLeft -= third;
+        else if (el.scrollLeft <= 2) el.scrollLeft += third;
+      }
+      this.brandRaf = requestAnimationFrame(loop);
+    };
+    this.brandRaf = requestAnimationFrame(loop);
+    this.onResize = () => this.forceUpdate();
+    window.addEventListener('resize', this.onResize);
+    this.timer = setInterval(() => this.setState({ w: ((this.state && this.state.w) || 0) + 1 }), 2200);
+    let sl = 'en'; try { sl = localStorage.getItem('crnch-lang') || 'en'; } catch (e) {}
+    if (sl !== 'en') { this.setState({ lang: sl }); setTimeout(() => this.applyLang(sl), 50); }
+  }
+  
+  componentWillUnmount() { clearInterval(this.timer); window.removeEventListener('resize', this.onResize); cancelAnimationFrame(this.brandRaf); }
+  
+  
+  
+  
+  renderVals() {
+    const SCOLS = ((typeof window !== 'undefined' && window.innerWidth) || 1280) > 900 ? 6 : 3;
+    const PREP = [
+        { ic: 'assets/5a7281ee37a1fe3372c0c3926e4de76c.svg', t: "What we'll talk about", items: [
+          { a: 'Your business and goals', b: 'What you sell, who buys it, and where you want to be in 12 months.' },
+          { a: 'Where your content is now', b: "What's working, what isn't, and what's been holding you back." },
+          { a: 'Ideas for your brand', b: 'Content, branding and systems that fit how you work.' },
+          { a: 'How we could work together', b: 'Retainer or project, and what each would include.' },
+          { a: 'Next steps', b: "Timings and what happens after the call." } ] },
+        { ic: 'assets/3338814d255474b1557126b2a7cf3ef3.svg', t: 'What to have ready', items: [
+          { a: 'Your links', b: 'Instagram, TikTok and website, so we can look together.' },
+          { a: 'Brands you admire', b: "Two or three accounts whose content you'd love to match." },
+          { a: 'Your goals', b: 'More enquiries, more sales, a sharper brand, or all three.' },
+          { a: 'Upcoming moments', b: 'Launches, new stock, events or busy seasons coming up.' },
+          { a: 'A rough budget', b: 'A ballpark helps us suggest the right option first time.' } ] }
+    ];
+    const STREAMS = [
+      { n: 'Creative direction', cat: 'Content', short: 'Synergy on set', inc: ['Monthly ideas session', 'Shoot planning and shot lists', 'On-set direction for talent and crew'], best: 'Brands that want a clear creative vision', d: 'Creative ideas and synergy behind and in front of the lens, for the best content possible.', w: 'Clear direction means every shoot day turns into content that sells.', ic: 'assets/17c7713fecb0928bbbefbc7d0eca68ea.svg' },
+      { n: 'Short-form video', cat: 'Content', short: 'Reels, TikTok, Shorts', inc: ['Regular short-form videos', 'Hooks, captions and edits', 'Repurposed for every platform'], best: 'Every brand that wants to be seen', d: 'Reels, TikToks and Shorts that keep your feed alive.', w: 'Short-form video is where luxury buyers discover new dealers today.', ic: 'assets/099169f01ceceaececce6768685a8bc1.svg' },
+      { n: 'Photography', cat: 'Content', short: 'BTS, product, lifestyle', inc: ['Behind-the-scenes photography', 'Product and lifestyle imagery', 'Retouching and colour grading'], best: 'Telling the story behind your brand', d: 'BTS, product and lifestyle photography that tells the story behind the brand.', w: 'Buyers judge a piece by its photos before they ever see it in person.', ic: 'assets/9a875e3043c705fa33a242bba27edfae.svg' },
+      { n: 'Hero films', cat: 'Content', short: 'Cinematic campaigns', inc: ['Concept, script and storyboard', 'Full shoot day with cinematic kit', 'Edit, grade, sound and cutdowns'], best: 'Launches, rebrands and seasonal campaigns', d: 'Cinematic campaign films that make people buy into the brand.', w: 'One standout film gives every other post something to build on.', ic: 'assets/94288ae3b279ab6bef7d91481011c4ce.svg' },
+      { n: 'Content scheduling', cat: 'Content', short: 'Planned and posted', inc: ['Monthly content calendar', 'Captions, hashtags and timings', 'Posting across every platform'], best: 'Busy teams who want it handled', d: 'Every post planned, captioned and published on time.', w: 'Consistency is what keeps you front of mind when someone is ready to buy.', ic: 'assets/3338814d255474b1557126b2a7cf3ef3.svg' },
+      { n: 'Branding', cat: 'Brand', short: 'Look like you', inc: ['Logo refinement and brand marks', 'Colour, type and layout system', 'Brand guidelines and tone of voice'], best: 'New brands and refreshes', d: 'Logo, colour and type that make everything look like you.', w: 'Luxury buyers pay for confidence. A consistent brand gives it to them.', ic: 'assets/83039d868915c361975f3419291820be.svg' },
+      { n: 'Carousels and graphics', cat: 'Brand', short: 'Scroll-stopping design', inc: ['Educational and sales carousels', 'Story and highlight graphics', 'Ad creative in every format'], best: 'Growing reach and saves', d: 'Scroll-stopping social graphics that read as one brand.', w: 'Carousels get saved and shared, putting you in front of new buyers.', ic: 'assets/4c18a9a4f193709be0a4013b9c6390ff.svg' },
+      { n: 'AI tools', cat: 'Systems', short: 'Latest AI, set up', inc: ['AI audit and roadmap for your business', 'Virtual sets and content repurposing', 'Team training as the tools evolve'], best: 'Luxury brands ready to use AI without looking generic', d: 'We pick, set up and run the newest AI tools across your content, sales and admin.', w: 'Brands using AI well create more, reply faster and stay ahead of competitors still doing it by hand.', ic: 'assets/95fa88ababea678e532ad492eb6b15c5.svg' },
+      { n: 'AI concierge', cat: 'Systems', short: 'Replies 24/7', inc: ['WhatsApp and DM replies 24/7', 'Lead tracking and follow-ups', 'Hand-off to your team when ready'], best: 'Dealers with high-value stock', d: 'An assistant in your tone of voice that answers, qualifies and follows up every enquiry.', w: 'Most sales are lost to slow replies, not lack of interest.', ic: 'assets/5a7281ee37a1fe3372c0c3926e4de76c.svg' },
+      { n: 'Automation', cat: 'Systems', short: 'Less admin', inc: ['Automated stock listings', 'CRM follow-ups and reminders', 'Stock and booking integrations'], best: 'Busy shops with lots of stock', d: 'Listings, follow-ups and admin handled quietly in the background.', w: 'Less time on admin means more time with buyers.', ic: 'assets/2162a764f25f82b0b50a0ac464b45223.svg' },
+      { n: 'Growth and reporting', cat: 'Growth', short: 'Know what converts', inc: ['Monthly performance report', 'What to post more and less of', 'Next month plan from the data'], best: 'Owners who want results, not guesswork', d: 'Monthly insight on what converts, feeding the next plan.', w: 'You see exactly what is working, so budget goes where it converts.', ic: 'assets/70e79e723a3a6381b3b1d0603fd60bee.svg' },
+      { n: 'Web and SEO', cat: 'Growth', short: 'Get found online', inc: ['Website design and build', 'Technical, on-page and local SEO', 'E-commerce and booking'], best: 'Brands whose site is holding them back', d: 'Websites that load fast and get found by the right buyers.', w: 'Your website is where serious buyers check you out before they get in touch.', ic: 'assets/b8aa81f7ce6e1adc3f8744b61cae3361.svg' },
+    ];
+    
+    const s = this.state || {};
+    const words = ['luxury brands.', 'watch dealers.', 'boutiques.', 'showrooms.'];
+    const LOGO = { MBM: 'assets/23a256e47a31621832d3ec4c42161377.webp', LL: 'assets/4a51af37220e594cf352a2c94df4753e.webp', VVS: 'assets/68749d790dcf2e83bc315b4def973933.webp', SG: 'assets/5d8e998591c82d86fc246189b1e9adfd.webp', TWG: 'assets/0ce82b9264ae190d3f8cd4acd7ff51cf.webp', WT: 'assets/5409a784ef2149097b16f09fe7837cd3.webp', YI: 'assets/11caa18e247d1411a08e55967e6c64a3.webp', MTV: 'assets/14d690c70825e61835b12d6ca1020b87.webp', ISL: 'assets/0e7940a61d0b04ed782c8155635f7e84.webp', AFF: 'assets/88a1262468c59ee14a45451352cd937b.webp', WBK: 'assets/4bc6f7851938beabbe08f11a2c7ae159.webp', TD: 'assets/c760ab460a3a2dcc2eb839113ab7b9a5.webp', S: 'assets/39af00ac12459a23ef1795c8b61a9967.webp', DJ: 'assets/5acbec1cce55b077538ee30cda2cd454.webp', CE: 'assets/f8129888e9153bd09beb30d7c5e35155.webp', RM: 'assets/50328ac2f6cbf584e8ab91be784fc44e.webp' };
+    const clients = [['Made By Matty','MBM'],['Watch Trader','WT'],['Watch Gallery','TWG'],['VVS Kids','VVS'],['Secret Garden','SG'],['Love Luxury','LL'],['Yiannimize','YI'],['MTV UK','MTV'],['Island Records','ISL'],['Affluent Archives','AFF'],['Watchbox','WBK'],['Selfridges','S'],['Topaz Detailing','TD'],['Deluxe Jewellers','DJ'],['Chris Eubank Sr.','CE'],['Riyad Mahrez','RM']].map(c => ({ name: c[0], lines: (() => { const n = c[0]; if (n.length <= 9 || n.indexOf(' ') < 0) return n; const mid = n.length / 2; let best = -1; for (let i = 0; i < n.length; i++) if (n[i] === ' ' && (best < 0 || Math.abs(i - mid) < Math.abs(best - mid))) best = i; return n.slice(0, best) + '\n' + n.slice(best + 1); })().split('\n'), init: c[1], img: LOGO[c[1]] || '', hasImg: !!LOGO[c[1]] }));
+    const faqData = [
+      ['What does a retainer include?', 'Every retainer is built around your business, with shoots scheduled when they suit you best, Content Systems and Innovation, a monthly content plan and a performance report. We tailor the details on your discovery call.'],
+      ['Is there a minimum term?', 'Retainers run for a minimum of three months and are invoiced in advance on the 1st of each month.'],
+      ['How fast is turnaround?', 'Standard turnaround for one-off video is 3 to 5 days, with 24-hour express delivery available.'],
+      ['What is Content Systems and Innovation?', 'Bespoke systems built around your business, using the latest AI tools: an AI concierge for enquiries, content repurposing, automated listings and clear reporting.'],
+      ['Will AI make my brand look generic?', 'No. Every AI output is art-directed by us and checked against your brand guidelines. AI speeds up the work, people make the creative calls.'],
+      ['Do I need to know anything about AI?', 'Not at all. We audit, set up and run the tools for you, then train your team so they feel confident using them.'],
+      ['Do you build websites?', 'Yes. Web Development and SEO is quoted per project, based on scope.']
+    ];
+    const L = false;
+    const T = L ? { bg: '#FFFFFF', fg: '#0A0A0A', fill: '#FFFFFF', fill2: '#EEF1FC', g1: '#FFFFFF', g2: '#F2F4FB', tip: '#FFFFFF', t1: '#2E3140', t2: '#4A4E5E', t3: '#6A6E7C', ph: '#8A93B8', line: '#E3E6EF', glow: '#DCE4FF', acc: '#2B4FD8', acc2: '#2B4FD8', hn: '#DDE3F7', star: '#2B4FD8', sl1: '#7C93F0', sl2: '#E3E8FA', logof: 'invert(1)', icof: 'brightness(.5) saturate(1.8)' }
+      : { bg: '#0A0A0A', fg: '#FFFFFF', fill: '#0E0F14', fill2: '#11162A', g1: '#1A1D2B', g2: '#0B0C11', tip: '#0E1020', t1: '#D6D9E6', t2: '#B8BDD0', t3: '#ADB0BC', ph: '#7A81A3', line: '#23252E', glow: '#1D3080', acc: '#7C93F0', acc2: '#A9B9FF', hn: '#1F2A55', star: '#FFFFFF', sl1: '#5C72C8', sl2: '#1E2440', logof: 'none', icof: 'none' };
+    const G = L ? { gfill: 'rgba(255,255,255,.55)', gspec: 'rgba(255,255,255,.9)', gedge: 'rgba(255,255,255,.85)', ghi: 'rgba(255,255,255,1)', glo: 'rgba(43,79,216,.08)', gsh: 'rgba(30,45,110,.12)', tipg: 'rgba(255,255,255,.96)', calbg: '#FFFFFF', calbg2: '#F4F4F6' }
+      : { gfill: 'rgba(6,7,12,.62)', gspec: 'rgba(124,147,240,.07)', gedge: 'rgba(255,255,255,.1)', ghi: 'rgba(255,255,255,.14)', glo: 'rgba(0,0,0,.3)', gsh: 'rgba(0,0,0,.6)', tipg: 'rgba(12,14,28,.94)', calbg: '#0D0D0F', calbg2: '#17171A' };
+    const dows = ['MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT', 'SUN'];
+    const now = new Date(); now.setHours(0, 0, 0, 0);
+    const mo = s.mo || 0; const base = new Date(now.getFullYear(), now.getMonth() + mo, 1);
+    const lc = ({ es: 'es-ES', fr: 'fr-FR', zh: 'zh-CN', ar: 'ar' })[s.lang] || 'en-GB';
+    const calMonth = base.toLocaleDateString(lc, { month: 'long' }); const calYear = String(base.getFullYear());
+    const lead = (base.getDay() + 6) % 7; const dim = new Date(base.getFullYear(), base.getMonth() + 1, 0).getDate();
+    const days = []; for (let i = 0; i < lead; i++) days.push({ n: '', cls: 'dd', off: true, label: '', pick: null });
+    for (let d = 1; d <= dim; d++) {
+      const dt = new Date(base.getFullYear(), base.getMonth(), d); const wd = dt.getDay();
+      const av = dt > now && wd !== 0 && wd !== 6; const key = dt.getTime(); const sel = s.day === key;
+      const today = dt.getTime() === now.getTime();
+      days.push({ n: String(d), off: !av, label: dt.toLocaleDateString('en-GB', { day: 'numeric', month: 'long' }) + (av ? ', available' : ', unavailable'), cls: 'dd' + (av ? ' av' : '') + (sel ? ' sel' : '') + (today ? ' today' : ''), pick: av ? () => this.setState({ day: key, time: null, booked: false }) : null });
+    }
+    const times = ['10:00', '10:30', '11:30', '13:00', '14:00', '15:30', '16:30'];
+    const slots = times.map(t => ({ t, cls: 'ts' + (s.time === t ? ' on' : ''), pick: () => this.setState({ time: t }) }));
+    const dayName = s.day ? new Date(s.day).toLocaleDateString(({ es: 'es-ES', fr: 'fr-FR', zh: 'zh-CN', ar: 'ar' })[s.lang] || 'en-GB', { weekday: 'long', day: 'numeric', month: 'long' }) : '';
+    return {
+      
+      
+      
+      
+        
+      
+      
+       
+      
+      
+      
+       
+      
+      
+      
+      
+      
+      
+      
+         
+      prepTabs: PREP.map((p, i) => ({ ...p, on: s.prep === i, icon: s.prep === i ? '−' : '+', cls: 'ptab' + (s.prep === i ? ' on' : ''), pick: () => this.setState({ prep: s.prep === i ? null : i }) })),
+      prepShow: s.prep != null && s.prep >= 0,
+      prepSel: (s.prep != null && PREP[s.prep]) || { items: [] },
+      dows, days, slots, calMonth, calYear, calNoPrev: mo <= 0, calNoNext: mo >= 2,
+      calPrev: () => this.setState({ mo: Math.max(0, mo - 1) }), calNext: () => this.setState({ mo: Math.min(2, mo + 1) }),
+      dayTitle: s.booked ? 'Requested' : (s.day ? dayName : 'Pick a date'),
+      choosing: !s.booked && !!s.day,
+      noDay: !s.day && !s.booked,
+      booked: !!s.booked,
+      canConfirm: !!s.time,
+      pickedTime: s.time || '',
+      bookedText: s.booked ? dayName + ' at ' + s.time + '.' : '',
+      confirm: () => { const when = dayName + ' at ' + s.time; const body = 'Hi Adam,\n\nI would like to book a 30-minute discovery call on ' + when + ' (UK time).\n\nName:\nBrand:\nInstagram or website:\n\nThanks'; window.location.href = 'mailto:adam@crnchmedia.com?subject=' + encodeURIComponent('Discovery call request: ' + when) + '&body=' + encodeURIComponent(body); this.setState({ booked: true }); },
+      menuOpen: !!s.menu,
+      menuToggle: () => this.setState({ menu: !s.menu }),
+      menuClose: () => this.setState({ menu: false }),
+      burgerPath: s.menu ? 'M6 6l12 12M18 6L6 18' : 'M4 7h16M4 12h16M4 17h16',
+      
+      
+      
+      
+      lang: s.lang || 'en',
+      langSoon: false,
+      langMsg: ({ es: 'Español: próximamente', zh: '中文：即将推出', ar: 'العربية: قريبًا', fr: 'Français : bientôt disponible' })[s.lang] || '',
+      langPick: (e) => { const v = e.target.value; this.setState({ lang: v }); try { localStorage.setItem('crnch-lang', v); } catch (er) {} setTimeout(() => this.applyLang(v), 0); },
+      sent: !!s.sent, notSent: !s.sent,
+      sendMsg: (e) => { e.preventDefault(); const f = e.currentTarget; if (!s.human || (f.website && f.website.value)) return; const v = (n) => (f[n] && f[n].value || '').trim(); const body = 'Name: ' + v('name') + '\nEmail: ' + v('email') + '\nBrand: ' + v('company') + '\n\n' + v('message'); window.location.href = 'mailto:adam@crnchmedia.com?subject=' + encodeURIComponent('Website enquiry from ' + (v('company') || v('name'))) + '&body=' + encodeURIComponent(body); this.setState({ sent: true }); },
+      verified: !!s.human, notVerified: !s.human,
+      verCls: 'ver' + (s.human ? ' ok' : ''),
+      verVal: s.vv || 0,
+      sendOp: s.human ? 1 : .45,
+      verSlide: (e) => { if (this.state && this.state.human) return; const v = +e.target.value; if (v >= 94) this.setState({ human: true, vv: 100 }); else this.setState({ vv: v }); },
+      verRelease: (e) => { if (this.state && this.state.human) return; const v = e && e.target && e.target.value != null ? +e.target.value : 0; if (v >= 94) this.setState({ human: true, vv: 100 }); else this.setState({ vv: 0 }); },
+      catChips: ['All', 'Content', 'Brand', 'Systems', 'Growth'].map(c => ({ t: c, on: (s.cat || 'All') === c, cls: 'chip' + ((s.cat || 'All') === c ? ' on' : ''), pick: () => this.setState({ cat: c, st: null }) })),
+      streamCols: SCOLS,
+      streamCells: (() => { const out = []; const sel = (s.st != null && s.st >= 0) ? s.st : -1; const cols = SCOLS; const nList = STREAMS.filter(x => (s.cat || 'All') === 'All' || x.cat === s.cat).length; const rowEnd = sel >= 0 ? Math.min(Math.floor(sel / cols) * cols + cols - 1, nList - 1) : -1;
+        const LIST = STREAMS.filter(x => (s.cat || 'All') === 'All' || x.cat === s.cat); LIST.forEach((x, i) => { out.push({ ...x, isTile: true, isDetail: false, on: sel === i, cls: 'mtile' + (sel === i ? ' on' : ''), pick: () => this.setState({ st: sel === i ? null : i }) });
+          if (i === rowEnd) out.push({ ...LIST[sel], isTile: false, isDetail: true, caret: ((sel % cols) * (100 / cols) + 50 / cols) + '%' }); });
+        return out; })(),
+      streamClose: () => this.setState({ st: null }),
+      
+      
+      
+      themeVars: Object.keys(T).map(k => '--' + k + ': ' + T[k]).join('; ') + '; ' + Object.keys(G).map(k => '--' + k + ': ' + G[k]).join('; '),
+      isGlass: true,
+      rootCls: 'glassy',
+      orbA: L ? '#9DB0FF' : '#2B4FD8', orbB: L ? '#C9D3FF' : '#1A2A6E', orbC: L ? '#7C93F0' : '#3B5BE8',
+       
+      
+      
+      word: words[(s.w || 0) % words.length],
+      clients2: clients.concat(clients, clients),
+      brandHold: () => { this.brandPause = Date.now() + 2500; },
+      
+      
+      
+      svcDots: [0, 1, 2, 3].map(i => ({ cls: 'dot' + (i === (s.svc || 0) ? ' on' : ''), label: 'Show service ' + (i + 1), go: () => { this.hsGo('svc-track', i); this.setState({ svc: i }); } })),
+      svcOnScroll: (e) => { const i = this.hsIdx(e.currentTarget); if (i !== (s.svc || 0)) this.setState({ svc: i }); },
+      workDots: Array.from({ length: this.wPages() }, (_, i) => ({ cls: 'dot' + (i === (s.wk || 0) ? ' on' : ''), label: 'Show videos ' + (i + 1), go: () => { this.wGo(i); } })),
+      workPrev: () => this.wGo(Math.max(0, (s.wk || 0) - 1)),
+      workNext: () => this.wGo(Math.min(this.wPages() - 1, (s.wk || 0) + 1)),
+      workOnScroll: (e) => { const el = e.currentTarget; const i = Math.max(0, Math.min(this.wPages() - 1, Math.round(el.scrollLeft / this.wStep(el)))); if (i !== (s.wk || 0)) this.setState({ wk: i }); },
+      
+      
+      
+      stars: [[6,12,3],[14,64,2],[22,30,2],[31,86,3],[47,8,2],[58,52,2],[66,22,3],[72,78,2],[81,40,2],[88,10,3],[93,66,2],[39,44,2]].map(p => ({ x: p[0] + '%', y: p[1] + '%', s: p[2] + 'px' })),
+      work: [
+        { name: 'Made By Matty', tag: 'Video content · Edits', video: '' },
+        { name: 'Watch Trader', tag: 'Video content strategy', video: '' },
+        { name: 'Watch Gallery', tag: 'Short-form video · Print', video: '' },
+        { name: 'VVS Kids', tag: 'Short-form video', video: '' },
+        { name: 'Secret Garden', tag: 'Short-form video', video: '' },
+        { name: 'Love Luxury', tag: 'Short-form video', video: '' },
+        { name: 'Yiannimize', tag: 'Short-form video', video: '' },
+        { name: 'MTV UK', tag: 'Short-form video', video: '' },
+        { name: 'Island Records', tag: 'Short-form video', video: '' },
+        { name: 'Affluent Archives', tag: 'Video spots · Photography', video: '' },
+        { name: 'Watchbox', tag: 'Short-form video', video: '' },
+        { name: 'Selfridges', tag: 'Short-form video', video: '' },
+        { name: 'Topaz Detailing', tag: 'Short-form video', video: '' },
+        { name: 'Deluxe Jewellers', tag: 'Short-form video', video: '' },
+        { name: 'Chris Eubank Sr.', tag: 'Short-form video', video: '' },
+        { name: 'Riyad Mahrez', tag: 'Short-form video', video: '' }
+      ].map(w => ({ ...w, hasVideo: !!w.video, noVideo: !w.video })),
+      services: [
+        { ic: 'assets/099169f01ceceaececce6768685a8bc1.svg', n: '01', t: 'Content Production', i1: 'Real synergy behind and in front of the lens, ', hi: 'built to convert', i2: '.', pills: ['Synergy', 'Short-form', 'Photography', 'Hero films'], items: [
+          { ic: 'assets/17c7713fecb0928bbbefbc7d0eca68ea.svg', a: 'Creative synergy', b: 'Ideas and chemistry behind and in front of the lens.' },
+          { ic: 'assets/099169f01ceceaececce6768685a8bc1.svg', a: 'Short-form video', b: 'Instagram, TikTok, Shorts and LinkedIn.' },
+          { ic: 'assets/9a875e3043c705fa33a242bba27edfae.svg', a: 'Photography', b: 'BTS, product and lifestyle.' },
+          { ic: 'assets/94288ae3b279ab6bef7d91481011c4ce.svg', a: 'Hero films', b: 'Campaigns people buy into.' } ] },
+        { ic: 'assets/83039d868915c361975f3419291820be.svg', n: '02', t: 'Visual Branding', i1: 'One considered look across ', hi: 'every touchpoint', i2: '.', pills: ['Identity', 'Carousels', 'Print', 'Sales assets'], items: [
+          { ic: 'assets/bd45e3d1c2ef7a5846272fc3f00ce1a5.svg', a: 'Identity and guidelines', b: 'Everything looks like you.' },
+          { ic: 'assets/4c18a9a4f193709be0a4013b9c6390ff.svg', a: 'Social graphics', b: 'Designed to stop the scroll.' },
+          { ic: 'assets/1f06609f7eeb2d96fe2d1f92c88d697c.svg', a: 'Print collateral', b: 'Produced to UK print spec.' },
+          { ic: 'assets/d26101febf3d0ce54b9c9c005d08aa92.svg', a: 'Sales assets', b: 'Decks, price lists and email.' } ] },
+        { ic: 'assets/95fa88ababea678e532ad492eb6b15c5.svg', n: '03', t: 'Content Systems and Innovation', i1: 'The latest AI tools and bespoke systems, ', hi: 'included in every retainer', i2: '.', pills: ['AI concierge', '24/7 enquiries', 'Auto listings', 'Reporting'], items: [
+          { ic: 'assets/2162a764f25f82b0b50a0ac464b45223.svg', a: 'Content repurposing', b: 'One shoot, a month of content.' },
+          { ic: 'assets/5a7281ee37a1fe3372c0c3926e4de76c.svg', a: 'Enquiry concierge', b: 'WhatsApp and DMs answered 24/7.' },
+          { ic: 'assets/b8a49fba35e02296ee305a23150b9ccf.svg', a: 'Digital Sales Rep', b: 'Outreach that never goes quiet.' },
+          { ic: 'assets/70e79e723a3a6381b3b1d0603fd60bee.svg', a: 'Performance reporting', b: 'What converts, every month.' } ] },
+        { ic: 'assets/b8aa81f7ce6e1adc3f8744b61cae3361.svg', n: '04', t: 'Web Development and SEO', i1: 'Websites ', hi: 'found by the right buyers', i2: '.', pills: ['Web design', 'E-commerce', 'SEO', 'Per project'], items: [
+          { ic: 'assets/daa8761102be8fd8d40e60f096c12237.svg', a: 'Design and build', b: 'In your brand, mobile-first.' },
+          { ic: 'assets/5584a26c9066e6887f22e46b4aa43275.svg', a: 'E-commerce and booking', b: 'Sell or book online.' },
+          { ic: 'assets/644cca619da1a206b7ba7e58bce00ddb.svg', a: 'SEO and local search', b: 'Found first, nearby.' },
+          { ic: 'assets/5e8f7c9735248de4c70ffb2a07b86f47.svg', a: 'Quoted per project', b: 'Scoped to what you need.' } ] }
+      ],
+      
+      
+      them: [
+        { a: 'Shoot days when they fit you in.', b: 'Gaps in your feed while you wait.' },
+        { a: 'Generalist content.', b: 'The same look they give everyone else.' },
+        { a: 'Content only.', b: 'Enquiries still slip through after hours.' },
+        { a: 'Several suppliers.', b: 'Briefs and files scattered across inboxes.' }
+      ],
+      
+      
+      faqs: faqData.map((f, i) => ({ q: f[0], a: f[1], open: s.faq === i, icon: s.faq === i ? '−' : '+', toggle: () => this.setState({ faq: s.faq === i ? -1 : i }) }))
+    };
+  }
+}
+
+DC.mount(Component, document.getElementById('app'), document.getElementById('dc-tpl'));
+</script>
+</body>
+</html>
