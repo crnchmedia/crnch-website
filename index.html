@@ -255,10 +255,10 @@ a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
 <header style="position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line)">
 <nav style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: nowrap">
 <a href="#top" aria-label="CRNCH Media home" style="flex: none"><img src="assets/crnch-logo.svg" alt="CRNCH" style="height: 22px; display: block; filter: var(--logof)"></a>
-<div class="navlinks" style="display: flex; gap: 32px; font-size: 14px"><a href="#services">Services</a><a href="#work">Work</a><a href="#systems">Systems</a><a href="#ai">AI</a><a href="#faq">FAQ</a></div>
+<div class="navlinks" style="display: flex; gap: 32px; font-size: 14px"><a href="#services">Services</a><a href="#work">Work</a><a href="#systems">Systems</a><a href="#faq">FAQ</a></div>
 <div style="display: flex; align-items: center; gap: 10px; flex: none"><a class="wa wanav" href="https://wa.me/447783155535" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.6z"/><path d="M9 8.6c.2-.5.5-.5.8-.5h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.6 1 1.4 1.8 2.4 2.4.2.1.4.1.5 0l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5 0 .9-.7 1.7-1.6 1.8-1 .1-2.6-.3-4.3-1.9-1.6-1.5-2.4-3.2-2.4-4.2 0-.7.3-1.3.4-1.8z" fill="currentColor" stroke="none"/></svg><span class="walong">WhatsApp</span></a><a href="#book" class="ge navcta cta" style="border-radius: 999px; padding: 10px 20px; font-size: 14px; white-space: nowrap">Book a call</a><button type="button" class="ge navb burger" onClick="{{menuToggle}}" aria-expanded="{{menuOpen}}" aria-label="Menu" style="width: 42px; height: 42px; color: var(--fg)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="{{burgerPath}}"/></svg></button></div>
 </nav>
-<sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}"><div class="mobmenu" onClick="{{menuClose}}"><a href="#services">Services</a><a href="#work">Work</a><a href="#systems">Systems</a><a href="#ai">AI</a><a href="#book">Book a call</a><a href="#faq">FAQ</a></div></sc-if>
+<sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}"><div class="mobmenu" onClick="{{menuClose}}"><a href="#services">Services</a><a href="#work">Work</a><a href="#systems">Systems</a><a href="#book">Book a call</a><a href="#faq">FAQ</a></div></sc-if>
 </header>
 
 <section id="top" style="position: relative; overflow: hidden; background: radial-gradient(ellipse 45% 50% at 50% 50%,  var(--glow) 0%, var(--bg) 70%); background-size: 180% 180%" class="drift">
@@ -269,7 +269,7 @@ a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
 <div style="max-width: 1240px; margin: 0 auto; position: relative; z-index: 1; padding: 110px 32px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px">
 <div style="font-size: 12px; font-weight: 500; letter-spacing: .24em; color: var(--acc)">YOUR CREATIVE PARTNER</div>
 <h1 style="margin: 0; font-weight: 300; font-size: clamp(52px, 9vw, 132px); line-height: .98; letter-spacing: -.02em">Content built for<br><span class="shine" style="font-weight: 600" aria-hidden="true">{{word}}</span><span class="sr">luxury brands.</span></h1>
-<p style="margin: 0; max-width: 620px; font-size: 19px; line-height: 1.55; font-weight: 300; color: var(--t1)">Content production, visual branding and AI innovation for luxury businesses. Built to build desirability, and to convert.</p>
+<p style="margin: 0; max-width: 620px; font-size: 19px; line-height: 1.55; font-weight: 300; color: var(--t1)">Content production, visual branding and bespoke tools for luxury businesses. Built to build desirability, and to convert.</p>
 <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin-top: 8px">
 <a href="#book" class="ge cta" style="border-radius: 999px; padding: 16px 30px; font-size: 16px">Book a <b style="font-weight: 600">discovery call</b></a>
 </div>
@@ -382,7 +382,7 @@ a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
 <section id="systems" style="position: relative; overflow: hidden; background: radial-gradient(ellipse 45% 45% at 50% 50%,  var(--glow) 0%, var(--bg) 70%); background-size: 180% 180%" class="drift">
 <div style="max-width: 1240px; margin: 0 auto; padding: 40px 32px 20px; text-align: center">
 <h2 style="margin: 0 auto 18px; font-size: clamp(38px, 5vw, 64px); font-weight: 300; line-height: 1.04; max-width: 760px">Every service, <span class="kw">one system.</span></h2>
-<p style="margin: 0 auto 56px; max-width: 620px; color: var(--t1); font-weight: 300; line-height: 1.6; font-size: 17px">Bespoke systems built around how your business works. More content, faster turnaround, and enquiries answered around the clock.</p>
+<p style="margin: 0 auto 56px; max-width: 620px; color: var(--t1); font-weight: 300; line-height: 1.6; font-size: 17px">Bespoke tools built around how your business works and what you want to achieve. Every client's setup is different.</p>
 <div class="mobstreams">
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 14px"><sc-for list="{{catChips}}" as="c" hint-placeholder-count="5"><button type="button" class="{{c.cls}}" onClick="{{c.pick}}" aria-pressed="{{c.on}}">{{c.t}}</button></sc-for></div>
 <div style="margin-bottom: 20px; font-size: 14px; color: var(--t2)">Select any service to see what's included</div>
@@ -408,7 +408,7 @@ a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
 <section id="ai">
 <div style="max-width: 1240px; margin: 0 auto; padding: 0 32px 36px">
 <div class="aibar2">
-<div class="ailead"><div class="ailine"><span class="shine" style="font-weight: 600">Human-led.</span> Supported by AI. Always on brand.</div><div class="aisub">Real creatives first, with the latest AI as our thinking partner. Not your typical AI slop.</div></div>
+<div class="ailead"><div class="ailine"><span class="shine" style="font-weight: 600">Human-led.</span> Supported by AI. Always on brand.</div><div class="aisub">Real creatives first, with bespoke tools built around your business. Never generic.</div></div>
 <a href="#book" class="ge cta aibtn"><span>Book a call</span></a>
 </div>
 </div>
@@ -482,7 +482,7 @@ a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
 <p style="margin: 16px 0 18px; font-size: 14px; line-height: 1.6; color: var(--t2)">Content built to convert. A creative partner for luxury brands.</p>
 <div class="fsoc"><a href="https://instagram.com/crnchmedia" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a></div>
 </div>
-<div><div class="fh">Explore</div><nav class="fl2" aria-label="Footer"><a href="#top">Home</a><a href="#work">Our content</a><a href="#services">Services</a><a href="#book">Book a call</a><a href="#systems">Systems</a><a href="#ai">AI</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav></div>
+<div><div class="fh">Explore</div><nav class="fl2" aria-label="Footer"><a href="#top">Home</a><a href="#work">Our content</a><a href="#services">Services</a><a href="#book">Book a call</a><a href="#systems">Systems</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav></div>
 <div><div class="fh">Company</div><div class="fl2"><a href="privacy.html">Privacy policy</a><a href="privacy.html#cookies">Cookie policy</a></div></div>
 <div><div class="fh">Contact</div><div class="fl2"><a href="mailto:adam@crnchmedia.com">adam@crnchmedia.com</a><span style="line-height: 1.6">Registered office:<br>20 Wenlock Road, London N1 7GU</span></div></div>
 </div>
@@ -656,9 +656,9 @@ class Component extends DCLogic {
       { n: 'Content scheduling', cat: 'Content', short: 'Planned and posted', inc: ['Monthly content calendar', 'Captions, hashtags and timings', 'Posting across every platform'], best: 'Busy teams who want it handled', d: 'Every post planned, captioned and published on time.', w: 'Consistency is what keeps you front of mind when someone is ready to buy.', ic: 'assets/3338814d255474b1557126b2a7cf3ef3.svg' },
       { n: 'Branding', cat: 'Brand', short: 'Look like you', inc: ['Logo refinement and brand marks', 'Colour, type and layout system', 'Brand guidelines and tone of voice'], best: 'New brands and refreshes', d: 'Logo, colour and type that make everything look like you.', w: 'Luxury buyers pay for confidence. A consistent brand gives it to them.', ic: 'assets/83039d868915c361975f3419291820be.svg' },
       { n: 'Carousels and graphics', cat: 'Brand', short: 'Scroll-stopping design', inc: ['Educational and sales carousels', 'Story and highlight graphics', 'Ad creative in every format'], best: 'Growing reach and saves', d: 'Scroll-stopping social graphics that read as one brand.', w: 'Carousels get saved and shared, putting you in front of new buyers.', ic: 'assets/4c18a9a4f193709be0a4013b9c6390ff.svg' },
-      { n: 'AI tools', cat: 'Systems', short: 'Latest AI, set up', inc: ['AI audit and roadmap for your business', 'Virtual sets and content repurposing', 'Team training as the tools evolve'], best: 'Luxury brands ready to use AI without looking generic', d: 'We pick, set up and run the newest AI tools across your content, sales and admin.', w: 'Brands using AI well create more, reply faster and stay ahead of competitors still doing it by hand.', ic: 'assets/95fa88ababea678e532ad492eb6b15c5.svg' },
-      { n: 'AI concierge', cat: 'Systems', short: 'Replies 24/7', inc: ['WhatsApp and DM replies 24/7', 'Lead tracking and follow-ups', 'Hand-off to your team when ready'], best: 'Dealers with high-value stock', d: 'An assistant in your tone of voice that answers, qualifies and follows up every enquiry.', w: 'Most sales are lost to slow replies, not lack of interest.', ic: 'assets/5a7281ee37a1fe3372c0c3926e4de76c.svg' },
-      { n: 'Automation', cat: 'Systems', short: 'Less admin', inc: ['Automated stock listings', 'CRM follow-ups and reminders', 'Stock and booking integrations'], best: 'Busy shops with lots of stock', d: 'Listings, follow-ups and admin handled quietly in the background.', w: 'Less time on admin means more time with buyers.', ic: 'assets/2162a764f25f82b0b50a0ac464b45223.svg' },
+      { n: 'Bespoke tools', cat: 'Systems', short: 'Built for you', inc: ['Designed around your business', 'Shaped by your goals', 'Included in every retainer'], best: 'Any brand that wants more from its content', d: 'Tools built bespoke for each client, around how you work and what you want to achieve.', w: 'Every business is different, so the tools should be too.', ic: 'assets/95fa88ababea678e532ad492eb6b15c5.svg' },
+      { n: 'Goal-led setup', cat: 'Systems', short: 'Shaped by your goals', inc: ['We start with what you want to achieve', 'Built around your team and stock', 'Refined as your goals change'], best: 'Brands with a clear target in mind', d: 'Whatever you are aiming for, we build around it.', w: 'Tools that serve a goal get used. Generic ones get ignored.', ic: 'assets/5a7281ee37a1fe3372c0c3926e4de76c.svg' },
+      { n: 'Managed for you', cat: 'Systems', short: 'We run it all', inc: ['Set up by us', 'Run and maintained by us', 'Nothing for you to learn'], best: 'Busy owners', d: 'We set everything up and keep it running, so you can focus on the business.', w: 'You get the benefit without the admin.', ic: 'assets/2162a764f25f82b0b50a0ac464b45223.svg' },
       { n: 'Growth and reporting', cat: 'Growth', short: 'Know what converts', inc: ['Monthly performance report', 'What to post more and less of', 'Next month plan from the data'], best: 'Owners who want results, not guesswork', d: 'Monthly insight on what converts, feeding the next plan.', w: 'You see exactly what is working, so budget goes where it converts.', ic: 'assets/70e79e723a3a6381b3b1d0603fd60bee.svg' },
       { n: 'Web and SEO', cat: 'Growth', short: 'Get found online', inc: ['Website design and build', 'Technical, on-page and local SEO', 'E-commerce and booking'], best: 'Brands whose site is holding them back', d: 'Websites that load fast and get found by the right buyers.', w: 'Your website is where serious buyers check you out before they get in touch.', ic: 'assets/b8aa81f7ce6e1adc3f8744b61cae3361.svg' },
     ];
@@ -671,9 +671,8 @@ class Component extends DCLogic {
       ['What does a retainer include?', 'Every retainer is built around your business, with shoots scheduled when they suit you best, Content Systems and Innovation, a monthly content plan and a performance report. We tailor the details on your discovery call.'],
       ['Is there a minimum term?', 'Retainers run for a minimum of three months and are invoiced in advance on the 1st of each month.'],
       ['How fast is turnaround?', 'Standard turnaround for one-off video is 3 to 5 days, with 24-hour express delivery available.'],
-      ['What is Content Systems and Innovation?', 'Bespoke systems built around your business, using the latest AI tools: an AI concierge for enquiries, content repurposing, automated listings and clear reporting.'],
-      ['Will AI make my brand look generic?', 'No. Every AI output is art-directed by us and checked against your brand guidelines. AI speeds up the work, people make the creative calls.'],
-      ['Do I need to know anything about AI?', 'Not at all. We audit, set up and run the tools for you, then train your team so they feel confident using them.'],
+      ['What is Content Systems and Innovation?', 'Bespoke tools designed around your business and your goals, built for each client and included in every retainer. We shape them with you on your discovery call.'],
+      ['Do I need to be technical?', 'Not at all. We build and run everything for you.'],
       ['Do you build websites?', 'Yes. Web Development and SEO is quoted per project, based on scope.']
     ];
     const L = false;
@@ -803,11 +802,12 @@ class Component extends DCLogic {
           { ic: 'assets/4c18a9a4f193709be0a4013b9c6390ff.svg', a: 'Social graphics', b: 'Designed to stop the scroll.' },
           { ic: 'assets/1f06609f7eeb2d96fe2d1f92c88d697c.svg', a: 'Print collateral', b: 'Produced to UK print spec.' },
           { ic: 'assets/d26101febf3d0ce54b9c9c005d08aa92.svg', a: 'Sales assets', b: 'Decks, price lists and email.' } ] },
-        { ic: 'assets/95fa88ababea678e532ad492eb6b15c5.svg', n: '03', t: 'Content Systems and Innovation', i1: 'The latest AI tools and bespoke systems, ', hi: 'included in every retainer', i2: '.', pills: ['AI concierge', '24/7 enquiries', 'Auto listings', 'Reporting'], items: [
-          { ic: 'assets/2162a764f25f82b0b50a0ac464b45223.svg', a: 'Content repurposing', b: 'One shoot, a month of content.' },
-          { ic: 'assets/5a7281ee37a1fe3372c0c3926e4de76c.svg', a: 'Enquiry concierge', b: 'WhatsApp and DMs answered 24/7.' },
-          { ic: 'assets/b8a49fba35e02296ee305a23150b9ccf.svg', a: 'Digital Sales Rep', b: 'Outreach that never goes quiet.' },
-          { ic: 'assets/70e79e723a3a6381b3b1d0603fd60bee.svg', a: 'Performance reporting', b: 'What converts, every month.' } ] },
+        { ic: 'assets/95fa88ababea678e532ad492eb6b15c5.svg', n: '03', t: 'Content Systems and Innovation', i1: 'Bespoke tools built around your business and goals, ', hi: 'included in every retainer', i2: '.', pills: ['Bespoke', 'Goal-led', 'Managed for you'], items: [
+          { ic: 'assets/95fa88ababea678e532ad492eb6b15c5.svg', a: 'Built for your business', b: 'Designed around how you work.' },
+          { ic: 'assets/70e79e723a3a6381b3b1d0603fd60bee.svg', a: 'Shaped by your goals', b: 'Whatever you are aiming for.' },
+          { ic: 'assets/2162a764f25f82b0b50a0ac464b45223.svg', a: 'Set up and run by us', b: 'Nothing for you to manage.' },
+          { ic: 'assets/5e8f7c9735248de4c70ffb2a07b86f47.svg', a: 'Evolves with you', b: 'Refined as your business grows.' }
+        ] },
         { ic: 'assets/b8aa81f7ce6e1adc3f8744b61cae3361.svg', n: '04', t: 'Web Development and SEO', i1: 'Websites ', hi: 'found by the right buyers', i2: '.', pills: ['Web design', 'E-commerce', 'SEO', 'Per project'], items: [
           { ic: 'assets/daa8761102be8fd8d40e60f096c12237.svg', a: 'Design and build', b: 'In your brand, mobile-first.' },
           { ic: 'assets/5584a26c9066e6887f22e46b4aa43275.svg', a: 'E-commerce and booking', b: 'Sell or book online.' },
