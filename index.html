@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CRNCH Media | Content built for luxury brands</title>
-<meta name="description" content="London creative agency for luxury brands. Content production, visual branding and AI innovation, built to convert.">
+<meta name="description" content="London creative agency for luxury brands. Content production, visual branding and bespoke tools, built to convert.">
 <meta property="og:title" content="CRNCH Media | Content built for luxury brands">
-<meta property="og:description" content="Content production, visual branding and AI innovation for luxury businesses. London.">
+<meta property="og:description" content="Content production, visual branding and bespoke tools for luxury businesses. London.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://crnchmedia.com/">
 <meta name="theme-color" content="#0A0A0A">
@@ -818,6 +818,7 @@ DC.mount(Component, document.getElementById('app'), document.getElementById('dc-
 Cal("init", "discovery", { origin: "https://cal.com" });
 Cal.ns.discovery("inline", { elementOrSelector: "#cal-inline", config: { layout: "month_view", theme: "dark" }, calLink: "crnchmedia/discovery-call" });
 Cal.ns.discovery("ui", { theme: "dark", cssVarsPerTheme: { dark: { "cal-brand": "#2B4FD8" }, light: { "cal-brand": "#2B4FD8" } }, hideEventTypeDetails: true, layout: "month_view" });
+(function () { var done = false; function go(e) { if (done) return; done = true; var d = (e && e.detail && e.detail.data) || {}; var b = d.booking || d; var name = (b.responses && b.responses.name) || (b.attendees && b.attendees[0] && b.attendees[0].name) || b.attendeeName || ""; if (typeof name === "object" && name) name = name.firstName || ""; var start = b.startTime || d.startTime || d.date || ""; var q = new URLSearchParams(); if (name) q.set("attendeeName", name); if (start) q.set("startTime", start); setTimeout(function () { location.href = "thanks.html" + (q.toString() ? "?" + q.toString() : ""); }, 600); } Cal.ns.discovery("on", { action: "bookingSuccessfulV2", callback: go }); Cal.ns.discovery("on", { action: "bookingSuccessful", callback: go }); })();
 
 </script>
 </body>
