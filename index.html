@@ -18,7 +18,7 @@
 @font-face{font-family:Outfit;font-weight:400;src:url(assets/fonts/outfit-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:Outfit;font-weight:500;src:url(assets/fonts/outfit-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:Outfit;font-weight:600;src:url(assets/fonts/outfit-latin-600-normal.woff2) format("woff2")}
-html,body{margin:0;background:#0A0A0A;overflow-x:hidden;max-width:100%}
+html,body{margin:0;background:#0A0A0A;overflow-x:hidden;overflow-x:clip;max-width:100%}
 a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
 @keyframes crnch-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @keyframes crnch-flow{0%{background-position:0 0,0% 50%}100%{background-position:0 0,300% 50%}}
@@ -244,22 +244,12 @@ a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
 #cal-inline:has(iframe) .calload{display:none}
 .reelbox{aspect-ratio:9/16;background:#000;overflow:hidden}.reelbox video{width:100%;height:100%;object-fit:cover;display:block}
 
-/* Chroma-inspired additions: scarcity pill, client globe, stat strip, problem section */
+/* Chroma-inspired additions: scarcity pill, stat strip, problem section, iOS header bar, chat enquiry widget */
 .spots{display:inline-flex;align-items:center;gap:14px;padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:var(--fill2);font-size:14px;color:var(--fg)}
 .spots .dot{width:8px;height:8px;border-radius:50%;background:#2B4FD8;box-shadow:0 0 10px #2B4FD8;animation:crnch-blink 2s ease-in-out infinite}
 .spots .sep{width:1px;height:16px;background:var(--line)}
 .spots .bars{display:flex;gap:3px}.spots .bars i{width:4px;height:14px;border-radius:2px;background:var(--fg);opacity:.85}.spots .bars i.f{background:#2B4FD8;opacity:1;box-shadow:0 0 6px rgba(43,79,216,.8)}
 @keyframes crnch-blink{0%,100%{opacity:1}50%{opacity:.3}}
-.gwrap{position:relative;height:640px;margin-top:-10px;display:flex;justify-content:center}
-.globe{position:relative;width:600px;height:600px;margin-top:20px;perspective:1600px;flex:none}
-.globe::before{content:"";position:absolute;inset:12%;border-radius:50%;background:radial-gradient(circle at 50% 55%,var(--glow),transparent 68%);opacity:.9}
-.gspin{position:absolute;inset:0;transform-style:preserve-3d;animation:crnch-gspin 48s linear infinite}
-@keyframes crnch-gspin{from{transform:rotateX(-14deg) rotateY(0deg)}to{transform:rotateX(-14deg) rotateY(360deg)}}
-.gline{position:absolute;left:50%;top:50%;border-radius:50%;border:1px solid rgba(124,147,240,.22);box-sizing:border-box}
-.gpt{position:absolute;left:50%;top:50%;width:80px;height:80px;margin:-40px 0 0 -40px;will-change:transform,opacity}
-.gnode{width:80px;height:80px;border-radius:50%;padding:3px;box-sizing:border-box;background:conic-gradient(from 210deg,#2B4FD8,#7C93F0,#1A2A6E,#2B4FD8,#9DB0FF,#2B4FD8);box-shadow:0 0 18px rgba(43,79,216,.45)}
-.gnode>div{width:100%;height:100%;border-radius:50%;border:3px solid #0A0A0A;box-sizing:border-box;background:radial-gradient(circle at 35% 30%,#1E2A5E,#0E0F14 70%);display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600;color:#FFFFFF;position:relative;overflow:hidden}
-.gnode img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50%}
 .stats{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:28px;padding:0 24px}
 .stat{display:flex;align-items:baseline;gap:12px;padding:16px 24px;border-radius:18px;border:1px solid var(--line);background:var(--fill2)}
 .stat b{font-size:32px;font-weight:600;color:var(--fg);line-height:1}.stat span{font-size:15px;color:var(--t2)}
@@ -278,7 +268,34 @@ a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
 .notfor{max-width:1240px;margin:0 auto;padding:40px 32px 110px;display:flex;flex-wrap:wrap;gap:24px}
 .notfor>*{flex:1 1 440px;min-width:0;padding:36px}
 .nx{display:flex;gap:12px;font-size:16px;line-height:1.5;color:var(--t1);margin-top:14px}.nx i{font-style:normal;color:var(--acc);font-weight:600}
-@media (max-width:900px){.gwrap{height:380px}.globe{transform:scale(.62);transform-origin:50% 0}.stat{padding:12px 16px}.stat b{font-size:24px}.prob{padding:80px 20px 24px;gap:32px}.notfor{padding:24px 20px 80px}.notfor>*{padding:26px}}
+@media (max-width:900px){.stat{padding:12px 16px}.stat b{font-size:24px}.prob{padding:80px 20px 24px;gap:32px}.notfor{padding:24px 20px 80px}.notfor>*{padding:26px}}
+
+header.iosbar,.glassy header.iosbar{position:sticky;top:0;z-index:20;padding:12px 16px 0;background:transparent !important;border-bottom:0 !important;backdrop-filter:none !important;-webkit-backdrop-filter:none !important;pointer-events:none}
+.iosnav{pointer-events:auto;max-width:1180px !important;margin:0 auto !important;padding:10px 12px 10px 26px !important;border-radius:999px;background:var(--gfill,rgba(14,15,20,.62));backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);border:1px solid var(--gedge,rgba(255,255,255,.12));box-shadow:inset 0 1px 0 var(--ghi,rgba(255,255,255,.08)),0 12px 34px rgba(0,0,0,.38)}
+.iosbar .mobmenu{pointer-events:auto;max-width:1180px;margin:10px auto 0;border-radius:24px;border:1px solid var(--gedge,rgba(255,255,255,.12));background:var(--gfill,rgba(14,15,20,.9));backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);box-shadow:0 12px 34px rgba(0,0,0,.38)}
+.iosbar .mobmenu a:last-child{border-bottom:0}
+.cfab{position:fixed;right:22px;bottom:22px;z-index:40;width:64px;height:64px;border-radius:50%;border:1.5px solid #2B4FD8;background:#0A0A0A;color:#FFFFFF;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 0 0 6px rgba(43,79,216,.14),0 12px 30px rgba(0,0,0,.45),0 0 26px rgba(43,79,216,.5)}
+.cfab img{width:30px;height:30px}
+.cfab .cdot{position:absolute;top:2px;right:2px;width:14px;height:14px;border-radius:50%;background:#2B4FD8;border:2.5px solid #0A0A0A;box-shadow:0 0 10px #2B4FD8}
+.ctip{position:fixed;right:98px;bottom:34px;z-index:40;padding:10px 16px;border-radius:16px 16px 4px 16px;background:var(--fill2);border:1px solid var(--line);color:var(--fg);font-size:14px;box-shadow:0 10px 26px rgba(0,0,0,.35);animation:crnch-pop .4s ease both .8s}
+.cpanel{position:fixed;right:22px;bottom:100px;z-index:41;width:380px;max-height:min(640px,calc(100vh - 140px));display:flex;flex-direction:column;border-radius:26px;overflow:hidden;background:var(--fill);border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 40px rgba(43,79,216,.25);animation:crnch-sheet .28s ease both}
+.chead{display:flex;align-items:center;gap:12px;padding:16px 16px 14px 18px;border-bottom:1px solid var(--line);background:var(--fill2)}
+.chead .cav{position:relative;width:40px;height:40px;border-radius:50%;background:#0A0A0A;border:1.5px solid #2B4FD8;display:flex;align-items:center;justify-content:center;flex:none}
+.chead .cav img{width:20px;height:20px}.chead .cav i{position:absolute;right:-1px;bottom:-1px;width:11px;height:11px;border-radius:50%;background:#3BD16F;border:2px solid var(--fill2)}
+.cbody{flex:1;overflow-y:auto;padding:18px 16px;display:flex;flex-direction:column;gap:10px;overscroll-behavior:contain}
+.cb{max-width:86%;padding:11px 15px;border-radius:18px 18px 18px 6px;background:var(--fill2);border:1px solid var(--line);font-size:15px;line-height:1.45;color:var(--fg);align-self:flex-start;animation:crnch-pop .3s ease both}
+.cb.u{align-self:flex-end;border-radius:18px 18px 6px 18px;background:#2B4FD8;border-color:#2B4FD8;color:#FFFFFF}
+.copts{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.copt{min-height:46px;padding:0 16px;border-radius:14px;border:1px solid var(--line);background:transparent;color:var(--fg);font-family:inherit;font-size:15px;font-weight:500;text-align:left;cursor:pointer}
+.copt:hover{border-color:#2B4FD8;box-shadow:0 0 12px rgba(43,79,216,.35)}
+.cform{display:flex;flex-direction:column;gap:10px;margin-top:4px}
+.cform .row{display:flex;gap:8px}.cform .row>*{flex:1;min-width:0}
+.cform label{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:600;color:var(--t2)}
+.cform input{width:100%;box-sizing:border-box;min-height:44px;padding:0 13px;border-radius:12px;border:1px solid var(--line);background:var(--fill2);color:var(--fg);font-family:inherit;font-size:16px}
+.cform input:focus{outline:2px solid #2B4FD8;outline-offset:-1px}
+.csend{min-height:50px;margin-top:4px;border:0;border-radius:999px;background:#2B4FD8;color:#FFFFFF;font-family:inherit;font-size:16px;font-weight:600;cursor:pointer;box-shadow:0 0 18px rgba(43,79,216,.55)}
+.cx{width:40px;height:40px;margin-left:auto;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--fg);font-size:20px;line-height:1;cursor:pointer;font-family:inherit}
+@media (max-width:600px){.cpanel{left:8px;right:8px;bottom:8px;top:72px;width:auto;max-height:none;border-radius:24px}.cfab{right:16px;bottom:16px;width:58px;height:58px}.cfab[aria-expanded="true"]{display:none}.ctip{display:none}.iosnav{padding:7px 7px 7px 18px !important;gap:8px !important}.iosnav>div{gap:6px !important}.iosnav img{height:17px !important}header.iosbar{padding:10px 10px 0}}
 </style>
 </head>
 <body style="margin:0;background:#0A0A0A">
@@ -289,8 +306,8 @@ a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
 
 <div style="background: #2B4FD8; color: #FFFFFF; text-align: center; font-size: clamp(12px, 3.2vw, 13px); letter-spacing: .02em; padding: 9px 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Booking 2027 retainers now. <a href="#book" style="font-weight: 600; text-decoration: underline; color: #FFFFFF">Book a call →</a></div>
 
-<header style="position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line)">
-<nav style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: nowrap">
+<header class="iosbar">
+<nav class="iosnav" style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: nowrap">
 <a href="#top" aria-label="CRNCH Media home" style="flex: none"><img src="assets/crnch-logo.svg" alt="CRNCH" style="height: 22px; display: block; filter: var(--logof)"></a>
 <div class="navlinks" style="display: flex; gap: 32px; font-size: 14px"><a href="#services">Services</a><a href="#work">Work</a><a href="#systems">Systems</a><a href="#faq">FAQ</a></div>
 <div style="display: flex; align-items: center; gap: 10px; flex: none"><a class="wa wanav" href="https://wa.me/447783155535" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.6z"/><path d="M9 8.6c.2-.5.5-.5.8-.5h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.6 1 1.4 1.8 2.4 2.4.2.1.4.1.5 0l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5 0 .9-.7 1.7-1.6 1.8-1 .1-2.6-.3-4.3-1.9-1.6-1.5-2.4-3.2-2.4-4.2 0-.7.3-1.3.4-1.8z" fill="currentColor" stroke="none"/></svg><span class="walong">WhatsApp</span></a><a href="#book" class="ge navcta cta" style="border-radius: 999px; padding: 10px 20px; font-size: 14px; white-space: nowrap">Book a call</a><button type="button" class="ge navb burger" onClick="{{menuToggle}}" aria-expanded="{{menuOpen}}" aria-label="Menu" style="width: 42px; height: 42px; color: var(--fg)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="{{burgerPath}}"/></svg></button></div>
@@ -314,11 +331,14 @@ a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
 </div>
 <div style="position: relative; z-index: 1; padding: 10px 0 70px; overflow: hidden">
 <div style="text-align: center; font-size: 20px; font-weight: 300; color: var(--t2); margin-bottom: 44px">Some of the brands and names we work with</div>
-<div class="gwrap"><div class="globe" id="globe" data-dc-keep role="img" aria-label="Logos of brands we work with, arranged on a turning globe"><div class="gspin" aria-hidden="true">
-<sc-for list="{{gLines}}" as="g" hint-placeholder-count="9"><div class="gline" style="{{g.st}}"></div></sc-for>
+<div class="brandrow" id="brand-row" onTouchStart="{{brandHold}}" onPointerDown="{{brandHold}}" onWheel="{{brandHold}}">
+<sc-for list="{{clients2}}" as="c" hint-placeholder-count="10">
+<div class="bitem" style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+<div class="ring"><div style="width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle at 35% 30%, var(--glow), var(--fill) 70%); display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600; color: var(--fg); letter-spacing: .02em; position: relative; overflow: hidden">{{c.init}}<sc-if value="{{c.hasImg}}" hint-placeholder-val="{{ false }}"><img src="{{c.img}}" alt="{{c.name}}" loading="eager" decoding="sync" draggable="false" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; image-rendering: auto"></sc-if></div></div>
+<div class="bname"><sc-for list="{{c.lines}}" as="ln" hint-placeholder-count="2"><div class="bline" style="display: block; white-space: nowrap">{{ln}}</div></sc-for></div>
 </div>
-<sc-for list="{{globe}}" as="c" hint-placeholder-count="16"><div class="gpt" data-x="{{c.x}}" data-y="{{c.y}}" data-z="{{c.z}}"><div class="gnode" title="{{c.name}}"><div>{{c.init}}<sc-if value="{{c.hasImg}}" hint-placeholder-val="{{ false }}"><img src="{{c.img}}" alt="" loading="eager" draggable="false"></sc-if></div></div></div></sc-for>
-</div></div>
+</sc-for>
+</div>
 <div class="stats">
 <div class="stat"><b class="hl">100M+</b><span>views across every platform</span></div>
 <div class="stat"><b>15+</b><span>years in short-form</span></div>
@@ -546,6 +566,45 @@ a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
 <div style="margin-top: 36px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.08); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 12px; color: var(--t3)"><span>© 2026 Crunch Media Group, a trading name of SB55 Group Ltd · Company No. 15983971</span><span style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap"><label class="langsel"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9S9.5 5.5 12 3z"/></svg><span class="sr">Language</span><select onChange="{{langPick}}" value="{{lang}}" aria-label="Language"><option value="en">English</option><option value="es">Español</option><option value="zh">中文</option><option value="ar">العربية</option><option value="fr">Français</option></select></label><sc-if value="{{langSoon}}" hint-placeholder-val="{{ false }}"><span style="color: var(--acc)">{{langMsg}}</span></sc-if><a href="#top" style="color: var(--t3)">Back to top ↑</a></span></div>
 </div>
 </footer>
+<sc-if value="{{chatClosed}}" hint-placeholder-val="{{ true }}">
+<sc-if value="{{chatTip}}" hint-placeholder-val="{{ true }}"><div class="ctip" aria-hidden="true">Got a project? <b style="font-weight: 600">Chat with Adam</b></div></sc-if>
+</sc-if>
+<button type="button" class="cfab" onClick="{{chatToggle}}" aria-expanded="{{chatOpen}}" aria-label="{{chatLabel}}"><sc-if value="{{chatClosed}}" hint-placeholder-val="{{ true }}"><img src="assets/favicon.svg" alt=""><span class="cdot" aria-hidden="true"></span></sc-if><sc-if value="{{chatOpen}}" hint-placeholder-val="{{ false }}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg></sc-if></button>
+<sc-if value="{{chatOpen}}" hint-placeholder-val="{{ false }}">
+<div class="cpanel" role="dialog" aria-label="Chat with CRNCH Media">
+<div class="chead"><span class="cav"><img src="assets/favicon.svg" alt=""><i aria-hidden="true"></i></span><div><div style="font-size: 15px; font-weight: 600">Adam · CRNCH Media</div><div style="font-size: 12px; color: var(--t3)">Usually replies within a few hours</div></div><button type="button" class="cx" onClick="{{chatToggle}}" aria-label="Close chat">×</button></div>
+<div class="cbody" id="cbody" aria-live="polite">
+<div class="cb">Hi, it's Adam from CRNCH Media.</div>
+<div class="cb">Let's build your content team. First, what's your monthly budget for content?</div>
+<sc-if value="{{cAt0}}" hint-placeholder-val="{{ true }}"><div class="copts"><sc-for list="{{cBudgets}}" as="o" hint-placeholder-count="5"><button type="button" class="copt" onClick="{{o.pick}}">{{o.t}}</button></sc-for></div></sc-if>
+<sc-if value="{{cPast0}}" hint-placeholder-val="{{ false }}">
+<div class="cb u">{{cBudget}}</div>
+<div class="cb">Thanks. What do you need most?</div>
+</sc-if>
+<sc-if value="{{cAt1}}" hint-placeholder-val="{{ false }}"><div class="copts"><sc-for list="{{cNeeds}}" as="o" hint-placeholder-count="4"><button type="button" class="copt" onClick="{{o.pick}}">{{o.t}}</button></sc-for></div></sc-if>
+<sc-if value="{{cPast1}}" hint-placeholder-val="{{ false }}">
+<div class="cb u">{{cNeed}}</div>
+<div class="cb">Perfect. Where can I reach you? I'll only use this to prepare for our call.</div>
+</sc-if>
+<sc-if value="{{cAt2}}" hint-placeholder-val="{{ false }}">
+<form class="cform" onSubmit="{{chatSend}}">
+<div class="row"><label>First name<input name="cname" type="text" required autocomplete="given-name" placeholder="Corey"></label><label>Brand<input name="cbrand" type="text" autocomplete="organization" placeholder="Your shop"></label></div>
+<label>Email<input name="cemail" type="email" required autocomplete="email" placeholder="you@brand.co.uk"></label>
+<label>Phone<input name="cphone" type="tel" autocomplete="tel" placeholder="+44"></label>
+<label>Instagram<input name="cig" type="text" placeholder="@yourbrand"></label>
+<input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px">
+<button type="submit" class="csend">Send to Adam</button>
+<p style="margin: 0; font-size: 12px; color: var(--t3); text-align: center">No spam. Your details come straight to me.</p>
+</form>
+</sc-if>
+<sc-if value="{{cAt3}}" hint-placeholder-val="{{ false }}">
+<div class="cb u">Sent</div>
+<div class="cb">Thanks, {{cName}}. Your email app should now be open with everything filled in. Just press send and I'll be in touch.</div>
+<div class="cb">Prefer WhatsApp? <a href="{{cWa}}" target="_blank" rel="noopener" style="color: var(--acc); font-weight: 600">Message me there</a>.</div>
+</sc-if>
+</div>
+</div>
+</sc-if>
 </div>
 </template>
 <noscript><p style="color:#fff;font-family:sans-serif;padding:40px">CRNCH Media: content built for luxury brands. Email adam@crnchmedia.com or WhatsApp +44 7783 155535.</p></noscript>
@@ -621,22 +680,7 @@ const DC = (() => {
 })();
 
 class Component extends DCLogic {
-  globeSpin() {
-    const R = 270, P = 1600, tilt = -14 * Math.PI / 180, period = 48000;
-    const still = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const frame = (t) => {
-      const g = document.getElementById('globe');
-      if (g) { const a = (still ? 0.6 : (t % period) / period * Math.PI * 2), ca = Math.cos(a), sa = Math.sin(a), ct = Math.cos(tilt), st = Math.sin(tilt);
-        g.querySelectorAll('.gpt').forEach(el => { const x = +el.dataset.x, y = +el.dataset.y, z = +el.dataset.z;
-          const x1 = x * ca + z * sa, z1 = -x * sa + z * ca, y2 = y * ct - z1 * st, z2 = y * st + z1 * ct;
-          const k = P / (P - z2 * R), d = (z2 + 1) / 2;
-          el.style.transform = 'translate(' + (x1 * R * k).toFixed(1) + 'px,' + (y2 * R * k).toFixed(1) + 'px) scale(' + (k * (0.62 + 0.38 * d)).toFixed(3) + ')';
-          el.style.opacity = (0.18 + 0.82 * d * d).toFixed(2); el.style.zIndex = String(Math.round(d * 100) + 1);
-          el.style.filter = d < 0.45 ? 'blur(' + ((0.45 - d) * 4).toFixed(1) + 'px)' : 'none'; }); }
-      if (!still) requestAnimationFrame(frame);
-    };
-    requestAnimationFrame(frame);
-  }
+  chatScroll() { setTimeout(() => { const b = document.getElementById('cbody'); if (b) b.scrollTo({ top: b.scrollHeight, behavior: 'smooth' }); }, 60); }
   hsGo(id, i) { const el = document.getElementById(id); if (!el) return; const c = el.children[i]; if (c) el.scrollTo({ left: c.offsetLeft - parseFloat(getComputedStyle(el).paddingLeft || 0), behavior: 'smooth' }); }
   wPer() { return ((typeof window !== 'undefined' && window.innerWidth) || 1280) > 900 ? 4 : 1; }
   wPages() { return Math.ceil(6 / this.wPer()); }
@@ -678,7 +722,6 @@ class Component extends DCLogic {
     }
   }
   componentDidMount() {
-    this.globeSpin();
     ['svc-track', 'work-row'].forEach(id => { const el = document.getElementById(id); if (el) el.scrollLeft = 0; this.hsDrag(id); });
     setTimeout(() => ['svc-track', 'work-row'].forEach(id => { const el = document.getElementById(id); if (el) el.scrollLeft = 0; }), 400);
     this.brandPause = 0; let acc = 0, last = performance.now(), started = false;
@@ -805,6 +848,17 @@ class Component extends DCLogic {
       pickedTime: s.time || '',
       bookedText: s.booked ? dayName + ' at ' + s.time + '.' : '',
       confirm: () => { const when = dayName + ' at ' + s.time; const body = 'Hi Adam,\n\nI would like to book a 30-minute discovery call on ' + when + ' (UK time).\n\nName:\nBrand:\nInstagram or website:\n\nThanks'; window.location.href = 'mailto:adam@crnchmedia.com?subject=' + encodeURIComponent('Discovery call request: ' + when) + '&body=' + encodeURIComponent(body); this.setState({ booked: true }); },
+      chatOpen: !!s.chat, chatClosed: !s.chat, chatTip: !s.chatSeen, chatLabel: s.chat ? 'Close chat' : 'Chat with Adam',
+      chatToggle: () => { this.setState({ chat: !s.chat, chatSeen: true }); },
+      cAt0: !s.cStep, cPast0: (s.cStep || 0) > 0, cAt1: s.cStep === 1, cPast1: (s.cStep || 0) > 1, cAt2: s.cStep === 2, cAt3: s.cStep === 3,
+      cBudget: s.cBudget || '', cNeed: s.cNeed || '', cName: s.cName || '',
+      cBudgets: ['Under £1k a month', '£1k to £2k a month', '£2k to £3k a month', '£3k to £5k a month', '£5k+ a month'].map(t => ({ t, pick: () => { this.setState({ cBudget: t, cStep: 1 }); this.chatScroll(); } })),
+      cNeeds: ['Content production', 'Visual branding', 'Web and SEO', 'All of it'].map(t => ({ t, pick: () => { this.setState({ cNeed: t, cStep: 2 }); this.chatScroll(); } })),
+      cWa: 'https://wa.me/447783155535?text=' + encodeURIComponent('Hi Adam, I just sent an enquiry through the website. Budget: ' + (s.cBudget || '') + '. Need: ' + (s.cNeed || '') + '.'),
+      chatSend: (e) => { e.preventDefault(); const f = e.currentTarget; if (f.website && f.website.value) return; const v = (n) => (f[n] && f[n].value || '').trim();
+        const body = 'Name: ' + v('cname') + '\nBrand: ' + v('cbrand') + '\nEmail: ' + v('cemail') + '\nPhone: ' + v('cphone') + '\nInstagram: ' + v('cig') + '\n\nMonthly budget: ' + (s.cBudget || '') + '\nNeeds: ' + (s.cNeed || '');
+        window.location.href = 'mailto:adam@crnchmedia.com?subject=' + encodeURIComponent('Website chat enquiry from ' + (v('cbrand') || v('cname'))) + '&body=' + encodeURIComponent(body);
+        this.setState({ cStep: 3, cName: v('cname') }); this.chatScroll(); },
       menuOpen: !!s.menu,
       menuToggle: () => this.setState({ menu: !s.menu }),
       menuClose: () => this.setState({ menu: false }),
@@ -845,9 +899,6 @@ class Component extends DCLogic {
       word: words[(s.w || 0) % words.length],
       clients2: clients.concat(clients, clients),
       clientCount: clients.length,
-      globe: clients.map((c, i) => { const n = clients.length, y = 1 - (i + 0.5) / n * 2, r = Math.sqrt(1 - y * y), th = i * 2.39996;
-        return { name: c.name, init: c.init, img: c.img, hasImg: c.hasImg, x: (Math.cos(th) * r).toFixed(4), y: (-y).toFixed(4), z: (Math.sin(th) * r).toFixed(4) }; }),
-      gLines: [0, 30, 60, 90, 120, 150].map(a => ({ st: 'width: 540px; height: 540px; margin: -270px 0 0 -270px; transform: rotateY(' + a + 'deg)' })).concat([-165, 0, 165].map(h => { const d = 2 * Math.sqrt(270 * 270 - h * h); return { st: 'width: ' + d.toFixed(0) + 'px; height: ' + d.toFixed(0) + 'px; margin: ' + (-d / 2).toFixed(0) + 'px 0 0 ' + (-d / 2).toFixed(0) + 'px; transform: rotateX(90deg) translateZ(' + h + 'px)' }; })),
       brandHold: () => { this.brandPause = Date.now() + 2500; },
       
       
