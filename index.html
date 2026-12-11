@@ -308,6 +308,31 @@ footer.foot>div{padding-top:var(--sp) !important}
 /* Smooth background glow: soft radial orbs, no blur filter (avoids banding and seams on iPhone) */
 .orb,.glassy .orb{background:radial-gradient(closest-side,var(--oc) 0%,var(--oc) 25%,transparent 100%) !important;filter:none !important;opacity:.7 !important;width:1100px !important;height:1100px !important}
 @media (max-width:900px){.orb,.glassy .orb{width:760px !important;height:760px !important;opacity:.6 !important}}
+
+/* Human-led banner belongs to the Systems section */
+#systems>div{padding-bottom:0 !important}
+#ai>div{padding-top:0 !important}
+
+@media (max-width:900px){#systems>div{padding-left:20px !important;padding-right:20px !important}#systems h2{margin-bottom:12px !important}#systems .chiprow{gap:5px !important;overflow-x:auto;scrollbar-width:none;justify-content:safe center}#systems .chiprow::-webkit-scrollbar{display:none}#systems .chiprow .chip{flex:none;padding:7px 10px;font-size:12.5px}}
+
+/* Smaller team cards */
+.trow{gap:20px !important;margin-top:32px !important}
+.tm{width:180px !important;gap:12px !important}.tph{width:180px !important;height:196px !important;border-radius:26px !important}
+.tin{font-size:48px !important}.tm figcaption{font-size:15px !important}.tm figcaption span{font-size:13px !important}
+@media (max-width:900px){.trow{gap:10px !important;margin-top:24px !important;padding:12px 0 8px !important;margin-left:0 !important;margin-right:0 !important;justify-content:center !important;overflow:visible !important}.tm{width:104px !important;gap:10px !important}.tph{width:104px !important;height:116px !important;border-radius:20px !important}.tin{font-size:30px !important}.tm figcaption{font-size:13px !important}.tm figcaption span{font-size:11px !important}.tm1{transform:rotate(2deg) translateY(-8px) !important}}
+
+/* Compact grouped FAQ */
+.fqwrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.fqg{border-radius:20px;border:1px solid var(--line);background:var(--fill2);overflow:hidden}
+.fqg .fq{border-radius:0 !important;border:0 !important;border-top:1px solid var(--line) !important;background:transparent !important;box-shadow:none !important}
+.fqg .fq:first-child{border-top:0 !important}
+.fqg .fq.on{background:rgba(43,79,216,.14) !important}
+.fqg .fqb{gap:12px !important;padding:13px 14px 13px 18px !important}
+.fqg .fqn{width:22px !important;font-size:13px !important}
+.fqg .fqq{font-size:16px !important}
+.fqg .fqi{width:30px !important;height:30px !important;font-size:18px !important}
+.fqg .fqa{padding:0 18px 16px 52px !important;font-size:15px !important}
+@media (max-width:900px){.fqwrap{grid-template-columns:minmax(0,1fr);gap:0}.fqg:first-child{border-radius:20px 20px 0 0;border-bottom:0}.fqg:last-child{border-radius:0 0 20px 20px;border-top:1px solid var(--line)}.fqg .fqq{font-size:15px !important}.fqg .fqb{padding:12px 12px 12px 16px !important}.fqg .fqa{padding:0 16px 14px 50px !important}}
 </style>
 </head>
 <body style="margin:0;background:#0A0A0A">
@@ -427,10 +452,10 @@ footer.foot>div{padding-top:var(--sp) !important}
 <section id="systems" style="position: relative; overflow: hidden; background: radial-gradient(ellipse 45% 45% at 50% 50%,  var(--glow) 0%, var(--bg) 70%); background-size: 180% 180%" class="drift">
 <div style="max-width: 1240px; margin: 0 auto; padding: 40px 32px 20px; text-align: center">
 <h2 style="margin: 0 auto 18px; font-size: clamp(38px, 5vw, 64px); font-weight: 300; line-height: 1.04; max-width: 760px">Every service, <span class="kw">one system.</span></h2>
-<p style="margin: 0 auto 56px; max-width: 620px; color: var(--t1); font-weight: 300; line-height: 1.6; font-size: 17px">Bespoke tools built around how your business works and what you want to achieve. Every client's setup is different.</p>
+<p style="margin: 0 auto 28px; max-width: 620px; color: var(--t1); font-weight: 300; line-height: 1.6; font-size: 17px">Bespoke tools built around how your business works and what you want to achieve. Every client's setup is different.</p>
 <div class="mobstreams">
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 14px"><sc-for list="{{catChips}}" as="c" hint-placeholder-count="5"><button type="button" class="{{c.cls}}" onClick="{{c.pick}}" aria-pressed="{{c.on}}">{{c.t}}</button></sc-for></div>
-<div style="margin-bottom: 20px; font-size: 14px; color: var(--t2)">Select any service to see what's included</div>
+<div class="chiprow" style="display: flex; flex-wrap: nowrap; justify-content: center; gap: 8px; margin-bottom: 10px"><sc-for list="{{catChips}}" as="c" hint-placeholder-count="5"><button type="button" class="{{c.cls}}" onClick="{{c.pick}}" aria-pressed="{{c.on}}">{{c.t}}</button></sc-for></div>
+<div style="margin-bottom: 16px; font-size: 14px; color: var(--t2)">Select any service to see what's included</div>
 <div style="display: grid; grid-template-columns: repeat({{streamCols}}, minmax(0, 1fr)); gap: 12px">
 <sc-for list="{{streamCells}}" as="x" hint-placeholder-count="15">
 <sc-if value="{{x.isTile}}" hint-placeholder-val="{{ true }}"><button type="button" class="{{x.cls}}" onClick="{{x.pick}}" aria-expanded="{{x.on}}"><span class="tico"><img src="{{x.ic}}" alt=""></span><span class="tname">{{x.n}}</span><span class="tshort">{{x.short}}</span></button></sc-if>
@@ -462,12 +487,12 @@ footer.foot>div{padding-top:var(--sp) !important}
 <section id="team">
 <div class="sec" style="max-width: 1240px; margin: 0 auto; padding: 0 24px; text-align: center">
 <div style="font-size: 12px; font-weight: 500; letter-spacing: .24em; color: var(--acc); margin-bottom: 16px">THE TEAM</div>
-<h2 style="margin: 0; font-size: clamp(38px, 5vw, 64px); font-weight: 300; line-height: 1.06">Meet the team behind<br><b class="hl" style="font-weight: 600">your content.</b></h2>
+<h2 style="margin: 0; font-size: clamp(38px, 5vw, 64px); font-weight: 300; line-height: 1.06">Meet the team behind<br><span class="shine" style="font-weight: 600" aria-hidden="true">{{teamWord}}</span><span class="sr">your content, strategy and branding.</span></h2>
 <p style="margin: 18px auto 0; max-width: 520px; font-size: 18px; line-height: 1.55; color: var(--t1)">The same people every month, who learn your stock, your clients and your voice.</p>
 <div class="trow">
 <sc-for list="{{team}}" as="t" hint-placeholder-count="3">
 <figure class="{{t.cls}}">
-<div class="tph"><sc-if value="{{t.hasImg}}" hint-placeholder-val="{{ false }}"><img src="{{t.img}}" alt="{{t.name}}" loading="lazy"></sc-if><sc-if value="{{t.ini}}" hint-placeholder-val="{{ true }}"><span class="tin" aria-hidden="true">{{t.init}}</span></sc-if><sc-if value="{{t.sil}}" hint-placeholder-val="{{ false }}"><svg width="150" height="170" viewBox="0 0 150 170" aria-hidden="true" style="display: block"><circle cx="75" cy="62" r="34" fill="rgba(255,255,255,.28)"/><path d="M10 170c4-42 32-64 65-64s61 22 65 64z" fill="rgba(255,255,255,.28)"/></svg></sc-if></div>
+<div class="tph"><sc-if value="{{t.hasImg}}" hint-placeholder-val="{{ false }}"><img src="{{t.img}}" alt="{{t.name}}" loading="lazy"></sc-if><sc-if value="{{t.ini}}" hint-placeholder-val="{{ true }}"><span class="tin" aria-hidden="true">{{t.init}}</span></sc-if><sc-if value="{{t.sil}}" hint-placeholder-val="{{ false }}"><svg viewBox="0 0 150 170" aria-hidden="true" style="display: block; width: 72%; height: auto"><circle cx="75" cy="62" r="34" fill="rgba(255,255,255,.28)"/><path d="M10 170c4-42 32-64 65-64s61 22 65 64z" fill="rgba(255,255,255,.28)"/></svg></sc-if></div>
 <figcaption><b>{{t.name}}</b><span>{{t.role}}</span></figcaption>
 </figure>
 </sc-for>
@@ -476,19 +501,22 @@ footer.foot>div{padding-top:var(--sp) !important}
 </section>
 
 <section id="faq">
-<div class="sec" style="max-width: 880px; margin: 0 auto; padding: 0 24px">
+<div class="sec" style="max-width: 1120px; margin: 0 auto; padding: 0 24px">
 <div style="font-size: 12px; font-weight: 500; letter-spacing: .24em; color: var(--acc); margin-bottom: 16px">FAQ</div>
-<h2 style="margin: 0; font-size: clamp(40px, 6vw, 72px); font-weight: 300; line-height: 1.02; letter-spacing: -.02em">Questions, <b class="hl" style="font-weight: 600">answered.</b></h2>
-<p style="margin: 18px 0 36px; max-width: 520px; font-size: 18px; line-height: 1.55; color: var(--t1)">The things luxury brands ask before working with us. Straight answers, no fine print.</p>
-<div style="display: flex; flex-direction: column; gap: 12px">
-<sc-for list="{{faqs}}" as="f" hint-placeholder-count="6">
+<h2 style="margin: 0; font-size: clamp(40px, 6vw, 72px); font-weight: 300; line-height: 1.02; letter-spacing: -.02em">Questions, <span class="shine" style="font-weight: 600">answered.</span></h2>
+<p style="margin: 12px 0 24px; max-width: 520px; font-size: 18px; line-height: 1.55; color: var(--t1)">The things luxury brands ask before working with us. Straight answers, no fine print.</p>
+<div class="fqwrap"><div class="fqg"><sc-for list="{{faqsA}}" as="f" hint-placeholder-count="5">
 <div class="{{f.cls}}">
 <button type="button" onClick="{{f.toggle}}" aria-expanded="{{f.open}}" class="fqb"><span class="fqn">{{f.n}}</span><span class="fqq">{{f.q}}</span><span class="fqi" aria-hidden="true">{{f.icon}}</span></button>
 <sc-if value="{{f.open}}" hint-placeholder-val="{{ false }}"><p class="fqa">{{f.a}}</p></sc-if>
 </div>
-</sc-for>
+</sc-for></div><div class="fqg"><sc-for list="{{faqsB}}" as="f" hint-placeholder-count="5">
+<div class="{{f.cls}}">
+<button type="button" onClick="{{f.toggle}}" aria-expanded="{{f.open}}" class="fqb"><span class="fqn">{{f.n}}</span><span class="fqq">{{f.q}}</span><span class="fqi" aria-hidden="true">{{f.icon}}</span></button>
+<sc-if value="{{f.open}}" hint-placeholder-val="{{ false }}"><p class="fqa">{{f.a}}</p></sc-if>
 </div>
-<p style="margin: 28px 0 0; font-size: 16px; line-height: 1.6; color: var(--t2)">Still got a question? <a href="#book" style="color: var(--acc); font-weight: 600">Book a call</a> or email <a href="mailto:adam@crnchmedia.com" style="color: var(--acc); font-weight: 600">adam@crnchmedia.com</a>.</p>
+</sc-for></div></div>
+<p style="margin: 18px 0 0; font-size: 15px; line-height: 1.6; color: var(--t2)">Still got a question? <a href="#book" style="color: var(--acc); font-weight: 600">Book a call</a> or email <a href="mailto:adam@crnchmedia.com" style="color: var(--acc); font-weight: 600">adam@crnchmedia.com</a>.</p>
 </div>
 </section>
 
@@ -762,6 +790,7 @@ class Component extends DCLogic {
     const times = ['10:00', '10:30', '11:30', '13:00', '14:00', '15:30', '16:30'];
     const slots = times.map(t => ({ t, cls: 'ts' + (s.time === t ? ' on' : ''), pick: () => this.setState({ time: t }) }));
     const dayName = s.day ? new Date(s.day).toLocaleDateString(({ es: 'es-ES', fr: 'fr-FR', zh: 'zh-CN', ar: 'ar' })[s.lang] || 'en-GB', { weekday: 'long', day: 'numeric', month: 'long' }) : '';
+    const FAQS = faqData.map((f, i) => ({ q: f[0], a: f[1], n: String(i + 1).padStart(2, '0'), cls: 'fq' + (s.faq === i ? ' on' : ''), open: s.faq === i, icon: s.faq === i ? '−' : '+', toggle: () => this.setState({ faq: s.faq === i ? -1 : i }) }));
     return {
       
       
@@ -834,6 +863,7 @@ class Component extends DCLogic {
       
       
       word: words[(s.w || 0) % words.length],
+      teamWord: ['your content.', 'your strategy.', 'your branding.'][(s.w || 0) % 3],
       clients2: clients.concat(clients, clients),
       brandHold: () => { this.brandPause = Date.now() + 2500; },
       
@@ -891,7 +921,7 @@ class Component extends DCLogic {
       
       
       team: [['Adam Shah', 'Creative Director', ''], ['[Name]', 'Lead editor', ''], ['[Name]', 'Designer', '']].map((t, i) => ({ name: t[0], role: t[1], img: t[2], hasImg: !!t[2], noImg: !t[2], init: t[0].charAt(0) === '[' ? '' : t[0].split(' ').map(w => w[0]).join('').slice(0, 2), sil: !t[2] && t[0].charAt(0) === '[', ini: !t[2] && t[0].charAt(0) !== '[', cls: 'tm tm' + i })),
-      faqs: faqData.map((f, i) => ({ q: f[0], a: f[1], n: String(i + 1).padStart(2, '0'), cls: 'fq' + (s.faq === i ? ' on' : ''), open: s.faq === i, icon: s.faq === i ? '−' : '+', toggle: () => this.setState({ faq: s.faq === i ? -1 : i }) }))
+      faqsA: FAQS.slice(0, 5), faqsB: FAQS.slice(5),
     };
   }
 }
