@@ -243,6 +243,42 @@ a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 #cal-inline:has(iframe) .calload{display:none}
 .reelbox{aspect-ratio:9/16;background:#000;overflow:hidden}.reelbox video{width:100%;height:100%;object-fit:cover;display:block}
+
+/* Chroma-inspired additions: scarcity pill, client globe, stat strip, problem section */
+.spots{display:inline-flex;align-items:center;gap:14px;padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:var(--fill2);font-size:14px;color:var(--fg)}
+.spots .dot{width:8px;height:8px;border-radius:50%;background:#2B4FD8;box-shadow:0 0 10px #2B4FD8;animation:crnch-blink 2s ease-in-out infinite}
+.spots .sep{width:1px;height:16px;background:var(--line)}
+.spots .bars{display:flex;gap:3px}.spots .bars i{width:4px;height:14px;border-radius:2px;background:var(--fg);opacity:.85}.spots .bars i.f{background:#2B4FD8;opacity:1;box-shadow:0 0 6px rgba(43,79,216,.8)}
+@keyframes crnch-blink{0%,100%{opacity:1}50%{opacity:.3}}
+.gwrap{position:relative;height:640px;margin-top:-10px;display:flex;justify-content:center}
+.globe{position:relative;width:600px;height:600px;margin-top:20px;perspective:1600px;flex:none}
+.globe::before{content:"";position:absolute;inset:12%;border-radius:50%;background:radial-gradient(circle at 50% 55%,var(--glow),transparent 68%);opacity:.9}
+.gspin{position:absolute;inset:0;transform-style:preserve-3d;animation:crnch-gspin 48s linear infinite}
+@keyframes crnch-gspin{from{transform:rotateX(-14deg) rotateY(0deg)}to{transform:rotateX(-14deg) rotateY(360deg)}}
+.gline{position:absolute;left:50%;top:50%;border-radius:50%;border:1px solid rgba(124,147,240,.22);box-sizing:border-box}
+.gpt{position:absolute;left:50%;top:50%;width:80px;height:80px;margin:-40px 0 0 -40px;will-change:transform,opacity}
+.gnode{width:80px;height:80px;border-radius:50%;padding:3px;box-sizing:border-box;background:conic-gradient(from 210deg,#2B4FD8,#7C93F0,#1A2A6E,#2B4FD8,#9DB0FF,#2B4FD8);box-shadow:0 0 18px rgba(43,79,216,.45)}
+.gnode>div{width:100%;height:100%;border-radius:50%;border:3px solid #0A0A0A;box-sizing:border-box;background:radial-gradient(circle at 35% 30%,#1E2A5E,#0E0F14 70%);display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:600;color:#FFFFFF;position:relative;overflow:hidden}
+.gnode img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50%}
+.stats{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:28px;padding:0 24px}
+.stat{display:flex;align-items:baseline;gap:12px;padding:16px 24px;border-radius:18px;border:1px solid var(--line);background:var(--fill2)}
+.stat b{font-size:32px;font-weight:600;color:var(--fg);line-height:1}.stat span{font-size:15px;color:var(--t2)}
+.hl{padding:0 4px;background:linear-gradient(transparent 56%,rgba(43,79,216,.75) 56%,rgba(43,79,216,.75) 94%,transparent 94%)}
+.prob{max-width:1240px;margin:0 auto;padding:120px 32px 40px;display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.prob>*{flex:1 1 440px;min-width:0}
+.plist{margin:28px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.plist li{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:17px;color:var(--t1)}
+.plist li b{color:var(--acc);font-weight:600;min-width:24px}
+.chat{padding:28px;display:flex;flex-direction:column;gap:12px}
+.chat .hd{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.chat .av{width:38px;height:38px;border-radius:50%;background:var(--line)}
+.bub{max-width:82%;padding:12px 16px;border-radius:18px 18px 18px 6px;background:var(--fill2);border:1px solid var(--line);font-size:15px;line-height:1.45;color:var(--fg);align-self:flex-start}
+.bub.me{align-self:flex-end;border-radius:18px 18px 6px 18px;background:#2B4FD8;border-color:#2B4FD8;color:#FFFFFF}
+.bub small{display:block;margin-top:4px;font-size:11px;opacity:.65}
+.notfor{max-width:1240px;margin:0 auto;padding:40px 32px 110px;display:flex;flex-wrap:wrap;gap:24px}
+.notfor>*{flex:1 1 440px;min-width:0;padding:36px}
+.nx{display:flex;gap:12px;font-size:16px;line-height:1.5;color:var(--t1);margin-top:14px}.nx i{font-style:normal;color:var(--acc);font-weight:600}
+@media (max-width:900px){.gwrap{height:380px}.globe{transform:scale(.62);transform-origin:50% 0}.stat{padding:12px 16px}.stat b{font-size:24px}.prob{padding:80px 20px 24px;gap:32px}.notfor{padding:24px 20px 80px}.notfor>*{padding:26px}}
 </style>
 </head>
 <body style="margin:0;background:#0A0A0A">
@@ -268,6 +304,7 @@ a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
 
 
 <div style="max-width: 1240px; margin: 0 auto; position: relative; z-index: 1; padding: 110px 32px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px">
+<div class="spots"><span class="dot" aria-hidden="true"></span><span><b style="font-weight: 600">2 spots</b> left for January</span><span class="sep" aria-hidden="true"></span><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i class="f"></i><i class="f"></i></span></div>
 <div style="font-size: 12px; font-weight: 500; letter-spacing: .24em; color: var(--acc)">YOUR CREATIVE PARTNER</div>
 <h1 style="margin: 0; font-weight: 300; font-size: clamp(52px, 9vw, 132px); line-height: .98; letter-spacing: -.02em">Content built for<br><span class="shine" style="font-weight: 600" aria-hidden="true">{{word}}</span><span class="sr">luxury brands.</span></h1>
 <p style="margin: 0; max-width: 620px; font-size: 19px; line-height: 1.55; font-weight: 300; color: var(--t1)">Content production, visual branding and bespoke tools for luxury businesses. Built to build desirability, and to convert.</p>
@@ -277,13 +314,15 @@ a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
 </div>
 <div style="position: relative; z-index: 1; padding: 10px 0 70px; overflow: hidden">
 <div style="text-align: center; font-size: 20px; font-weight: 300; color: var(--t2); margin-bottom: 44px">Some of the brands and names we work with</div>
-<div class="brandrow" id="brand-row" onTouchStart="{{brandHold}}" onPointerDown="{{brandHold}}" onWheel="{{brandHold}}">
-<sc-for list="{{clients2}}" as="c" hint-placeholder-count="10">
-<div class="bitem" style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
-<div class="ring"><div style="width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle at 35% 30%, var(--glow), var(--fill) 70%); display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600; color: var(--fg); letter-spacing: .02em; position: relative; overflow: hidden">{{c.init}}<sc-if value="{{c.hasImg}}" hint-placeholder-val="{{ false }}"><img src="{{c.img}}" alt="{{c.name}}" loading="eager" decoding="sync" draggable="false" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; image-rendering: auto"></sc-if></div></div>
-<div class="bname"><sc-for list="{{c.lines}}" as="ln" hint-placeholder-count="2"><div class="bline" style="display: block; white-space: nowrap">{{ln}}</div></sc-for></div>
+<div class="gwrap"><div class="globe" id="globe" data-dc-keep role="img" aria-label="Logos of brands we work with, arranged on a turning globe"><div class="gspin" aria-hidden="true">
+<sc-for list="{{gLines}}" as="g" hint-placeholder-count="9"><div class="gline" style="{{g.st}}"></div></sc-for>
 </div>
-</sc-for>
+<sc-for list="{{globe}}" as="c" hint-placeholder-count="16"><div class="gpt" data-x="{{c.x}}" data-y="{{c.y}}" data-z="{{c.z}}"><div class="gnode" title="{{c.name}}"><div>{{c.init}}<sc-if value="{{c.hasImg}}" hint-placeholder-val="{{ false }}"><img src="{{c.img}}" alt="" loading="eager" draggable="false"></sc-if></div></div></div></sc-for>
+</div></div>
+<div class="stats">
+<div class="stat"><b class="hl">100M+</b><span>views across every platform</span></div>
+<div class="stat"><b>15+</b><span>years in short-form</span></div>
+<div class="stat"><b>{{clientCount}}</b><span>brands and names</span></div>
 </div>
 </div>
 </section>
@@ -307,6 +346,42 @@ a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
 <button type="button" class="warr" onClick="{{workPrev}}" aria-label="Previous videos"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
 <div class="dots"><sc-for list="{{workDots}}" as="d" hint-placeholder-count="4"><button type="button" onClick="{{d.go}}" aria-label="{{d.label}}" class="{{d.cls}}"></button></sc-for></div>
 <button type="button" class="warr" onClick="{{workNext}}" aria-label="Next videos"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+</div>
+</section>
+
+<section id="problem" aria-labelledby="prob-h">
+<div class="prob">
+<div>
+<div style="font-size: 12px; font-weight: 500; letter-spacing: .24em; color: var(--acc); margin-bottom: 18px">THE PROBLEM</div>
+<h2 id="prob-h" style="margin: 0; font-size: clamp(34px, 4.6vw, 58px); font-weight: 300; line-height: 1.06">You didn't build a luxury brand to <span class="kw">chase freelancers.</span></h2>
+<ul class="plist">
+<li><b>01</b>Missed deadlines and slow replies</li>
+<li><b>02</b>Edits that don't look like your brand</li>
+<li><b>03</b>Re-briefing every shoot from scratch</li>
+<li><b>04</b>Starting over when someone disappears</li>
+</ul>
+</div>
+<div class="glass chat" aria-label="Example messages from an unreliable freelancer">
+<div class="hd"><span class="av" aria-hidden="true"></span><div><div style="font-size: 15px; font-weight: 600">Freelance editor</div><div style="font-size: 12px; color: var(--t3)">Last seen 3 days ago</div></div></div>
+<div class="bub">Running a bit behind on the Rolex edit. Tomorrow?<small>Mon 09:12</small></div>
+<div class="bub me">That's the third time this month.<small>Mon 09:40</small></div>
+<div class="bub">Can you resend the brief? Can't find it.<small>Thu 17:03</small></div>
+<div class="bub">Going to step back from this one, sorry.<small>Sat 23:51</small></div>
+</div>
+</div>
+<div class="notfor">
+<div class="glass">
+<div style="font-size: 12px; font-weight: 500; letter-spacing: .24em; color: var(--acc); margin-bottom: 14px">BUILT FOR</div>
+<h3 style="margin: 0; font-size: 30px; font-weight: 300; line-height: 1.15">Watch, jewellery and <b style="font-weight: 600">luxury resale brands</b> ready to grow.</h3>
+<p style="margin: 16px 0 0; font-size: 16px; line-height: 1.55; color: var(--t1)">One partner for content, branding and the tools behind them. Same people every month, who learn your stock, your clients and your voice.</p>
+</div>
+<div class="glass">
+<h3 style="margin: 0; font-size: 22px; font-weight: 600">Not for you if…</h3>
+<div class="nx"><i>×</i>You want one viral video, not a steady system</div>
+<div class="nx"><i>×</i>You're shopping for the cheapest price per clip</div>
+<div class="nx"><i>×</i>You can't give us access to your stock or shop</div>
+<a href="#book" class="ge cta" style="display: inline-block; margin-top: 26px; border-radius: 999px; padding: 14px 26px; font-size: 15px">Sound like you? <b style="font-weight: 600">Book a call</b></a>
+</div>
 </div>
 </section>
 
@@ -546,6 +621,22 @@ const DC = (() => {
 })();
 
 class Component extends DCLogic {
+  globeSpin() {
+    const R = 270, P = 1600, tilt = -14 * Math.PI / 180, period = 48000;
+    const still = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const frame = (t) => {
+      const g = document.getElementById('globe');
+      if (g) { const a = (still ? 0.6 : (t % period) / period * Math.PI * 2), ca = Math.cos(a), sa = Math.sin(a), ct = Math.cos(tilt), st = Math.sin(tilt);
+        g.querySelectorAll('.gpt').forEach(el => { const x = +el.dataset.x, y = +el.dataset.y, z = +el.dataset.z;
+          const x1 = x * ca + z * sa, z1 = -x * sa + z * ca, y2 = y * ct - z1 * st, z2 = y * st + z1 * ct;
+          const k = P / (P - z2 * R), d = (z2 + 1) / 2;
+          el.style.transform = 'translate(' + (x1 * R * k).toFixed(1) + 'px,' + (y2 * R * k).toFixed(1) + 'px) scale(' + (k * (0.62 + 0.38 * d)).toFixed(3) + ')';
+          el.style.opacity = (0.18 + 0.82 * d * d).toFixed(2); el.style.zIndex = String(Math.round(d * 100) + 1);
+          el.style.filter = d < 0.45 ? 'blur(' + ((0.45 - d) * 4).toFixed(1) + 'px)' : 'none'; }); }
+      if (!still) requestAnimationFrame(frame);
+    };
+    requestAnimationFrame(frame);
+  }
   hsGo(id, i) { const el = document.getElementById(id); if (!el) return; const c = el.children[i]; if (c) el.scrollTo({ left: c.offsetLeft - parseFloat(getComputedStyle(el).paddingLeft || 0), behavior: 'smooth' }); }
   wPer() { return ((typeof window !== 'undefined' && window.innerWidth) || 1280) > 900 ? 4 : 1; }
   wPages() { return Math.ceil(6 / this.wPer()); }
@@ -587,6 +678,7 @@ class Component extends DCLogic {
     }
   }
   componentDidMount() {
+    this.globeSpin();
     ['svc-track', 'work-row'].forEach(id => { const el = document.getElementById(id); if (el) el.scrollLeft = 0; this.hsDrag(id); });
     setTimeout(() => ['svc-track', 'work-row'].forEach(id => { const el = document.getElementById(id); if (el) el.scrollLeft = 0; }), 400);
     this.brandPause = 0; let acc = 0, last = performance.now(), started = false;
@@ -752,6 +844,10 @@ class Component extends DCLogic {
       
       word: words[(s.w || 0) % words.length],
       clients2: clients.concat(clients, clients),
+      clientCount: clients.length,
+      globe: clients.map((c, i) => { const n = clients.length, y = 1 - (i + 0.5) / n * 2, r = Math.sqrt(1 - y * y), th = i * 2.39996;
+        return { name: c.name, init: c.init, img: c.img, hasImg: c.hasImg, x: (Math.cos(th) * r).toFixed(4), y: (-y).toFixed(4), z: (Math.sin(th) * r).toFixed(4) }; }),
+      gLines: [0, 30, 60, 90, 120, 150].map(a => ({ st: 'width: 540px; height: 540px; margin: -270px 0 0 -270px; transform: rotateY(' + a + 'deg)' })).concat([-165, 0, 165].map(h => { const d = 2 * Math.sqrt(270 * 270 - h * h); return { st: 'width: ' + d.toFixed(0) + 'px; height: ' + d.toFixed(0) + 'px; margin: ' + (-d / 2).toFixed(0) + 'px 0 0 ' + (-d / 2).toFixed(0) + 'px; transform: rotateX(90deg) translateZ(' + h + 'px)' }; })),
       brandHold: () => { this.brandPause = Date.now() + 2500; },
       
       
