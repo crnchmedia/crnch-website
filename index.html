@@ -920,7 +920,7 @@ class Component extends DCLogic {
       ],
       
       
-      team: [['Adam Shah', 'Creative Director', ''], ['[Name]', 'Lead editor', ''], ['[Name]', 'Designer', '']].map((t, i) => ({ name: t[0], role: t[1], img: t[2], hasImg: !!t[2], noImg: !t[2], init: t[0].charAt(0) === '[' ? '' : t[0].split(' ').map(w => w[0]).join('').slice(0, 2), sil: !t[2] && t[0].charAt(0) === '[', ini: !t[2] && t[0].charAt(0) !== '[', cls: 'tm tm' + i })),
+      team: [['Adam Shah', 'Creative Director', ''], ['[Name]', 'Lead Editor', ''], ['[Name]', 'Motion Designer', '']].map((t, i) => ({ name: t[0], role: t[1], img: t[2], hasImg: !!t[2], noImg: !t[2], init: t[0].charAt(0) === '[' ? '' : t[0].split(' ').map(w => w[0]).join('').slice(0, 2), sil: !t[2] && t[0].charAt(0) === '[', ini: !t[2] && t[0].charAt(0) !== '[', cls: 'tm tm' + i })),
       faqsA: FAQS.slice(0, 5), faqsB: FAQS.slice(5),
     };
   }
