@@ -255,6 +255,11 @@ header.iosbar,.glassy header.iosbar{position:sticky;top:0;z-index:20;padding:12p
 .iosbar .mobmenu{pointer-events:auto;max-width:1180px;margin:10px auto 0;border-radius:24px;border:1px solid var(--gedge,rgba(255,255,255,.12));background:var(--gfill,rgba(14,15,20,.9));backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);box-shadow:0 12px 34px rgba(0,0,0,.38)}
 .iosbar .mobmenu a:last-child{border-bottom:0}
 @media (max-width:600px){.iosnav{padding:7px 7px 7px 18px !important;gap:8px !important}.iosnav>div{gap:6px !important}.iosnav img{height:17px !important}header.iosbar{padding:10px 10px 0}}
+
+/* Tighter Work section */
+.workhd{margin-bottom:36px !important}
+.hs-work>*{width:min(220px,58vw)}
+@media (max-width:900px){.workhd{margin-bottom:18px !important;gap:12px !important}.workhd p{font-size:16px}#work .hs-work{padding-top:22px;padding-bottom:44px}}
 </style>
 </head>
 <body style="margin:0;background:#0A0A0A">
@@ -301,8 +306,8 @@ header.iosbar,.glassy header.iosbar{position:sticky;top:0;z-index:20;padding:12p
 </div>
 </section>
 
-<section id="work" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px 10px">
-<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px; margin-bottom: 70px">
+<section id="work" style="position: relative; max-width: 1120px; margin: 0 auto; padding: 0 32px 10px">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px; margin-bottom: 70px" class="workhd">
 <div><h2 style="margin: 0; font-size: clamp(38px, 5vw, 64px); font-weight: 300; line-height: 1.04">You've seen our <span class="kw">content.</span></h2></div>
 <p style="margin: 0; max-width: 560px; color: var(--t1); font-weight: 300; line-height: 1.55">Over <b style="font-weight: 600; color: var(--fg)">100 million views</b> across every major platform. Content built for awareness, brand building and conversion.</p>
 </div>
