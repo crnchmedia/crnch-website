@@ -281,7 +281,7 @@ footer.foot>div{padding-top:var(--sp) !important}
 /* Swipe hint replaces dots on mobile */
 .swipe{display:none}
 @media (max-width:900px){.wnav .dots,#services .dots{display:none !important}
-.swipe{display:inline-flex;align-items:center;gap:10px;margin:0 auto;padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:var(--fill2);font-size:14px;font-weight:500;color:var(--t1)}
+.swipe{display:inline-flex;align-items:center;gap:10px;margin:0 auto;padding:10px 18px;font-family:inherit;cursor:pointer;min-height:44px;position:relative;z-index:3;border-radius:999px;border:1px solid var(--line);background:var(--fill2);font-size:14px;font-weight:500;color:var(--t1)}
 .swipe svg{color:#7C93F0;animation:crnch-nudge 1.4s ease-in-out infinite}}
 
 /* Even space around carousel indicators */
@@ -394,7 +394,7 @@ footer.foot>div{padding-bottom:22px !important}
 </div>
 <div class="wnav" style="margin-top: 6px; display: flex; align-items: center; justify-content: center; gap: 18px">
 <button type="button" class="warr" onClick="{{workPrev}}" aria-label="Previous videos"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
-<div class="dots"><sc-for list="{{workDots}}" as="d" hint-placeholder-count="4"><button type="button" onClick="{{d.go}}" aria-label="{{d.label}}" class="{{d.cls}}"></button></sc-for></div><div class="swipe" aria-hidden="true">Swipe<svg width="34" height="14" viewBox="0 0 34 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h30M25 1l6 6-6 6"/></svg></div>
+<div class="dots"><sc-for list="{{workDots}}" as="d" hint-placeholder-count="4"><button type="button" onClick="{{d.go}}" aria-label="{{d.label}}" class="{{d.cls}}"></button></sc-for></div><button type="button" class="swipe" onClick="{{swipeWork}}" aria-label="Next video">Swipe<svg width="34" height="14" viewBox="0 0 34 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h30M25 1l6 6-6 6"/></svg></button>
 <button type="button" class="warr" onClick="{{workNext}}" aria-label="Next videos"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
 </div>
 </section>
@@ -425,7 +425,7 @@ footer.foot>div{padding-bottom:22px !important}
 </sc-for>
 </div>
 </div>
-<div style="margin-top: 14px"><div class="dots"><sc-for list="{{svcDots}}" as="d" hint-placeholder-count="4"><button type="button" onClick="{{d.go}}" aria-label="{{d.label}}" class="{{d.cls}}"></button></sc-for></div><div class="swipe" aria-hidden="true">Swipe<svg width="34" height="14" viewBox="0 0 34 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h30M25 1l6 6-6 6"/></svg></div></div>
+<div style="margin-top: 14px"><div class="dots"><sc-for list="{{svcDots}}" as="d" hint-placeholder-count="4"><button type="button" onClick="{{d.go}}" aria-label="{{d.label}}" class="{{d.cls}}"></button></sc-for></div><button type="button" class="swipe" onClick="{{swipeSvc}}" aria-label="Next service">Swipe<svg width="34" height="14" viewBox="0 0 34 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h30M25 1l6 6-6 6"/></svg></button></div>
 </div>
 </section>
 
@@ -632,6 +632,7 @@ const DC = (() => {
 class Component extends DCLogic {
   hsGo(id, i) { const el = document.getElementById(id); if (!el) return; const c = el.children[i]; if (c) el.scrollTo({ left: c.offsetLeft - parseFloat(getComputedStyle(el).paddingLeft || 0), behavior: 'smooth' }); }
   wPer() { return ((typeof window !== 'undefined' && window.innerWidth) || 1280) > 900 ? 4 : 1; }
+  swipeNext(id) { const el = document.getElementById(id); if (!el || !el.children.length) return; const c = el.children[0], c2 = el.children[1]; const step = c2 ? (c2.offsetLeft - c.offsetLeft) : c.offsetWidth; const max = el.scrollWidth - el.clientWidth - 4; el.scrollTo({ left: el.scrollLeft >= max - step * 0.3 ? 0 : Math.min(max + 4, el.scrollLeft + step), behavior: 'smooth' }); }
   wPages() { return Math.ceil(6 / this.wPer()); }
   wStep(el) { const c = el.children[0]; if (!c) return 1; const gap = parseFloat(getComputedStyle(el).columnGap || 16) || 16; return (c.offsetWidth + gap) * this.wPer(); }
   wGo(i) { const el = document.getElementById('work-row'); if (!el) return; el.scrollTo({ left: i * this.wStep(el), behavior: 'smooth' }); this.setState({ wk: i }); }
@@ -850,6 +851,7 @@ class Component extends DCLogic {
       svcOnScroll: (e) => { const i = this.hsIdx(e.currentTarget); if (i !== (s.svc || 0)) this.setState({ svc: i }); },
       workDots: Array.from({ length: this.wPages() }, (_, i) => ({ cls: 'dot' + (i === (s.wk || 0) ? ' on' : ''), label: 'Show videos ' + (i + 1), go: () => { this.wGo(i); } })),
       workPrev: () => this.wGo(Math.max(0, (s.wk || 0) - 1)),
+      swipeWork: () => this.swipeNext('work-row'), swipeSvc: () => this.swipeNext('svc-track'),
       workNext: () => this.wGo(Math.min(this.wPages() - 1, (s.wk || 0) + 1)),
       workOnScroll: (e) => { const el = e.currentTarget; const i = Math.max(0, Math.min(this.wPages() - 1, Math.round(el.scrollLeft / this.wStep(el)))); if (i !== (s.wk || 0)) this.setState({ wk: i }); },
       
