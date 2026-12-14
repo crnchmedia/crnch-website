@@ -247,6 +247,9 @@ a{color:var(--fg);text-decoration:none}a:hover{color:var(--acc)}
 
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 #cal-inline:has(iframe) .calload{display:none}
+@media (max-width:700px){#cal-inline{min-height:0!important;max-height:min(520px,64vh);overflow-y:auto!important;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#2B4FD8 transparent;-webkit-mask-image:linear-gradient(#000 calc(100% - 44px),transparent);mask-image:linear-gradient(#000 calc(100% - 44px),transparent);padding-bottom:28px}.calhint{display:block!important}}
+.calhint{display:none;padding:8px 22px 12px;font-size:12px;color:var(--t3);text-align:center}
+
 .reelbox{aspect-ratio:9/16;background:#000;overflow:hidden}.reelbox video{width:100%;height:100%;object-fit:cover;display:block}
 
 /* Floating iOS-style header */
@@ -338,6 +341,20 @@ footer.foot>div{padding-top:var(--sp) !important}
 .fh{margin-bottom:12px !important}
 footer.foot>div{padding-bottom:22px !important}
 @media (max-width:900px){.fgrid{grid-template-columns:1fr !important;gap:26px !important}.fgrid>div:first-child{grid-column:auto}.fexp{grid-template-columns:repeat(3,max-content);column-gap:22px}.fbar{flex-direction:column;align-items:flex-start;gap:12px !important;margin-top:24px !important}}
+</style>
+<style id="crnch-bokeh-css">
+.crnch-stage{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:linear-gradient(180deg,#0A0A0A,#0B1027 50%,#0A0A0A);opacity:0;transition:opacity .6s}
+.crnch-stage::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 120% 90% at 50% 50%,transparent 60%,rgba(10,10,10,.35) 100%)}
+.crnch-orb{position:absolute;left:0;top:0;width:100px;height:100px;margin:-50px 0 0 -50px;border-radius:50%;mix-blend-mode:screen;will-change:transform,opacity;opacity:0;background:radial-gradient(closest-side,var(--c) 0%,color-mix(in srgb,var(--c) 70%,transparent) 30%,transparent 100%)}
+html.crnch-bokeh .crnch-stage{opacity:1}
+html.crnch-bokeh #app{position:relative;z-index:1}
+html.crnch-bokeh #app > div{background:transparent!important}
+html.crnch-bokeh section.drift,html.crnch-bokeh #systems{background:none!important;animation:none!important}
+html.crnch-bokeh .herofade{display:none}
+html.crnch-bokeh #app section h1,html.crnch-bokeh #app section h2{filter:drop-shadow(0 2px 18px rgba(10,10,10,.55))}
+html.crnch-bokeh #app section p{text-shadow:0 1px 14px rgba(10,10,10,.6)}
+html.crnch-bokeh .shine{background-image:linear-gradient(90deg,#FFFFFF,#DCE4FF,#FFFFFF,#C9D4FF,#FFFFFF)!important}
+@media (prefers-reduced-motion:reduce){.crnch-stage{transition:none}}
 </style>
 </head>
 <body style="margin:0;background:#0A0A0A">
@@ -444,6 +461,7 @@ footer.foot>div{padding-bottom:22px !important}
 <div style="display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 13px; color: var(--t1)"><div style="display: flex; gap: 8px; align-items: center"><span class="itile" style="width: 26px; height: 26px; border-radius: 8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7C93F0" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>30 minutes</div><div style="display: flex; gap: 8px; align-items: center"><span class="itile" style="width: 26px; height: 26px; border-radius: 8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7C93F0" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg></span>Video call, link sent on booking</div><div style="display: flex; gap: 8px; align-items: center"><span class="itile" style="width: 26px; height: 26px; border-radius: 8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7C93F0" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9S9.5 5.5 12 3z"/></svg></span>Europe/London</div></div>
 </div>
 <div id="cal-inline" data-dc-keep style="min-height: 420px; overflow: auto"><div class="calload" style="padding: 40px; color: var(--t3); font-size: 15px">Loading available times… If nothing appears, book at <a href="https://cal.com/crnchmedia/discovery-call" style="color: #7C93F0">cal.com/crnchmedia/discovery-call</a>.</div></div>
+<div class="calhint">Scroll inside the calendar for more times</div>
 <div class="prep" style="border-top: 1px solid var(--line); padding: 14px 22px">
 <div style="font-size: 15px; font-weight: 600; margin-bottom: 10px">Get the most from <span class="bglow">your call</span></div>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px"><sc-for list="{{prepTabs}}" as="p" hint-placeholder-count="2"><button type="button" class="{{p.cls}}" onClick="{{p.pick}}" aria-expanded="{{p.on}}"><span class="ptxt">{{p.t}}</span><span class="picon" aria-hidden="true">{{p.icon}}</span></button></sc-for></div>
@@ -918,5 +936,6 @@ Cal.ns.discovery("ui", { theme: "dark", cssVarsPerTheme: { dark: { "cal-brand": 
 (function () { var done = false; function go(e) { if (done) return; done = true; var d = (e && e.detail && e.detail.data) || {}; var b = d.booking || d; var name = (b.responses && b.responses.name) || (b.attendees && b.attendees[0] && b.attendees[0].name) || b.attendeeName || ""; if (typeof name === "object" && name) name = name.firstName || ""; var start = b.startTime || d.startTime || d.date || ""; var q = new URLSearchParams(); if (name) q.set("attendeeName", name); if (start) q.set("startTime", start); setTimeout(function () { location.href = "thanks.html" + (q.toString() ? "?" + q.toString() : ""); }, 600); } Cal.ns.discovery("on", { action: "bookingSuccessfulV2", callback: go }); Cal.ns.discovery("on", { action: "bookingSuccessful", callback: go }); })();
 
 </script>
+<script src="js/crnch-bokeh.js" defer></script>
 </body>
 </html>
